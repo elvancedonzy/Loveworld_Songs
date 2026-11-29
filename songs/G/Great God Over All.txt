@@ -1,7 +1,8 @@
 TITLE: Great God Over All
 URL: https://loveworldlyrics.com/song/great-god-over-all
 
-Verse 1
+VERSE 1
+
 Beyond all authority
 Your name stands above
 Forever more
@@ -26,7 +27,9 @@ Creator of all things
 You are God
 Forever
 Unconquerable
-Verse 2
+
+VERSE 2
+
 Your voice formed creation
 Unsearchable are Your ways
 Great King

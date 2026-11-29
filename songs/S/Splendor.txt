@@ -1,12 +1,15 @@
 TITLE: Splendor
 URL: https://loveworldlyrics.com/song/splendor
 
-Verse
+VERSE
+
 The splendor of Your majesty, Lord
 The beauty of Your holiness
 Magnificent in all of Your ways
 Awesome God of light
-Chorus
+
+CHORUS
+
 Mighty King,
 Most loving God,
 You reign forevermore
@@ -14,12 +17,16 @@ With lifted hands,
 We exalt Your name
 Hallelujah
 Glorious God, You are
-Verse
+
+VERSE
+
 The splendor of Your majesty, Lord
 The beauty of Your holiness
 Magnificent in all of Your ways
 Awesome God of light
-Chorus
+
+CHORUS
+
 Mighty King,
 Most loving God,
 You reign forevermore
@@ -27,7 +34,9 @@ With lifed hands,
 We exalt Your name
 Hallelujah
 Glorious God, You are
-Refrain
+
+REFRAIN
+
 You are God and You are good
 You are God and You are kind
 You are God and You are great

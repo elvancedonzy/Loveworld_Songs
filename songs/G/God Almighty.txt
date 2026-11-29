@@ -1,7 +1,8 @@
 TITLE: God Almighty
 URL: https://loveworldlyrics.com/song/god-almighty
 
-Verse
+VERSE
+
 God almighty
 You’re a wonder
 The great I AM
@@ -11,14 +12,18 @@ You’re a wonder
 The great I AM
 We proclaim your greatness
 Lord, most high
-Chorus
+
+CHORUS
+
 Our lives were made
 To praise your name
 For your greatness has no end
 Our lives were made
 To glorify you, Lord
 How great you are
-Bridge
+
+BRIDGE
+
 The works
 Your hands
 Have made

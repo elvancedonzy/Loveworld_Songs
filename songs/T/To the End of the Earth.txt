@@ -1,7 +1,8 @@
 TITLE: To the End of the Earth
 URL: https://loveworldlyrics.com/song/to-the-end-of-the-earth
 
-Verse
+VERSE
+
 The Gospel is an explosive grandeur
 Of a revelation of you
 In all the Heavens and all the earth
@@ -18,7 +19,9 @@ There are no words oh Lord
 To define your loveliness
 No language to express
 Your awesomeness
-Chorus
+
+CHORUS
+
 To the ends of the earth
 We proclaim your name Lord Jesus
 To the ends of the earth
@@ -37,7 +40,9 @@ you are righteous
 you are faithful
 And so gracious
 Interlude
-Chorus
+
+CHORUS
+
 To the ends of the earth
 We proclaim your name Lord Jesus
 To the ends of the earth

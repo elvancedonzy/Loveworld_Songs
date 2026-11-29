@@ -1,7 +1,8 @@
 TITLE: There Are Miracles Everywhere
 URL: https://loveworldlyrics.com/song/there-are-miracles-everywhere
 
-Verse 1
+VERSE 1
+
 Are you at the brink of despair
 Let faith arise from within
 The power of the Holy Ghost
@@ -10,12 +11,16 @@ Nothing beats His love
 Nothing beats His grace
 He'll give you perfect peace
 None else can give
-Pre-chorus
+
+PRE-CHORUS
+
 Trust in His endless love that never fails
 Let go of fear and doubt
 Trust in His endless love that never fails
 He'll make you free
-Chorus
+
+CHORUS
+
 There are miracles, miracles everywhere
 For the power of the Lord is here
 Countless miracles, in His name,
@@ -27,7 +32,9 @@ Countless miracles, in His name,
 Around the world
 Surely, you will testify
 Of your miracle today
-Verse 2
+
+VERSE 2
+
 You may have been crushed
 Or broken with pain
 The power of the Lord is present
@@ -36,12 +43,16 @@ There's nothing He can not do
 Nothing He can't fix
 He'll make you whole
 And you will smile again
-Pre-chorus
+
+PRE-CHORUS
+
 Trust in His endless love that never fails
 Let go of fear and doubt
 Trust in His endless love that never fails
 He'll make you free
-Chorus
+
+CHORUS
+
 There are miracles, miracles everywhere
 For the power of the Lord is here
 Countless miracles, in His name,
@@ -53,14 +64,17 @@ Countless miracles, in His name,
 Around the world
 Surely, you will testify
 Of your miracle today
-Vamp
+
+VAMP
+
 Pan:
 Soprano and Tenor:
 Miracles
 Miracles
 Miracles everywhere
-Alto:
-Chorus
+
+CHORUS
+
 There are miracles, miracles everywhere
 For the power of the Lord is here
 Countless miracles, in His name,
@@ -72,10 +86,8 @@ Countless miracles, in His name,
 Around the world
 Surely, you will testify
 Of your miracle today
-Solo:
 You will testify today
 End
-Solo:
 Miracles
 Miracles
 Miracles everywhere

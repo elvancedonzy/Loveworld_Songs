@@ -1,7 +1,8 @@
 TITLE: Glory To The King Of Kings
 URL: https://loveworldlyrics.com/song/glory-to-the-king-of-kings
 
-Verse
+VERSE
+
 Glory to the King of kings
 Hallelujah
 Glory to the Lord of lords
@@ -10,12 +11,16 @@ He's the sun of righteousness
 Hallelujah
 Lion of the tribe of Judah
 Hallelujah
-Chorus
+
+CHORUS
+
 Hallelujah
 Hallelujah
 Hallelujah
 Glory to your name
-Refrain
+
+REFRAIN
+
 We love you
 We praise you
 Adore you

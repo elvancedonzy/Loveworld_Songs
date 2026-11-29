@@ -30,7 +30,6 @@ URL: https://loveworldlyrics.com/song/lord-forevermore
 ‎Solo:
 ‎You've made our hearts Your throne
 ‎By Your Spirit within us
-All:
 ‎What a joy to be called Your own
 ‎Faithful Shepherd, You are true
 ‎As Your chosen race,
@@ -61,7 +60,9 @@ All:
 ‎Eternal King of all
 ‎You reign forevermore
 ‎You are Lord,
-Refrain
+
+REFRAIN
+
 ‎
 ‎Call: You are awesome
 ‎

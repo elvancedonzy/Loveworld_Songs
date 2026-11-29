@@ -1,7 +1,8 @@
 TITLE: The Presence Of The Lord
 URL: https://loveworldlyrics.com/song/the-presence-of-the-lord
 
-Verse:
+VERSE
+
 In the presence of the Lord
 Anything is possible
 There are answers in the name
@@ -11,12 +12,16 @@ You may have been told you wouldn't walk
 You may have been told you have just a little time
 But in His name
 You can live again
-Chorus
+
+CHORUS
+
 You'll be free
 You'll be cleansed
 By His word
 Coming right at you
-Bridge
+
+BRIDGE
+
 Anything is possible with God
 At the mention of the name of Jesus
 You'll be transformed

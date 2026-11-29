@@ -1,7 +1,8 @@
 TITLE: King Upon The Throne
 URL: https://loveworldlyrics.com/song/king-upon-the-throne
 
-Verse
+VERSE
+
 I sing to you
 My sovereign King
 You are Lord of all
@@ -10,7 +11,9 @@ I praise your name
 For you are great
 King upon the throne
 To you all praise belong
-Chorus
+
+CHORUS
+
 Hallelujah
 Hallelujah
 Hallelujah

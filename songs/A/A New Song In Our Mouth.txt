@@ -1,7 +1,8 @@
 TITLE: A New Song In Our Mouth
 URL: https://loveworldlyrics.com/song/a-new-song-in-our-mouth
 
-Verse
+VERSE
+
 We sing a new song
 A song praise to you God
 We've seen what you've done
@@ -10,7 +11,9 @@ All praise be unto you
 Oh, my King
 In all the earth
 Lord Jesus we stand in awe of you
-Chorus
+
+CHORUS
+
 Faithful God
 Great are your works
 Faithful God

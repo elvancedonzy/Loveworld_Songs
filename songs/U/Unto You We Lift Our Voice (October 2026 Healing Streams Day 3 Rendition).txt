@@ -1,7 +1,8 @@
 TITLE: Unto You We Lift Our Voice (October 2026 Healing Streams Day 3 Rendition)
 URL: https://loveworldlyrics.com/song/hs-oct-2026-d3-unto-you-we-lift-our-voice-october-2026-healing-streams-day-3-rendition
 
-Verse
+VERSE
+
 The breath of life
 Flawless in creation
 Your creative words
@@ -48,6 +49,7 @@ Lord Jesus
 You are God, all powerful
 
 CHORUS
+
 Unto you
 We lift our voice
 You are holy, Lord
@@ -83,6 +85,7 @@ You are worthy, Lord
 Of our praise, oh God
 
 CHORUS
+
 Unto you
 We lift our voice
 You are holy, Lord
@@ -170,7 +173,7 @@ The Sun of righteousness
 
 That’s who you are
 
-PRE CHORUS
+PRE-CHORUS
 
 Lord Jesus
 You’re the Lamb upon the throne

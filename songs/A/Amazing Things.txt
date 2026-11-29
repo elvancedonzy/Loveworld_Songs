@@ -1,7 +1,8 @@
 TITLE: Amazing Things
 URL: https://loveworldlyrics.com/song/amazing-things
 
-Verse
+VERSE
+
 Lord, You have made all things beautiful for us
 You have shown your love
 You have healed the sick
@@ -10,7 +11,9 @@ These are amazing, amazing things
 That You have done
 These are amazing, amazing things
 That You have done
-Chorus 1
+
+CHORUS 1
+
 The blind now see and rejoice
 The lame now leap for joy
 The deaf now hear Your voice
@@ -18,7 +21,9 @@ The dumb now sing for joy
 In praise, in praise
 These are amazing, amazing things
 That You have done
-Chorus 2
+
+CHORUS 2
+
 The weak is now made strong
 The bound is now made free
 The broken heart is healed

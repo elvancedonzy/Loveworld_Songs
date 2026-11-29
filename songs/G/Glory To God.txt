@@ -1,7 +1,8 @@
 TITLE: Glory To God
 URL: https://loveworldlyrics.com/song/glory-to-god
 
-Verse
+VERSE
+
 Calll: Glory to God in the highest
 Resp: Glory to God
 Calll: Glory to God in the highest
@@ -10,7 +11,9 @@ Jesus the King was born
 The Child of the Holy Ghost
 He came with peace for everyman
 Glory to God
-Chorus
+
+CHORUS
+
 Jesus the King of kings
 Yes He is
 The blessed King

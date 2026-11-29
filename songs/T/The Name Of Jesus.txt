@@ -1,7 +1,8 @@
 TITLE: The Name Of Jesus
 URL: https://loveworldlyrics.com/song/the-name-of-jesus
 
-Verse
+VERSE
+
 Don’t you give up
 Don’t you worry
 God has you in mind
@@ -14,13 +15,17 @@ And you’ve almost given up
 But I tell you that your miracle
 Is right there, where you are
 You can be healed in the name of Jesus
-Pre-chorus
+
+PRE-CHORUS
+
 The name of Jesus gives you strength
 The name of Jesus makes everything alright
 The name of Jesus changes anything
 The name of Jesus raises the dead
 And will give life to your body
-Chorus
+
+CHORUS
+
 Jesus is here
 Jesus is here
 Jesus is here

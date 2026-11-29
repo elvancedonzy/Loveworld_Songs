@@ -1,7 +1,8 @@
 TITLE: All You Need is Jesus
 URL: https://loveworldlyrics.com/song/all-you-need-is-jesus
 
-Verse
+VERSE
+
 All you need is Jesus
 Only believe in Him
 You’ve tried everything
@@ -11,30 +12,23 @@ He's the only one who never fails
 His power is flowing
 Here to deliver you
 From your troubles and pains
-All:
 Uh uh uh uh uh
 Uh uh
-Solo:
 You feel the world on your shoulder
-All:
 Uh uh uh uh uh
 Uh uh
-Solo:
 Lay your burden at His feet right now
-All:
 Uh uh uh uh uh
 Uh uh
-Solo:
 Put your trust in Jesus
-All:
 Uh uh uh uh uh
 Aah
-Solo:
 And your life will be forever changed
-All:
 In Him
 You’ll have a new life
-Chorus
+
+CHORUS
+
 Jesus sees you there
 And, for you, He cares
 He knows your name
@@ -44,7 +38,9 @@ To your struggles and pains
 He's healing you right there
 Meeting every point of your need
 He's giving you life
-Bridge
+
+BRIDGE
+
 You’re feeling lonely, rejected, and dejected
 Scorned and mocked, sick and diseased
 Hope for tomorrow seems gone from sight
@@ -54,7 +50,9 @@ Life is hanging low, on a thin line
 Your breathless voice, too faint to be heard
 Head, too heavy with hopeless thoughts
 Streaming from a broken heart
-Chorus
+
+CHORUS
+
 Jesus sees you there
 And, for you, He cares
 He knows your name

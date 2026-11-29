@@ -1,7 +1,8 @@
 TITLE: Father of Grace
 URL: https://loveworldlyrics.com/song/father-of-grace
 
-Verse 1
+VERSE 1
+
 Father we love you
 We lift your name on high
 Father we praise you
@@ -10,11 +11,15 @@ You reign in our lives
 Honour to your name
 Oh Lord, we bless your name
 Oh Lord, we bless your name
-Chorus
+
+CHORUS
+
 We give you thanks
 We give you thanks
 Lord, we give you thanks
-Verse 2
+
+VERSE 2
+
 Father of grace
 Father of glory
 We raise our voice to bless your holy name
@@ -22,7 +27,9 @@ Father of increase
 Father of blessings
 For the glorious things
 You've done in our lives
-Chorus
+
+CHORUS
+
 We give you thanks
 We give you thanks
 Lord we give you thanks

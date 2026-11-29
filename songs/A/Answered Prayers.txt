@@ -1,8 +1,8 @@
 TITLE: Answered Prayers
 URL: https://loveworldlyrics.com/song/answered-prayers-2
 
-Verse 1
-All:
+VERSE 1
+
 With hearts filled with gratitude
 And hands lifted up in praise
 I thank You Lord
@@ -14,7 +14,8 @@ Will never let me fall
 For You delight in me
 Gracious Father
 
-Chorus
+CHORUS
+
 Thank You, Lord,
 For answered prayers
 For every prophecy fulfilled
@@ -33,8 +34,8 @@ Call: Your love amazes me
 Resp: Over and over again
 Dear Lord
 
-Verse 2
-All:
+VERSE 2
+
 Anything is possible with You Lord
 You lift up the humble,
 And cast down the wicked
@@ -45,7 +46,8 @@ You are more than my words could ever say
 You are more than enough could ever be
 Wonderful Father
 
-Chorus
+CHORUS
+
 Thank You, Lord,
 For answered prayers
 For every prophecy fulfilled
@@ -54,8 +56,8 @@ You gave me a seat at Your throne, Lord
 To rule and reign with You
 King of glory
 
-Bridge
-All:
+BRIDGE
+
 You increased my greatness,
 Comforted me on every side
 Lord, I am so grateful
@@ -63,7 +65,8 @@ You lead me in the paths of righteousness Lord
 With endless victories
 Thank You, Lord
 
-Chorus
+CHORUS
+
 Thank You, Lord,
 For answered prayers
 For every prophecy fulfilled
@@ -84,7 +87,6 @@ Resp: Over and over again
 Dear Lord
 
 Coda:
-Solo:
 Thank You, Lord,
 For answered prayers
 For every prophecy fulfilled

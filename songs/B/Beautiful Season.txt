@@ -1,7 +1,8 @@
 TITLE: Beautiful Season
 URL: https://loveworldlyrics.com/song/beautiful-season
 
-Verse 1
+VERSE 1
+
 It's a season of Joy
 A season of peace
 A season to share
@@ -10,7 +11,9 @@ We're celebrating
 The saviour of the world
 It's a beautiful Season
 Christ is born
-Chorus
+
+CHORUS
+
 We sing and dance
 We shout for joy
 Making merry everywhere
@@ -18,7 +21,9 @@ Love is shed abroad
 In our hearts, oh yeah
 It's a beautiful season
 Christ is born
-Verse 2
+
+VERSE 2
+
 We are the reason
 For this season
 Merry Christmas to you
@@ -27,7 +32,9 @@ As we celebrate
 The saviour of the world
 It's a beautiful season
 Christ is born
-Chorus
+
+CHORUS
+
 We sing and dance
 We shout for Joy
 Making merry everywhere
@@ -35,13 +42,17 @@ Love is shed abroad
 In our hearts, oh yeah
 It's a beautiful season
 Christ is born
-Bridge
+
+BRIDGE
+
 Everybody say
 Oh, oh, oh, oh, oh, oh
 Oh, oh, oh, oh, oh, oh
 Oh, oh
 It's a beautiful season
-Chorus
+
+CHORUS
+
 We sing and dance
 We shout for joy
 Making merry everywhere

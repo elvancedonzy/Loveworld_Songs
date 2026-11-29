@@ -1,7 +1,8 @@
 TITLE: You Are Healed
 URL: https://loveworldlyrics.com/song/you-are-healed
 
-Verse
+VERSE
+
 I have seen the blind recieve their sight
 The lame walk in Jesus name
 From the touch of the master Jesus
@@ -11,7 +12,9 @@ The blind and the deaf
 See and hear again
 With just one touch from the Lord
 And he is right where you are
-Chorus
+
+CHORUS
+
 You are healed in Jesus name
 In every cell of your blood
 Every fibre of your being

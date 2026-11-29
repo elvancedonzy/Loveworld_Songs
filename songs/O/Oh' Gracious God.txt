@@ -1,8 +1,8 @@
 TITLE: Oh' Gracious God
 URL: https://loveworldlyrics.com/song/oh-gracious-god-2
 
-Verse 1
-All:
+VERSE 1
+
 Holy lamb of God
 So faithful and sublime
 Author of all truth
@@ -32,7 +32,6 @@ We are complete in You
 
 VERSE 2
 
-All:
 Our joy is full
 As we delight in You
 Serving You in Spirit and in truth

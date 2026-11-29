@@ -1,7 +1,8 @@
 TITLE: Dear Lord Jesus
 URL: https://loveworldlyrics.com/song/dear-lord-jesus
 
-Verse
+VERSE
+
 Dear Lord Jesus
 King so gracious
 You've been faithful
@@ -10,12 +11,16 @@ Lord and Saviour
 My Creator
 My Adorner
 Glorious Father
-Pre-chorus
+
+PRE-CHORUS
+
 Lord your love is overwhelming
 And your goodness fills my life
 Lord your love is overwhelming
 And your goodness fills my life
-Chorus
+
+CHORUS
+
 You are righteous and holy
 Gracious and mighty
 Awesome and great

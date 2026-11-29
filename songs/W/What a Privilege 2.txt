@@ -1,7 +1,8 @@
 TITLE: What a Privilege 2
 URL: https://loveworldlyrics.com/song/what-a-privilege-2
 
-Chorus
+CHORUS
+
 What a privilege
 To be seated with you
 Oh, most high God
@@ -10,7 +11,9 @@ We are enthroned with you, oh God
 In your amazing grace
 You reign through us
 You are righteous, oh Lord
-Bridge
+
+BRIDGE
+
 Prince of peace
 You made us victorious
 Over sin, over death
@@ -18,7 +21,9 @@ When you conquered the grave
 We conquered with you
 Now we live in your glorious truth
 The God kind of life
-Chorus
+
+CHORUS
+
 What a privilege
 To be seated with you
 Oh, most high God

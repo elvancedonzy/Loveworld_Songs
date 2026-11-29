@@ -1,7 +1,8 @@
 TITLE: Extraordinary Strategist - Faith
 URL: https://loveworldlyrics.com/song/extraordinary-strategist-faith
 
-Verse:
+VERSE
+
 You are my helper
 In the time of trouble
 My extraordinary strategist, yeah
@@ -9,7 +10,6 @@ You are the lifter of my head and keeper
 You are my pride and joy for ever
 Extraordinary strategist you are for me
 There's no helper that's greater than you
-Solo:
 The reason I'm flying high
 When contrary winds come against me
 I climb the winds like an eagle
@@ -36,7 +36,9 @@ And strong in dark clouds
 And I know my way in the skies
 I live above all
 With the extraordinary strategist
-Chorus:
+
+CHORUS
+
 The holyspirit
 The extraordinary strategist
 My strengthener and my advocate you are

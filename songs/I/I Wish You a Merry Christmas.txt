@@ -1,7 +1,8 @@
 TITLE: I Wish You a Merry Christmas
 URL: https://loveworldlyrics.com/song/i-wish-you-a-merry-christmas
 
-Verse
+VERSE
+
 Salvation for everyman
 That Christ the King is born today
 Joy has come for everyone
@@ -10,7 +11,9 @@ He has come to give us life
 He's come to rule with truth and grace
 We have life abundantly
 Our King is born today
-Chorus
+
+CHORUS
+
 I wish you a merry Christmas
 I wish you a merry Christmas
 I wish you a merry Christmas

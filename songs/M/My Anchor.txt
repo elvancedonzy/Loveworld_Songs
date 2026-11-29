@@ -1,7 +1,8 @@
 TITLE: My Anchor
 URL: https://loveworldlyrics.com/song/my-anchor
 
-Verse
+VERSE
+
 With my hands, and with my voice,
 and everything within me,
 With my voice and my songs,
@@ -21,7 +22,8 @@ my anchor, my everything,
 I worship You, oh God,
 My anchor, my God
 
-Chorus
+CHORUS
+
 Shepherd of my soul
 I worship You.
 I worship You

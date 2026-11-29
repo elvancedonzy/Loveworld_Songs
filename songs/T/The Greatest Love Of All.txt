@@ -1,7 +1,8 @@
 TITLE: The Greatest Love Of All
 URL: https://loveworldlyrics.com/song/the-greatest-love-of-all
 
-Verse
+VERSE
+
 Love so perfect
 So consistent
 Lord your love
@@ -31,7 +32,8 @@ I declare your goodness all day long
 
 Great and beyond measure is your faithfulness
 I declare your goodness all day long
-Verse
+
+VERSE
 
 Love so perfect
 So consistent
