@@ -390,13 +390,31 @@
 
   /** Turn a saved song body back into lyricsFromNodes() input: one node per block.
    *  A one-line block in capitals was a label <p> on the page — section words, but also
-   *  cues like "ALL" and shouted lines — so it is a label here too. */
+   *  cues like "ALL" and shouted lines — so it is a label here too.
+   *  If a multi-line block OPENS with a section label on its own line (e.g. "Chorus"
+   *  or "Verse 1:" followed by the lyrics with no blank line between), split that
+   *  label off as its own node so the lyrics after it become a labelled section rather
+   *  than one huge unlabelled stanza. Songs saved from loveworldmusic.org and some
+   *  older loveworldlyrics.com pages come out this way. */
   function songFileNodes(body) {
-    return body.split(/\n[ \t]*\n/).map(b => b.trim()).filter(Boolean).map(txt => {
-      const multi = txt.includes('\n');
-      const label = !multi && (LM_SECTION_STRICT_RE.test(txt) || (/\p{L}/u.test(txt) && txt === txt.toUpperCase()));
-      return { txt, label, multi };
-    });
+    const out = [];
+    const blocks = body.split(/\n[ \t]*\n/).map(b => b.trim()).filter(Boolean);
+    for (const block of blocks) {
+      if (block.includes('\n')) {
+        const lines = block.split('\n');
+        const head = lines[0].trim();
+        if (head && LM_SECTION_STRICT_RE.test(head)) {
+          const rest = lines.slice(1).join('\n').trim();
+          out.push({ txt: head, label: true, multi: false });
+          if (rest) out.push({ txt: rest, label: false, multi: rest.includes('\n') });
+          continue;
+        }
+      }
+      const multi = block.includes('\n');
+      const label = !multi && (LM_SECTION_STRICT_RE.test(block) || (/\p{L}/u.test(block) && block === block.toUpperCase()));
+      out.push({ txt: block, label, multi });
+    }
+    return out;
   }
 
   /** Split a song file into { title, url, raw } — raw is the cleaned lyrics text for

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Loveworld → ProPresenter",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Extract Loveworld songs, Rhapsody of Realities, and prayer points — formatted for ProPresenter clipboard import",
   "permissions": [
     "activeTab",
