@@ -44,22 +44,28 @@ The extension's auto-classifier handles refrains and vamps when those labels are
 
 ## Line breaks
 
-**One line in the file = one line on the lyric video overlay.**
+**One line in the file = one phrase the song-leader sings as a unit.** The YouTube lyric videos are the reference — they are the way the song is sung in services.
 
-The YouTube lyric videos are the reference. Match the break where the on-screen overlay breaks, even when that means a sentence continues onto the next line. The congregation sees the overlay broken that way, so the file matching it means the ProPresenter slide matches too.
+Match the overlay's line breaks for most lines. When a short tail phrase follows a main phrase and the two together finish one thought, combine them onto one line with a SPACE between them (no period, no comma). That keeps the ProPresenter slide readable as whole thoughts instead of hanging fragments.
 
-Example from Freely (the YouTube "Freely by LoveWorld Singers (Chookar, Lead) - Lyric Video" is the reference recording):
+Example from Freely:
 
 ```
 If I could afford to pay for everything
 You gave to me
-It'd still be with all the wealth
-You gave me freely
+It'd still be with all the wealth You gave me freely
+If I were to estimate or quantify
+The value of Your love
+It'd still be with all the wisdom You gave me
 ```
 
-Do NOT join these into one line even though "If I could afford to pay for everything / You gave to me" is one sentence — the on-screen break is what the song-leader follows and what the slide should show.
+- "If I could afford to pay for everything" and "You gave to me" stay as two lines — each is a full clause of the hypothetical.
+- "It'd still be with all the wealth" and "You gave me freely" are joined with just a space — the second half completes the first.
+- Same pattern on the next thought: "It'd still be with all the wisdom You gave me".
 
-Use commas and periods only where the lyric video uses them (watch the punctuation on screen, not the lyrics-site's wall-of-text). A bare line break between two lines on the same screen already means the second line continues the first; no extra punctuation is needed unless the overlay has it.
+When in doubt, keep the separate lines — the combining is optional and only earns its keep when the tail is short (2–4 words) and the sentence feels incomplete without it.
+
+Use commas only where the sung sentence has an in-breath pause (for vocatives like "Father of love, You truly are"), not for the tail-join above.
 
 ## Capitalisation
 
