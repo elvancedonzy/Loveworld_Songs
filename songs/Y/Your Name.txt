@@ -1,7 +1,8 @@
 TITLE: Your Name
 URL: https://loveworldlyrics.com/song/your-name
 
-Verse
+VERSE
+
 Your name has all power
 Your name has all authority
 Your name, Lord Jesus
@@ -18,7 +19,9 @@ In heaven and the earth
 Nothing can stand Your might
 Mountains crumble
 Doors are open
-Chorus
+
+CHORUS
+
 Lord Jesus
 Lord Jesus
 Awesome wonder

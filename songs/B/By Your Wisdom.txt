@@ -1,7 +1,8 @@
 TITLE: By Your Wisdom
 URL: https://loveworldlyrics.com/song/by-your-wisdom
 
-Verse
+VERSE
+
 By your wisdom
 Kings reign and nobles rule
 By your word
@@ -18,12 +19,16 @@ Your name Lord Jesus
 Has given us dominion
 Your authority and your kingdom
 Shall never pass away
-Chorus
+
+CHORUS
+
 We thank you, Lord Jesus
 We thank you, Lord Jesus
 For the great and the mighty things
 You've done
-Bridge
+
+BRIDGE
+
 You are God of mercy, grace and truth
 The Lord of host is your name
 You are called the God of the whole earth

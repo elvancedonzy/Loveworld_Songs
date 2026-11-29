@@ -13,7 +13,8 @@ You told us to use Your name, Lord
 For nothing changes Your name
 But Your name changes everything
 
-Chorus
+CHORUS
+
 Your name is holy
 Lord of my life, I serve you wholly
 Your Word is Truth and the only
@@ -38,12 +39,7 @@ You told us to use Your name Lord
 For nothing changes Your name
 But your name changes everything
 
-Chorus
-Your name is holy
-Lord of my life, I serve you wholly
-Your Word is Truth and the only
-Yes, we declare
-You are Lord over all
+CHORUS
 
 Your name is holy
 Lord of my life, I serve you wholly
@@ -51,7 +47,14 @@ Your Word is Truth and the only
 Yes, we declare
 You are Lord over all
 
-Bridge
+Your name is holy
+Lord of my life, I serve you wholly
+Your Word is Truth and the only
+Yes, we declare
+You are Lord over all
+
+BRIDGE
+
 I delight in Your warm embrace
 Ever Joyful for Your grace
 You are God to every race
@@ -64,7 +67,8 @@ You are God to every race
 Yes, we declare
 You are Lord over all
 
-Chorus
+CHORUS
+
 Your name is holy
 Lord of my life, I serve you wholly
 Your Word is Truth and the only

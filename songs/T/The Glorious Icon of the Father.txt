@@ -1,14 +1,14 @@
 TITLE: The Glorious Icon of the Father
 URL: https://loveworldlyrics.com/song/the-glorious-icon-of-the-father
 
-Verse 1
-Solo:
+VERSE 1
+
 God, you made yourself visible in human flesh
 Justified and vindicated in the Spirit
 Seen by angels, and your glorious Gospel is preached among the nations believed on by many in this world and taken up in glory
 
-Pre-chorus 1
-All:
+PRE-CHORUS 1
+
 You’re amazing, God
 The everlasting saviour
 Who dwells with us
@@ -17,7 +17,8 @@ Almighty King of glory
 Who gave His all for mankind
 You’re the living God
 
-Chorus
+CHORUS
+
 The glorious icon of the Father
 Nothing compares to your power
 The soon coming King
@@ -27,14 +28,15 @@ You sit on the throne of grace and beauty
 The risen King to you we sing
 Forever, Lord
 
-Verse 2
-Solo:
+VERSE 2
+
 In you all things were created in the universe
 Things in heaven and on earth, seen and unseen
 Whether thrones, powers, rulers or authorities
 All were created by you and for you Lord
 
-Pre-chorus 2
+PRE-CHORUS 2
+
 Begotten Son of God
 You hold the highest authority
 Yet, reign in us
@@ -43,7 +45,8 @@ You made us your righteousness
 And gave your life of glory,
 Benevolent God
 
-Chorus
+CHORUS
+
 The glorious icon of the Father
 Nothing compares to your power
 The soon coming King
@@ -53,21 +56,21 @@ You sit on the throne of grace and beauty
 The risen King to you we sing
 Forever, Lord
 
-Bridge
-Solo:
+BRIDGE
+
 In your love and your grace
 We are glorified and justified
 In your majesty
 We are beautified and magnified
 
-All:
 In your glorious truth
 We’re made your righteousness,
 Guiltless and sinless
 Lord Jesus
 You are holy and so pure
 
-Chorus
+CHORUS
+
 The glorious icon of the Father
 Nothing compares to your power
 The soon coming King
@@ -83,7 +86,6 @@ You’re forever, Lord
 
 VERSE 1
 
-Solo:
 God, you made yourself visible in human flesh
 
 Justified and vindicated in the Spirit
@@ -91,7 +93,6 @@ Seen by angels, and your glorious Gospel is preached among the nations believed 
 
 PRE-CHORUS 1
 
-All:
 You're amazing, God
 The everlasting saviour
 Who dwells with us
@@ -114,7 +115,6 @@ Forever, Lord
 
 VERSE 2
 
-Solo:
 In you all things were created in the universe
 Things in heaven and on earth, seen and unseen
 Whether thrones, powers, rulers or authorities
@@ -144,13 +144,11 @@ Forever, Lord
 
 BRIDGE
 
-Solo:
 In your love and your grace
 We are glorified and justified
 In your majesty
 We are beautified and magnified
 
-All:
 In your glorious truth
 We're made your righteousness,
 

@@ -1,7 +1,8 @@
 TITLE: You've Established Our Lives
 URL: https://loveworldlyrics.com/song/you-ve-established-our-lives
 
-Verse
+VERSE
+
 Holy, holy, holy God
 Righteous, just, forever true
 Faithful and loving you are to us
@@ -13,7 +14,9 @@ We rejoice, we are glad
 And give you glory
 For everything with breath
 Bows to your name
-Chorus
+
+CHORUS
+
 You've established our lives
 In you we live and move
 In you we have our very being
@@ -24,7 +27,9 @@ In you we live and move
 In you we have our very being
 You've been gracious and kind to us
 Lord Jesus, we are grateful to you
-Vamp
+
+VAMP
+
 We praise you with a grateful heart
 We praise you with our hands held high
 We praise you with a joyful shout

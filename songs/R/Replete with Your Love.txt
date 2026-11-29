@@ -1,8 +1,8 @@
 TITLE: Replete with Your Love
 URL: https://loveworldlyrics.com/song/hs-oct-2026-d3-replete-with-your-love
 
-Verse 1
-Solo:
+VERSE 1
+
 The anointed One You are, oh Lord
 Who is above all governments and kingdoms
 You’re the wonderful counsellor
@@ -30,7 +30,6 @@ Blessing and glory are Yours eternally
 
 VERSE 2
 
-Solo:
 The sun of righteousness that beams on us
 The light of life that shines through us
 The glory of Your word is our dwelling place
@@ -55,14 +54,13 @@ We are replete with Your love
 And complete in You, forevermore
 Blessing and glory are Yours eternally
 
-Bridge
-Solo:
+BRIDGE
+
 The wonder of ages, seasons, and time
 The timeless pride of heaven
 Eternal treasure, of the earth
 Your reign is for everlasting
 
-All:
 Perfection of beauty, You are
 And the joy of all generation
 To You be glory, honour and power forever

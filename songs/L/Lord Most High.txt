@@ -1,8 +1,8 @@
 TITLE: Lord Most High
 URL: https://loveworldmusic.org/loveworldlyrics?view=detail&song=2bc050f9-ec06-4e04-a936-f4c49e0cbd77
 
-Verse 1
-Solo:
+VERSE 1
+
 In the depth of Your word
 Lies the fountain of life from which I drink
 Your overwhelming presence is the light
@@ -13,7 +13,8 @@ My mouth is filled with joy
 For the victories You have given me
 I thank You from the depths of my heart
 
-Chorus
+CHORUS
+
 You are the Lord, God Most High
 Heaven and earth bow before You
 And all creation tremble
@@ -23,8 +24,8 @@ Holy and true
 Blessed be Your name
 Blessed be Your name
 
-Verse 2
-Solo:
+VERSE 2
+
 I am overwhelmed with awesome reverence
 As I think of Your holiness Almighty God
 I am totally lost in thoughts of Your greatness
@@ -34,7 +35,8 @@ As the testimonies of Your goodness to me are endless
 Unto you, I lift my hands in praise
 I thank You from the depth of my heart
 
-Chorus
+CHORUS
+
 You are the Lord, God Most High
 Heaven and earth bow before You
 And all creation tremble
@@ -44,8 +46,8 @@ Holy and true
 Blessed be Your name
 Blessed be Your name
 
-Bridge
-All:
+BRIDGE
+
 You are too awesome
 
 For words to define

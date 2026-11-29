@@ -1,7 +1,8 @@
 TITLE: Joy To The World
 URL: https://loveworldlyrics.com/song/joy-to-the-world
 
-Verse 1
+VERSE 1
+
 Joy to the World
 Our saviour is born
 Born to give life
@@ -10,7 +11,9 @@ I'll Tell of His goodness
 I'll Tell of His Love
 I'll Tell everybody
 The saviour is born
-Chorus
+
+CHORUS
+
 Jesus is born today -3x
 We Worship Christ The King
 Jesus is born today - 3x
@@ -19,7 +22,9 @@ Jesus is born today - 3x
 We Worship Christ The King
 Jesus is born today - 3x
 We Worship Christ Our King
-Bridge
+
+BRIDGE
+
 Adore Him
 Adore Him
 Adore Him

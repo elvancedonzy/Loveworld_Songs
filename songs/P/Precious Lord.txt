@@ -1,7 +1,8 @@
 TITLE: Precious Lord
 URL: https://loveworldlyrics.com/song/precious-lord
 
-Verse
+VERSE
+
 My precious Lord
 You are so great
 My strength my fortress
@@ -18,7 +19,9 @@ Lord, You conquered death
 Hell and the grave
 Dear Lord Jesus
 God over all
-Chorus
+
+CHORUS
+
 Your kingdom is established in the quarters of my heart
 Your presence in my life has set me far apart
 In Your graciousness and love

@@ -1,7 +1,8 @@
 TITLE: Dearest Shepherd
 URL: https://loveworldlyrics.com/song/dearest-shepherd-3
 
-Verse 1
+VERSE 1
+
 Lord, you’re our dearest
 shepherd
 And so we shall not want
@@ -25,7 +26,8 @@ Just as you said, you would
 All that we would desire,
 You willed it all to us
 
-Verse 2
+VERSE 2
+
 We’re not afraid of what’s
 before us
 The life we now live is by faith
@@ -51,7 +53,6 @@ Just as you said, you would
 All that we would desire,
 You willed it all to usOutro:
 
-Solo:
 All we’ve known
 Is your voice
 And there’s not been a feeble

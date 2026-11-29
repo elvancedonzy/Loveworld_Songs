@@ -1,7 +1,8 @@
 TITLE: We Rejoice
 URL: https://loveworldlyrics.com/song/we-rejoice
 
-Verse
+VERSE
+
 There's excitement in the air
 Shouts of victory everywhere
 Shouts of joy in the atmosphere
@@ -11,7 +12,9 @@ There's rejoicing in the air
 Singing dancing everywhere
 Overflowing joy to share
 We're celebrating the name of Jesus
-Chorus
+
+CHORUS
+
 We sing
 We shout there's joy in the air
 Celebrate, Jubilate,

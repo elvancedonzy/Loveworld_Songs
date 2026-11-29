@@ -1,7 +1,8 @@
 TITLE: More Than A Wonder To Me
 URL: https://loveworldlyrics.com/song/more-than-a-wonder-to-me
 
-Verse 1
+VERSE 1
+
 You're more than a feeling
 More than a thought
 You're more than conviction
@@ -10,7 +11,9 @@ If I summed up every knowledge
 About you,
 You'd still be more
 More than a wonder to me
-Chorus
+
+CHORUS
+
 God of glory,
 All the honour
 Adoration
@@ -19,7 +22,9 @@ All the glory
 All the honour
 Adoration and
 Power belong to you
-Verse 2
+
+VERSE 2
+
 King of creation
 Wondrously great
 You made the particles of the wind
@@ -27,7 +32,9 @@ If I summed up every knowledge
 About You,
 You'd still be more
 More than a wonder to me
-Chorus
+
+CHORUS
+
 God of glory,
 All the honour
 Adoration
@@ -36,7 +43,9 @@ All the glory
 All the honour
 Adoration and
 Power belong to you
-Bridge
+
+BRIDGE
+
 You're still more,
 more than I can think
 You are more, more than I can say

@@ -1,7 +1,8 @@
 TITLE: Beautiful.mp3
 URL: https://loveworldlyrics.com/song/beautiful-mp3
 
-Verse
+VERSE
+
 Lord you are the king of glory
 I've seen your great work
 Great in counsel
@@ -9,17 +10,23 @@ Mighty in your deeds
 Wrapped in glory and in majesty
 I bless you Lord
 You're worthy of all praise
-Pre-chorus
+
+PRE-CHORUS
+
 Sovereign Lord
 All sufficient one
 Most high God
 In all the earth
-Chorus
+
+CHORUS
+
 Lord Jesus, you are beautiful
 Lord Jesus, you are wonderful
 Lord Jesus, you are glorious
 Lord Jesus, you're my life
-Refrain
+
+REFRAIN
+
 I worship you forever
 Lamb of God
 I lift my hands in adoration

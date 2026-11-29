@@ -1,7 +1,8 @@
 TITLE: Christmas in the Air
 URL: https://loveworldlyrics.com/song/christmas-in-the-air
 
-Chorus
+CHORUS
+
 Christmas in the air
 Star lights everywhere
 Joyful tunes we hear
@@ -9,7 +10,9 @@ Of the Saviour's birth
 Morning, noon, and night
 Let the Joy-bells ring aloud
 The King is born today
-Verse 1
+
+VERSE 1
+
 It's Christmas here again
 Holiday people say
 The kids are playing games
@@ -18,7 +21,9 @@ Melodies from our hearts
 Sounds of happiness here and there
 It's all about the virgin birth
 That's why we celebrate
-Chorus
+
+CHORUS
+
 Christmas In the air
 Star lights everywhere
 Joyful tunes we hear
@@ -33,7 +38,9 @@ Resp: Rejoice
 Call: Rejoice
 Resp: Rejoice
 It is Christmas time
-Verse 2
+
+VERSE 2
+
 Wise men from the east
 Travelled from afar
 To see the little baby
@@ -42,7 +49,9 @@ With precious gifts in their hand
 And their eyes look to the sky
 They bow their knees before the King
 That's why we celebrate
-Chorus
+
+CHORUS
+
 Christmas In the air
 Star lights everywhere
 Joyful tunes we hear
@@ -50,14 +59,18 @@ Of the saviour's birth
 Morning, noon, and night
 Let the Joy-bells ring aloud
 The King is born today
-Bridge
+
+BRIDGE
+
 Let's all come together
 With joy in our hearts
 Let's embrace one another
 It's a season of love, full of sharing
 And giving to all
 Interlude
-Refrain
+
+REFRAIN
+
 Spread love everywhere
 This gift they can't resist
 So pure, we freely give
