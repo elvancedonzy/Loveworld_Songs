@@ -238,6 +238,17 @@ check('64 one-line capitals blocks are labels, as on the page (lower case, numbe
 var cue = [lab('SOLO')].concat(v1.map(s)).concat([lab('ALL')]).concat(ch.map(s));
 o = parseSongFile(songFile(cue)).raw;
 check('64b a cue label between one-line paragraphs is not joined into the stanza', o === txt(cue) && o.indexOf(v1[3] + '\n\nALL') >= 0, o);
+// 66: a block that opens with a section label on its own line, followed by lyrics
+// with no blank line between, is split so the label becomes its own node.
+// Happens for songs saved from loveworldmusic.org ("Verse:") and the current
+// loveworldlyrics.com SPA ("Chorus" with inline content).
+g = songFileNodes('Chorus\nGlory in the highest\nGlory to the King').map(function (n) { return (n.label ? 'L:' : '-:') + n.txt.split('\n')[0]; }).join(' | ');
+check('66 label-on-first-line is split from inline lyrics', g === 'L:Chorus | -:Glory in the highest', g);
+g = songFileNodes('Verse:\nLine one\nLine two\n\nChorus:\nChorus a\nChorus b').map(function (n) { return (n.label ? 'L:' : '-:') + n.txt.split('\n')[0]; }).join(' | ');
+check('66b trailing-colon labels ("Verse:", "Chorus:") are split too', g === 'L:Verse: | -:Line one | L:Chorus: | -:Chorus a', g);
+// 66c: an already-well-formatted body is left exactly as before.
+g = songFileNodes('VERSE 1\n\nLine one\nLine two\n\nCHORUS\n\nChorus a\nChorus b').map(function (n) { return (n.label ? 'L:' : '-:') + n.txt.split('\n')[0]; }).join(' | ');
+check('66c already-formatted bodies are unchanged by the split', g === 'L:VERSE 1 | -:Line one | L:CHORUS | -:Chorus a', g);
 g = [gitHubSongKind('github.com', '/elvancedonzy/Loveworld_Songs/blob/main/songs/T/The%20Only%20Mediator.txt'),
   gitHubSongKind('github.com', '/someone/fork/blob/refs/heads/main/songs/A/A%20Song.txt'),
   gitHubSongKind('raw.githubusercontent.com', '/elvancedonzy/Loveworld_Songs/refs/heads/main/songs/T/The%20Only%20Mediator.txt'),
