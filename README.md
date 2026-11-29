@@ -7,6 +7,12 @@ Tools for learning the Loveworld Singers songs and putting them into ProPresente
 
 Neither one stores lyrics. You read the words on the song sites, which own them.
 
+## House style for song files
+
+See [FORMATTING.md](FORMATTING.md) for the rules every file in `songs/` follows — section labels, the "one complete phrase per line with commas" rule, divine-name capitalisation, cue markers to drop, and how the catalogue columns are derived from the file content.
+
+A log of SPA bad-save files that were deleted (and that will be re-created when the scraper runs with real lyrics) is in [docs/deleted-bad-saves.md](docs/deleted-bad-saves.md).
+
 ## Folder structure
 
 ```
