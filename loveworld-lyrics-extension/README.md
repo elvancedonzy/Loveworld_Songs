@@ -26,6 +26,7 @@ The site's lyric data is often messy. The extension handles:
 - **Line-by-line songs**: lines are joined into blocks, so slides get up to 4 lines instead of one.
 - **Label on the stanza's first line**: when a stanza opens with a section word on its own line (e.g. `Chorus` or `Verse:` with the lyrics on the next line and no blank line between), the label is split off so the lyrics after it form a labelled section. Songs saved from loveworldmusic.org and many current loveworldlyrics.com files arrive that way.
 - **Bad SPA saves on GitHub**: a song file (or raw file view) whose body is loveworldlyrics.com's single-page-app loading chrome ("Loveworld Lyrics Plus App is here...", "Lyrics being written out...") — captured by a scrape taken before the real lyrics mounted — is recognised and reported with a clear message instead of being read as a tiny, garbled song.
+- **A stanza written down once per time it's sung**: when a saved file repeats an identical multi-line stanza back to back with no new label between (e.g. a 3×-repeated chorus written as three copies in a row — this happens when a file is rebuilt from a video that sings a section more than once), reading the file keeps just one copy; ProPresenter repeats the group on its own. This only applies to saved files — a live loveworldlyrics.com page that genuinely shows a stanza more than once is left exactly as the site has it.
 - **Label notes**: notes like "TAKEN TWICE", "x2", "(once)", "FOUR TIMES", "In Harmony" and "VERSE END" become the right group (VERSE END → Ending).
 - **Slash labels**: labels such as "REFRAIN/PAN" are read as labels.
 - **Refrain**: a "REFRAIN" label becomes Chorus. If the song also has a Chorus label, it becomes Bridge, or Vamp when Bridge is taken too.
@@ -49,6 +50,6 @@ From this folder:
 python tests/run_tests.py
 ```
 
-This runs 83 offline checks against `extension/content.js` and exits 1 if any fail. It needs Python 3 and [Node.js](https://nodejs.org) on Windows, macOS or Linux; on macOS without Node it uses the built-in JavaScriptCore. On macOS and Linux, `sh tests/run-tests.sh` does the same. The test lines are invented placeholders, not real lyrics.
+This runs 88 offline checks against `extension/content.js` and exits 1 if any fail. It needs Python 3 and [Node.js](https://nodejs.org) on Windows, macOS or Linux; on macOS without Node it uses the built-in JavaScriptCore. On macOS and Linux, `sh tests/run-tests.sh` does the same. The test lines are invented placeholders, not real lyrics.
 
 `reports/` holds the results of checking every song page on loveworldlyrics.com: status, slide counts and any flags. It contains no lyrics.

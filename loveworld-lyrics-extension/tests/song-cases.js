@@ -215,7 +215,6 @@ function songFile(kids) {
 var fixtures = {
   '1 per-line + grouped': [lab('VERSE 1')].concat(v1.map(s)).concat([lab('CHORUS')]).concat(ch.map(s)).concat([M.apply(null, v1), M.apply(null, ch)]),
   '2 reverse order': [M.apply(null, v1), M.apply(null, ch), M.apply(null, v1)].concat([lab('VERSE 1')]).concat(v1.map(s)).concat([lab('CHORUS')]).concat(ch.map(s)),
-  '5 chorus repeats': [lab('VERSE 1')].concat(v1.map(s)).concat([lab('CHORUS')]).concat(ch.map(s)).concat([M.apply(null, ch), M.apply(null, ch)]),
   '8 mixed split': kids8,
   '10 whole song 3x': am.concat(am).concat(am),
   '13 labeled song repeated': [lab('VERSE 1'), am[0], lab('CHORUS'), am[2], lab('VERSE 1'), am[0], lab('CHORUS'), am[2]],
@@ -226,6 +225,21 @@ Object.keys(fixtures).forEach(function (k) {
   var file = parseSongFile(songFile(fixtures[k])).raw;
   check('60 file reads like the page: ' + k, file === page, file);
 });
+// 60b/60c: the one case that is DELIBERATELY NOT read like the page. This reuses the exact
+// shape of test 5 above (a grouped chorus block written down 3 times in a row, same as a
+// video-rebuild agent singing-and-transcribing a 3x-repeated chorus) to show the two paths
+// now disagree on purpose:
+//  - the live page (lyricsFromNodes, via txt()) keeps all 3 — that is what the page's own
+//    DOM actually has, and test 5 above already locks this in as existing behaviour.
+//  - a FILE with the identical shape is read with just ONE copy: parseSongFile runs
+//    dropAdjacentRepeatedStanzas first (the live-page path never calls it). ProPresenter
+//    repeats the group on its own, so the saved file only needs the section once — see
+//    FORMATTING.md.
+var chorusRepeatsFixture = [lab('VERSE 1')].concat(v1.map(s)).concat([lab('CHORUS')]).concat([M.apply(null, ch), M.apply(null, ch), M.apply(null, ch)]);
+var chorusRepeatsPage = txt(chorusRepeatsFixture);
+var chorusRepeatsFile = parseSongFile(songFile(chorusRepeatsFixture)).raw;
+check('60b live page keeps a stanza repeated 3x (unchanged)', count(chorusRepeatsPage, ch[0]) === 3, chorusRepeatsPage);
+check('60c a FILE with the same stanza repeated 3x is read back with one copy', count(chorusRepeatsFile, ch[0]) === 1 && chorusRepeatsFile.indexOf('CHORUS') >= 0, chorusRepeatsFile);
 var sf = parseSongFile('﻿TITLE: The Placeholder\r\nURL: https://loveworldmusic.org/x\r\n\r\nVERSE 1\r\n\r\nline a\r\nline b\r\n\r\nCHORUS\r\n\r\nline c\r\nline d', 'From Name');
 check('61 header read, CRLF and BOM handled', sf.title === 'The Placeholder' && sf.url === 'https://loveworldmusic.org/x'
   && sf.raw === 'VERSE 1\n\nline a\nline b\n\nCHORUS\n\nline c\nline d', sf.raw);
@@ -258,6 +272,16 @@ g = [gitHubSongKind('github.com', '/elvancedonzy/Loveworld_Songs/blob/main/songs
   gitHubSongKind('example.com', '/x/y/blob/main/songs/A.txt'),
   gitHubSongKind('github.com', '/x/y/blob/main/songs/W/Who%20Is%20Like%20You%3F.txt')].join(',');
 check('65 song file pages recognised, other GitHub pages not', g === 'blob,blob,raw,,,,,blob', g);
+
+// 68: dropAdjacentRepeatedStanzas (used only when reading a saved file, see 60c above).
+g = dropAdjacentRepeatedStanzas([{ txt: 'CHORUS', label: true }, { txt: 'line a\nline b', label: false, multi: true }, { txt: 'line a\nline b', label: false, multi: true }, { txt: 'line a\nline b', label: false, multi: true }]).length;
+check('68 three identical adjacent stanzas under one label collapse to one copy', g === 2, String(g));
+g = dropAdjacentRepeatedStanzas([{ txt: 'Hallelujah', label: false, multi: false }, { txt: 'VERSE 2', label: true }, { txt: 'Hallelujah', label: false, multi: false }]).length;
+check('68b a short one-line repeat (no newline) across a label boundary is never merged', g === 3, String(g));
+g = dropAdjacentRepeatedStanzas([{ txt: 'CHORUS', label: true }, { txt: 'line a\nline b', label: false, multi: true }, { txt: 'CHORUS', label: true }, { txt: 'line a\nline b', label: false, multi: true }]).length;
+check('68c the SAME label repeated between two copies is left alone (not collapsed)', g === 4, String(g));
+g = dropAdjacentRepeatedStanzas([{ txt: 'VERSE 1', label: true }, { txt: 'line a\nline b', label: false, multi: true }, { txt: 'VERSE 2', label: true }, { txt: 'line a\nline b', label: false, multi: true }]).length;
+check('68d an identical stanza under a DIFFERENT later label is left alone', g === 4, String(g));
 
 // 67: the loveworldlyrics.com SPA shell, captured before the lyrics mounted, is
 // recognised as not-a-song when the body is short; a real (long) song that happens

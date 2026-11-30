@@ -414,6 +414,31 @@
       const label = !multi && (LM_SECTION_STRICT_RE.test(block) || (/\p{L}/u.test(block) && block === block.toUpperCase()));
       out.push({ txt: block, label, multi });
     }
+    return dropAdjacentRepeatedStanzas(out);
+  }
+
+  /** A saved file's stanza written down once per time the song repeats it, back to back,
+   *  instead of once — e.g. a 3×-repeated chorus arriving as three identical multi-line
+   *  paragraphs in a row with no new label between them. This happens when a file is rebuilt
+   *  by hand or by an agent from a video that sings a section more than once: ProPresenter
+   *  already repeats a group on its own, so the file only needs the section once. Drop an
+   *  adjacent repeat of a stanza (2+ lines, so a short ad-lib like "Hallelujah" between two
+   *  genuinely separate parts of a song is never merged into one). A label node between two
+   *  copies always resets the check — even the same label twice ("CHORUS" ... "CHORUS") — so
+   *  this never reaches across an actual section boundary.
+   *  Only applied to saved files (here), never to the live page: a live loveworldlyrics.com
+   *  rendering that happens to show a stanza more than once is left exactly as the site has
+   *  it (see lyricsFromNodes, used by the live extractor, which does not call this). */
+  function dropAdjacentRepeatedStanzas(nodes) {
+    const out = [];
+    let prevText = null;
+    for (const n of nodes) {
+      if (n.label) { out.push(n); prevText = null; continue; }
+      const t = n.txt.trim();
+      if (t.includes('\n') && t === prevText) continue;
+      prevText = t;
+      out.push(n);
+    }
     return out;
   }
 

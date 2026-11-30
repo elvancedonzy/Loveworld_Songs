@@ -82,6 +82,8 @@ The extension handles repeated choruses — a chorus that is sung three times is
 
 Dedup when the scrape captured the whole song twice (common with the old `.lyrics-scroll` layout — once per-line, once joined). When the file's non-blank lines contain each lyric line two or more times with no real reason, collapse to one copy.
 
+**As of v1.4.0, the extension does this for you when it reads a saved file.** If a file has the same multi-line stanza written down two or more times in a row with no new label between (the mistake a hand or agent rewrite can make when a video sings a section several times), the extension keeps just the first copy automatically — you don't have to catch it yourself before committing. It only collapses stanzas of 2+ lines (a short one-line ad-lib like "Hallelujah" is never merged), and only when there's no label between the copies, so a genuine second verse that happens to share wording with an earlier one is never touched. This is file-reading behaviour only — a live loveworldlyrics.com page that actually shows a stanza repeated is left exactly as the site has it, since that's the real page content, not an authoring mistake.
+
 ## Cue markers to drop
 
 Remove lines that are performance cues, not lyrics:
