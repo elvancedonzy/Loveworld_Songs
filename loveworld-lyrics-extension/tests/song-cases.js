@@ -259,4 +259,13 @@ g = [gitHubSongKind('github.com', '/elvancedonzy/Loveworld_Songs/blob/main/songs
   gitHubSongKind('github.com', '/x/y/blob/main/songs/W/Who%20Is%20Like%20You%3F.txt')].join(',');
 check('65 song file pages recognised, other GitHub pages not', g === 'blob,blob,raw,,,,,blob', g);
 
+// 67: the loveworldlyrics.com SPA shell, captured before the lyrics mounted, is
+// recognised as not-a-song when the body is short; a real (long) song that happens
+// to share a phrase is never mistaken for one.
+check('67 SPA shell body recognised as a bad save', isSpaShellBody('Loveworld Lyrics Plus App is here — be the first to try the new features!\nGet the App\nSearch a lyric\nAll 1501 songs'), '');
+check('67b "lyrics being written out" placeholder recognised', isSpaShellBody('Lyrics being written out. Our catalogue updates in the background, so the full words will appear here soon.\n\nNotice a mistake in the lyrics or audio? You can report any issue at the bottom of the page to help us correct it.'), '');
+check('67c empty body is not a shell (that is the empty-file case, handled elsewhere)', !isSpaShellBody(''), '');
+check('67d a real, longer song body is never flagged even if a line happens to mention "songs"', !isSpaShellBody(Array(30).fill('A real lyric line about songs and worship and grace').join('\n')), '');
+check('67e a normal short song is not flagged just for being short', !isSpaShellBody('VERSE\nJesus You are my all\nMy everything'), '');
+
 print('\n' + P + ' passed, ' + F + ' failed');

@@ -417,6 +417,18 @@
     return out;
   }
 
+  /** Markers from loveworldlyrics.com's single-page-app shell: text an automated fetch
+   *  captures when it reads the page before the lyrics have mounted. A file (or a GitHub
+   *  song page) whose body is mostly this is not a song — it's a snapshot of the app's
+   *  loading chrome. Matched against the file body only (not the TITLE:/URL: header),
+   *  and only treated as a bad save when the body is short, so a real song that happens
+   *  to mention one of these phrases in passing is never mistaken for one. */
+  const LM_SPA_SHELL_RE = /loveworld lyrics plus app is here|lyrics being written out|our catalogue updates in the background|search a lyric|all \d{3,4} songs|notice a mistake in the lyrics/i;
+  function isSpaShellBody(body) {
+    const t = (body || '').trim();
+    return t.length > 0 && t.length < 600 && LM_SPA_SHELL_RE.test(t);
+  }
+
   /** Split a song file into { title, url, raw } — raw is the cleaned lyrics text for
    *  parseLoveworldMusicLyrics(). fallbackTitle is used when there is no TITLE: line. */
   function parseSongFile(fileText, fallbackTitle) {
@@ -461,6 +473,11 @@
 
     let name = location.pathname.split('/').pop();
     try { name = decodeURIComponent(name); } catch (e) { /* keep as is */ }
+    const headerEnd = text.search(/\n\s*\n/);
+    const bodyOnly = headerEnd >= 0 ? text.slice(headerEnd) : text;
+    if (isSpaShellBody(bodyOnly)) {
+      throw new Error('This file only holds placeholder text from the lyrics site, saved before the real lyrics were published — not an actual song yet.');
+    }
     const file = parseSongFile(text, name.replace(/\.txt$/i, ''));
     const parsed = parseLoveworldMusicLyrics(file.raw);
     if (parsed.hasLabels && parsed.sections.length) {
