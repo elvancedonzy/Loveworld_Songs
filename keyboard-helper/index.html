@@ -278,7 +278,8 @@
     var r = recents.map(byTitle).filter(function (i) { return i >= 0 && favs.indexOf(songs[i].title) < 0; }).slice(0, 6);
     group(box, 'Favourites', f);
     group(box, 'Recent', r);
-    group(box, 'All songs (' + songs.length + ')', songs.map(function (s, i) { return i; }));
+    if (!f.length && !r.length) box.appendChild(el('div', 'none', 'Start typing a song name. ' + songs.length + ' songs.'));
+    else box.appendChild(el('div', 'none', 'Start typing to search all ' + songs.length + ' songs.'));
   }
 
   function showFinder(on) {
