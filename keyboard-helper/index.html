@@ -113,6 +113,13 @@
   .mixnote { font-size: .85rem; color: var(--warn); margin: 0 0 8px; }
   .mixnote a { color: var(--warn); font-weight: 700; }
   .lyrics { white-space: pre-line; color: var(--ink); }
+  .ln { margin: 0 0 14px; }
+  .ln .chords { margin: 0 0 2px; gap: 4px; }
+  .ln .ch { min-width: 2.4em; padding: 2px 8px; border-radius: 9px; }
+  .ln .ch b { font-size: 1.05em; } .ln .ch small { font-size: .8rem; }
+  .ln .txt { color: var(--ink); }
+  .ln.gap { height: 10px; margin: 0; }
+  .lineNote { font-size: .85rem; color: var(--muted); margin: 0 0 10px; }
   .note { font-size: .85rem; color: var(--muted); margin: 6px 2px; }
 
   details.more { margin-top: 22px; }
@@ -162,6 +169,10 @@
         <button type="button" class="textbtn" id="modeNum" aria-pressed="true">Numbers</button>
         <button type="button" class="textbtn" id="modeLet" aria-pressed="false">Letters</button>
       </div>
+      <div class="seg" role="group" aria-label="Where to show chords">Chords
+        <button type="button" class="textbtn" id="plLine" aria-pressed="true">Every line</button>
+        <button type="button" class="textbtn" id="plOnce" aria-pressed="false">Once</button>
+      </div>
       <div class="seg" role="group" aria-label="Text size">Text
         <button type="button" class="textbtn" id="smaller" aria-label="Smaller text">A&minus;</button>
         <button type="button" class="textbtn" id="bigger" aria-label="Bigger text">A+</button>
@@ -192,7 +203,7 @@
               ['F#', 'F#/Gb'], ['G', 'G'], ['G#', 'G#/Ab'], ['A', 'A'], ['A#', 'A#/Bb'], ['B', 'B']];
   var songs = window.KH_SONGS || [];
   var $ = function (id) { return document.getElementById(id); };
-  var state = { song: null, key: 'C', onlyC: false, size: 18, mode: 'numbers' };
+  var state = { song: null, key: 'C', onlyC: false, size: 18, mode: 'numbers', perLine: true };
   var keyBtns = [];
 
   function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -349,6 +360,8 @@
     document.body.style.fontSize = state.size + 'px';
     $('modeNum').setAttribute('aria-pressed', String(state.mode === 'numbers'));
     $('modeLet').setAttribute('aria-pressed', String(state.mode === 'letters'));
+    $('plLine').setAttribute('aria-pressed', String(state.perLine));
+    $('plOnce').setAttribute('aria-pressed', String(!state.perLine));
     if (songs[state.song]) { drawSongBar(); update(); }
   }
 
@@ -416,7 +429,24 @@
         c.appendChild(el('b', '', top)); c.appendChild(el('small', '', sub));
         row.appendChild(c);
       });
-      box.appendChild(row);
+      var lineChips = [];
+      nums.forEach(function (n, i) { if (!KH.isRepeat(n) && n !== '|') lineChips.push({ n: n, l: letters[i] }); });
+      if (state.perLine && lineChips.length) {
+        var per = lineChips.slice(0, 4);
+        box.appendChild(el('p', 'lineNote', 'These chords repeat over each line. Where the chord changes inside a line is for your ear to place.'));
+        sec.lines.forEach(function (ln) {
+          if (!ln.trim()) { box.appendChild(el('div', 'ln gap')); return; }
+          var d = el('div', 'ln'), cr = el('div', 'chords');
+          per.forEach(function (c) {
+            var chip = el('span', KH.isMixed(c.n) ? 'ch alt' : 'ch');
+            chip.appendChild(el('b', '', state.mode === 'numbers' ? c.n : c.l)); chip.appendChild(el('small', '', state.mode === 'numbers' ? c.l : c.n));
+            cr.appendChild(chip);
+          });
+          d.appendChild(cr); d.appendChild(el('div', 'txt', ln.trim())); box.appendChild(d);
+        });
+      } else {
+        box.appendChild(row);
+      }
       if (mixed.length) {
         var mn = el('div', 'mixnote', 'Mixed-in chord: ');
         mixed.forEach(function (n, i) {
@@ -425,7 +455,7 @@
         });
         box.appendChild(mn);
       }
-      box.appendChild(el('div', 'lyrics', sec.lines.join('\n')));
+      if (!(state.perLine && lineChips.length)) box.appendChild(el('div', 'lyrics', sec.lines.join('\n')));
       sheet.appendChild(box);
     });
   }
@@ -465,6 +495,8 @@
   $('cancel').onclick = function () { if (state.song != null) go(songHash(state.song)); };
   $('onlyC').onchange = function () { state.onlyC = this.checked; store('kh-onlyC', this.checked ? '1' : '0'); update(); };
   $('modeNum').onclick = function () { state.mode = 'numbers'; store('kh-mode', state.mode); render(); };
+  $('plLine').onclick = function () { state.perLine = true; store('kh-perline', '1'); render(); };
+  $('plOnce').onclick = function () { state.perLine = false; store('kh-perline', '0'); render(); };
   $('modeLet').onclick = function () { state.mode = 'letters'; store('kh-mode', state.mode); render(); };
   $('bigger').onclick = function () { state.size = Math.min(40, state.size + 2); store('kh-size', state.size); render(); };
   $('smaller').onclick = function () { state.size = Math.max(14, state.size - 2); store('kh-size', state.size); render(); };
@@ -481,6 +513,7 @@
   state.onlyC = load('kh-onlyC') === '1'; $('onlyC').checked = state.onlyC;
   state.size = Math.min(40, Math.max(14, Math.round(+load('kh-size') || 18)));
   if (load('kh-mode') === 'letters') state.mode = 'letters';
+  if (load('kh-perline') === '0') state.perLine = false;
   drawChart(); buildKeys();
   try {
     if (findByHash(location.hash) < 0 && location.hash !== '#find') {
