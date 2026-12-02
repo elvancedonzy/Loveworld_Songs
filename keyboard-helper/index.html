@@ -116,11 +116,11 @@
   .mixnote { font-size: .85rem; color: var(--warn); margin: 0 0 8px; }
   .mixnote a { color: var(--warn); font-weight: 700; }
   .lyrics { white-space: pre-line; color: var(--ink); font-size: 1.45em; line-height: 1.45; }
-  .ln { margin: 0 0 22px; }
+  .ln { margin: 0 0 16px; }
   .ln .chords { margin: 0 0 2px; gap: 4px; }
   .ln .ch { min-width: 2.4em; padding: 2px 8px; border-radius: 9px; }
-  .ln .ch { min-width: 3em; padding: 4px 12px; }
-  .ln .ch b { font-size: 1.6em; line-height: 1.1; } .ln .ch small { font-size: .85em; }
+  .ln .ch { min-width: 2.6em; padding: 2px 8px; }
+  .ln .ch b { font-size: 1.35em; line-height: 1.05; } .ln .ch small { font-size: .75em; }
   .ln .txt { color: var(--ink); font-size: 1.45em; line-height: 1.35; }
   .ln.gap { height: 10px; margin: 0; }
   .lineNote { font-size: .85rem; color: var(--muted); margin: 0 0 10px; }
@@ -393,7 +393,7 @@
     ban.appendChild(el('p', 'sounds', 'It sounds in ' + real + '. Tell the band: ' + real + '.'));
 
     var si = $('stripIn'); si.textContent = '';
-    si.appendChild(document.createTextNode('Finger in ' + p.play)); si.appendChild(document.createTextNode('Transpose ' + signed(p.transpose)));
+    si.appendChild(el('span', '', 'Finger in ' + p.play)); si.appendChild(el('span', '', 'Transpose ' + signed(p.transpose)));
     si.appendChild(el('span', '', 'Sounds in ' + real));
 
     var note = $('songNote'); note.textContent = '';
