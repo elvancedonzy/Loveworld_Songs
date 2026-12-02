@@ -1,0 +1,21 @@
+{
+ "slug": "what-a-night",
+ "title": "What a Night",
+ "songFile": "songs/W/What a Night.txt",
+ "videoId": "Xx7VkQmvFlU",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": "Em",
+ "corr": 0.64,
+ "windows": [
+  "E 0.83",
+  "E 0.81",
+  "G 0.53",
+  "G 0.62"
+ ],
+ "loop": "1 5 1 x4; 3m 6m 3m x3; 3m 4 6m x2",
+ "seq": "2m 3m 6m 3m 1 6m 2m 3m 4 6m 1 6m 5 3m 6m 3m 4 2m 5 2m 1 5 1 3m 6m 3m 2m 6m 3m 6m 1 5 6m 3m 2m 6m 1 5 1 5 1 4 1 5 1 3m 4 6m 5 1 5 4 1 3m 6m 4 3m 4 1",
+ "secs": 180,
+ "confidence": "low",
+ "note": "key split E/G; Em likely early, G later key uncertain"
+}

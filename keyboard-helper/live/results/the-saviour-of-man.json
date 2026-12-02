@@ -1,0 +1,21 @@
+{
+ "slug": "the-saviour-of-man",
+ "title": "The Saviour of Man",
+ "songFile": "songs/T/The Saviour of Man.txt",
+ "videoId": "KvWWNvWYe98",
+ "status": "ok",
+ "key": "B",
+ "minorFrom": "G#m",
+ "corr": 0.64,
+ "windows": [
+  "B 0.79",
+  "F# 0.71",
+  "D# 0.68",
+  "F# 0.75"
+ ],
+ "loop": "5 6m 5 x5; 6m 5 6m x4; 6m 5 6m 5 x4",
+ "seq": "2m 6m 2m 5 6m 5 6m 5 2m 6m 2m 5 1 5 2m 4 6m 5 4 1 4 1 4 3m 5 6m 3m 5 6m 3m 6m 3m 6m 5 6m 5 3m 6m 5 6m 5 6m 5 3m 2m 6m 1 6m 5 3m 6m 2m 5 1 5 3m 5 3m 1 6m 1 5 3m 1 6m 5",
+ "secs": 180,
+ "confidence": "low",
+ "note": "minor-leaning, key split B/F#/D# key uncertain"
+}
