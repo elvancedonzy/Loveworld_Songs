@@ -1,0 +1,21 @@
+{
+ "slug": "a-new-race",
+ "title": "A New Race",
+ "songFile": "songs/A/A New Race.txt",
+ "videoId": "2P0aEhrEtoU",
+ "status": "ok",
+ "key": "B",
+ "minorFrom": null,
+ "corr": 0.87,
+ "windows": [
+  "B 0.81",
+  "B 0.75",
+  "B 0.87",
+  "B 0.87"
+ ],
+ "loop": "1 4 1 x8; 4 1 6m x6; 4 1 4 x5",
+ "seq": "6m 4 2m 4 5 4 1 4 1 4 1 6m 4 1 6m 4 1 4 1 5 4 2m 1 4 1 6m 4 1 2m 1 5 4 1 5 4 5 1 4 1 6m 1 6m 4 1 6m 2m 5 1 4 3m 1 4 1 4 1 4 1 6m 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

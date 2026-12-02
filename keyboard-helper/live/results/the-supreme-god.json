@@ -1,0 +1,21 @@
+{
+ "slug": "the-supreme-god",
+ "title": "The Supreme God",
+ "songFile": "songs/T/The Supreme God.txt",
+ "videoId": "eoWDHXZUfJU",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.7,
+ "windows": [
+  "D# 0.74",
+  "A# 0.62",
+  "D# 0.72",
+  "D# 0.62"
+ ],
+ "loop": "1 5 1 x8; 5 1 5 x7; 1 5 4 x4",
+ "seq": "6m 5 1 5 4 1 5 1 4 5 1 4 1 5 1 5 4 1 5 1 5 1 5 4 1 5 4 1 6m 5 1 3m 5 1 5 1 2m 1 6m 1 4 5 1 5 1 4 6m 3m 1 5 1 3m 2m 4 5 1 5 1 4 3m 4 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "1-5 vamp"
+}

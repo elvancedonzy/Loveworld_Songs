@@ -1,0 +1,21 @@
+{
+ "slug": "come-lord-jesus-2",
+ "title": "Come Lord Jesus",
+ "songFile": "songs/C/Come Lord Jesus.txt",
+ "videoId": "kJ28JYIrVuM",
+ "status": "ok",
+ "key": "F#",
+ "minorFrom": null,
+ "corr": 0.77,
+ "windows": [
+  "F# 0.77",
+  "F# 0.72",
+  "F# 0.78",
+  "F# 0.74"
+ ],
+ "loop": "4 1 5 x6; 5 4 1 x6; 1 5 4 x5",
+ "seq": "1 5 4 6m 1 4 1 5 1 4 3m 4 6m 5 1 3m 4 6m 5 4 1 3m 5 4 1 5 4 1 5 4 1 5 4 1 4 1 5 1 5 1 4 1 4 1 5 4 3m 1 4 5 4 1 2m 4 5 4 5",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "1-4-5 cycle"
+}

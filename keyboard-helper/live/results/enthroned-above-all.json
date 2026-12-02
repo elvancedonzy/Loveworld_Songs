@@ -1,0 +1,21 @@
+{
+ "slug": "enthroned-above-all",
+ "title": "Enthroned Above All",
+ "songFile": "songs/E/Enthroned Above All.txt",
+ "videoId": "yM2cT08VrYk",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": "Bm",
+ "corr": 0.88,
+ "windows": [
+  "D 0.85",
+  "D 0.78",
+  "D 0.79",
+  "D 0.91"
+ ],
+ "loop": "1 4 6m x6; 6m 1 4 x4; 4 6m 1 x4",
+ "seq": "6m 1 4 6m 1 6m 4 1 4 2m 6m 4 1 6m 2m 1 2m 4 1 4 1 4 6m 1 4 6m 5 2m 1 2m 1 4 6m 1 2m 4 5 1 4 6m 1 4 1 4 6m 5 4 6m 4 2m 4 1 6m 1 4 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": "Bm possible"
+}

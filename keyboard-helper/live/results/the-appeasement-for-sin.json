@@ -1,0 +1,21 @@
+{
+ "slug": "the-appeasement-for-sin",
+ "title": "The Appeasement For Sin",
+ "songFile": "songs/T/The Appeasement For Sin.txt",
+ "videoId": "P_Tzt5ZIWpw",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": null,
+ "corr": 0.85,
+ "windows": [
+  "D 0.84",
+  "D 0.80",
+  "D 0.79",
+  "D 0.80"
+ ],
+ "loop": "1 4 1 x6; 4 1 5 x5; 5 1 4 x5",
+ "seq": "4 1 5 1 4 6m 5 3m 5 1 4 1 5 1 4 1 4 1 5 1 5 1 4 1 4 5 6m 5 1 5 4 1 4 1 3m 2m 4 1 3m 5 1 4 1 5 3m 4 1 5 2m 1 4 5 2m 1 4 2m 3m 1 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": "Praise Night video"
+}

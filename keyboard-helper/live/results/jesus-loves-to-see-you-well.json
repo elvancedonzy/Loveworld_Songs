@@ -1,0 +1,21 @@
+{
+ "slug": "jesus-loves-to-see-you-well",
+ "title": "Jesus Loves to See You Well",
+ "songFile": "songs/J/Jesus Loves to See You Well.txt",
+ "videoId": "l3dID1LDJZY",
+ "status": "ok",
+ "key": "C#",
+ "minorFrom": null,
+ "corr": 0.84,
+ "windows": [
+  "C# 0.81",
+  "C# 0.90",
+  "C# 0.75",
+  "C# 0.77"
+ ],
+ "loop": "1 6m 1 x4; 1 4 1 x3; 4 1 4 x3",
+ "seq": "1 3m 1 5 1 6m 1 2m 1 5 1 4 1 4 1 4 1 6m 1 6m 1 6m 4 5 1 4 2m 6m 4 5 1 6m 1 2m 1 6m 4 2m 1 5 4 1 3m 2m 5 4 1 4 2m",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}
