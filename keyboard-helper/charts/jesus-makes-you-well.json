@@ -1,0 +1,12 @@
+{
+  "title": "Jesus Makes You Well",
+  "file": "songs/J/Jesus Makes You Well.txt",
+  "key": "C",
+  "keyNote": "key split C/F/G, weak key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (huu7B_ivRdo), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

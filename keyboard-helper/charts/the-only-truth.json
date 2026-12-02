@@ -1,0 +1,12 @@
+{
+  "title": "The Only Truth",
+  "file": "songs/T/The Only Truth.txt",
+  "key": "G",
+  "keyNote": "key split G/C; long stacked ads key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (apN4DbZpe4Y), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "2m 4 1"
+  }
+}

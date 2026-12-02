@@ -1,0 +1,12 @@
+{
+  "title": "House Of Grace",
+  "file": "songs/H/House Of Grace.txt",
+  "key": "C",
+  "keyNote": "key unclear; retry 240-315s (75s) gave C# corr 0.57, disagrees; 4-5 alternation key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (8hgBCXaW3FE), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "4 5 4"
+  }
+}

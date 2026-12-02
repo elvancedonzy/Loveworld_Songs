@@ -1,0 +1,12 @@
+{
+  "title": "Christ is Born",
+  "file": "songs/C/Christ is Born.txt",
+  "key": "B",
+  "keyNote": "windows disagree on key; key may be uncertain; heavy 1-4 vamp; B vs E (a fourth apart) ambiguous",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (I32xBLU2xQo), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "4 1 4"
+  }
+}

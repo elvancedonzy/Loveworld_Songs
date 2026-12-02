@@ -1,0 +1,12 @@
+{
+  "title": "The Pearl of Great Price",
+  "file": "songs/T/The Pearl of Great Price.txt",
+  "key": "F",
+  "keyNote": "windows split F/A#; loose loops key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (SgU2hdH3Kjc), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "4 5 3m"
+  }
+}

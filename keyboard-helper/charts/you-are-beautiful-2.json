@@ -1,0 +1,12 @@
+{
+  "title": "You are Beautiful",
+  "file": "songs/Y/You are Beautiful.txt",
+  "key": "D#",
+  "keyNote": "windows disagree",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (bal66P9HqfE), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Undying Love",
+  "file": "songs/U/Undying Love.txt",
+  "key": "C#",
+  "keyNote": "loop is loose (no chord loop repeats more than 3x)",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (j1AS9_wHgwI), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

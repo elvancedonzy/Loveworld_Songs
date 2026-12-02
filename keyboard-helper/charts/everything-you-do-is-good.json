@@ -1,0 +1,12 @@
+{
+  "title": "Everything You Do Is Good",
+  "file": "songs/E/Everything You Do Is Good.txt",
+  "key": "F#",
+  "keyNote": "B possible (1-4 vamp)",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (lTUG1vi-R3g), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

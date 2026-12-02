@@ -1,0 +1,12 @@
+{
+  "title": "Glory to our God",
+  "file": "songs/G/Glory to our God.txt",
+  "key": "C#",
+  "keyNote": "windows disagree on key; key may be uncertain",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (z4k6X0NudgA), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

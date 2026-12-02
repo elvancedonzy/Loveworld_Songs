@@ -1,0 +1,12 @@
+{
+  "title": "Your Love is So Deep",
+  "file": "songs/Y/Your Love is So Deep.txt",
+  "key": "F#",
+  "keyNote": "windows split F#/C#; key uncertain",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (kKbM9JceJWw), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

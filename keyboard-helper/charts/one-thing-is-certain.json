@@ -1,0 +1,12 @@
+{
+  "title": "One Thing Is Certain",
+  "file": "songs/O/One Thing Is Certain.txt",
+  "key": "F#",
+  "keyNote": "windows split F#/B; video too short to retry key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (7EYbJKt-cAg), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "5 4 5"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "In This Atmosphere Of Miracles",
+  "file": "songs/I/In This Atmosphere Of Miracles.txt",
+  "key": "C#",
+  "keyNote": "fuzzy title match; verify weak correlation; A#m possible; only 38 s left for retry so skipped key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (U83SsKaHg6k), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

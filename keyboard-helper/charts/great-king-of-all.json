@@ -1,0 +1,12 @@
+{
+  "title": "Great King of All",
+  "file": "songs/G/Great King of All.txt",
+  "key": "F#",
+  "keyNote": "windows split F#/B (1-4 vamp); key uncertain",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (VVarYTjO6Zk), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "4 1 4"
+  }
+}

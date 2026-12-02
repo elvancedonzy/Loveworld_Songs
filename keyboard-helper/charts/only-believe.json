@@ -1,0 +1,12 @@
+{
+  "title": "Only Believe",
+  "file": "songs/O/Only Believe.txt",
+  "key": "D#",
+  "keyNote": "1-4 vamp",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (jyLpwU2Hm7g), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

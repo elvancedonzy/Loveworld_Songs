@@ -1,0 +1,12 @@
+{
+  "title": "Medley 24",
+  "file": "songs/M/Medley 24.txt",
+  "key": "D",
+  "keyNote": "medley: windows split F# (first half) then D; likely multiple keys",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (SzRJJQ3fnOA), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "4 1 4 (x10)"
+  }
+}

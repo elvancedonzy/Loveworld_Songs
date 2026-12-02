@@ -1,0 +1,12 @@
+{
+  "title": "Instruments of Praise",
+  "file": "songs/I/Instruments of Praise.txt",
+  "key": "G#",
+  "keyNote": "",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (rZvmWUkmOvE), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "beyond-description",
+ "title": "Beyond Description",
+ "songFile": "songs/B/Beyond Description.txt",
+ "videoId": "kJjD13KJJqU",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": "Bm",
+ "corr": 0.87,
+ "windows": [
+  "D 0.90",
+  "D 0.88",
+  "G 0.83",
+  "D 0.88"
+ ],
+ "loop": "4 1 4 x10; 1 4 1 x9; 4 1 4 1 x7",
+ "seq": "4 1 4 1 4 1 4 6m 5 1 4 6m 1 4 1 4 1 4 2m 1 4 6m 1 4 1 4 1 4 1 2m 4 1 4 1 4 1 6m 5 1 6m 1 4 2m 1 6m 4 1 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": "I-IV vamp; D/G ambiguity in one window"
+}

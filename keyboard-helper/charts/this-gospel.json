@@ -1,0 +1,12 @@
+{
+  "title": "This Gospel",
+  "file": "songs/T/This Gospel.txt",
+  "key": "A#",
+  "keyNote": "windows split F/A# (a fifth apart); loose loops key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (Msl2gk_npls), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "5 1 5"
+  }
+}

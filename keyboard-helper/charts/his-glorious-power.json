@@ -1,0 +1,12 @@
+{
+  "title": "His Glorious Power",
+  "file": "songs/H/His Glorious Power.txt",
+  "key": "B",
+  "keyNote": "1-4 vamp",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (16M_OcNpTWI), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "This Glorious Life",
+  "file": "songs/T/This Glorious Life.txt",
+  "key": "G",
+  "keyNote": "6m prominent; could lean E minor",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (vZR7LE6kXhg), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 6m 1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "We Glory In Your Name",
+  "file": "songs/W/We Glory In Your Name.txt",
+  "key": "C#",
+  "keyNote": "1-5 vamp",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (FYKUxf6atkg), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 5 1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "How Excellent Is Your Name",
+  "file": "songs/H/How Excellent Is Your Name.txt",
+  "key": "C#",
+  "keyNote": "minor-leaning, A#m possible",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (N3rA552fCN8), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 6m 3m"
+  }
+}

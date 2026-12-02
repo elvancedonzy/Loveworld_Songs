@@ -1,0 +1,21 @@
+{
+ "slug": "what-a-friend-i-have-in-you",
+ "title": "What A Friend I Have In You",
+ "songFile": "songs/W/What A Friend I Have In You.txt",
+ "videoId": "5APf7U6hMxs",
+ "status": "ok",
+ "key": "A",
+ "minorFrom": null,
+ "corr": 0.77,
+ "windows": [
+  "A 0.83",
+  "A 0.70",
+  "A 0.73",
+  "A 0.76"
+ ],
+ "loop": "1 5 1 x3; 1 4 1 x3; 1 6m 1 x3",
+ "seq": "4 3m 1 5 1 2m 3m 1 2m 1 4 1 6m 1 5 4 2m 1 5 1 6m 1 4 2m 1 5 1 4 1 5 4 1 4 6m 1 4 2m 5 6m 5 6m 1 2m 4 1 4 2m 1 5 6m 1 6m 1 2m 1 4 1 5",
+ "secs": 180,
+ "confidence": "low",
+ "note": "key solid, loops weak key uncertain"
+}

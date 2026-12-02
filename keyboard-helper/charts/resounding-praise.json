@@ -1,0 +1,12 @@
+{
+  "title": "Resounding Praise",
+  "file": "songs/R/Resounding Praise.txt",
+  "key": "A",
+  "keyNote": "windows disagree (D, G#, A, A): possible key change; later windows say A",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (WvK1MFD4H18), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "4 1 4 (x7)"
+  }
+}

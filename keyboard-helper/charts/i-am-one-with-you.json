@@ -1,0 +1,12 @@
+{
+  "title": "I am One with You",
+  "file": "songs/I/I am One with You.txt",
+  "key": "G#",
+  "keyNote": "",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (QpVORBnoN8A), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "4 1 4"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "The Encounter",
+  "file": "songs/T/The Encounter.txt",
+  "key": "D#",
+  "keyNote": "1-5 vamp; windows split (A#/D#/F#), key uncertain",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (z7ur_pM25cQ), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "5 1 5"
+  }
+}

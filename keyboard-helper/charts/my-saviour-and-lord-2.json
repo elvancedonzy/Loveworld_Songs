@@ -1,0 +1,12 @@
+{
+  "title": "My Saviour and Lord",
+  "file": "songs/M/My Saviour and Lord.txt",
+  "key": "D",
+  "keyNote": "4 outweighs 1; true key may be a fifth lower (A)",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (BDWpGek0Kn4), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "5 4 1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "God of Power and Might",
+  "file": "songs/G/God of Power and Might.txt",
+  "key": "E",
+  "keyNote": "minor-leaning (C# minor possible); windows disagree (G#/E/A/E); key uncertain; loose loops key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (TzFc76GCs7A), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "4 1 4"
+  }
+}

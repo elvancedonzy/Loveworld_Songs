@@ -1,0 +1,12 @@
+{
+  "title": "You Reign Supreme",
+  "file": "songs/Y/You Reign Supreme.txt",
+  "key": "D",
+  "keyNote": "6m is the home chord: likely B minor",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (Z-IxC8hmSQI), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "6m 4 6m"
+  }
+}

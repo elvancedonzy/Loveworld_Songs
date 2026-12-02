@@ -1,0 +1,12 @@
+{
+  "title": "His Power is Moving",
+  "file": "songs/H/His Power is Moving.txt",
+  "key": "D",
+  "keyNote": "may be B minor (reads as relative minor) key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (rHD90Kdp_Fk), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "5 4 6m"
+  }
+}

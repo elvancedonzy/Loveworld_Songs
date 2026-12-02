@@ -1,0 +1,12 @@
+{
+  "title": "Greater Than All",
+  "file": "songs/G/Greater Than All.txt",
+  "key": "F",
+  "keyNote": "first window C (V of F); later windows F",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (kNP8umovhfE), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 5 1 (x4)"
+  }
+}

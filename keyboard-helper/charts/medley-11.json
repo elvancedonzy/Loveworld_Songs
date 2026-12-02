@@ -1,0 +1,12 @@
+{
+  "title": "Medley 11",
+  "file": "songs/M/Medley 11.txt",
+  "key": "B",
+  "keyNote": "1-4 vamp; key split B/E (medley)",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (UBuq7_Y51kc), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "4 1 4"
+  }
+}

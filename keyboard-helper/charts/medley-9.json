@@ -1,0 +1,12 @@
+{
+  "title": "Medley 9",
+  "file": "songs/M/Medley 9.txt",
+  "key": "C#",
+  "keyNote": "medley; starts major, later A#m (relative minor)",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (XQktciu4XL4), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "2m 5 6m"
+  }
+}

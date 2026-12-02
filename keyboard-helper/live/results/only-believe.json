@@ -1,0 +1,21 @@
+{
+ "slug": "only-believe",
+ "title": "Only Believe",
+ "songFile": "songs/O/Only Believe.txt",
+ "videoId": "jyLpwU2Hm7g",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.74,
+ "windows": [
+  "D# 0.78",
+  "D# 0.69",
+  "D# 0.64",
+  "D# 0.71"
+ ],
+ "loop": "1 4 1 x11; 4 1 4 x8; 1 4 1 4 x7",
+ "seq": "3m 2m 1 4 1 4 1 6m 5 1 4 1 4 2m 5 4 1 4 1 4 1 5 6m 5 4 1 5 1 2m 1 4 5 1 4 1 4 1 5 4 3m 1 5 1 4 1 4 1 4 1 4 1 2m 4 2m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "1-4 vamp"
+}

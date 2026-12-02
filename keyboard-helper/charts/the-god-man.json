@@ -1,0 +1,12 @@
+{
+  "title": "The God-Man",
+  "file": "songs/T/The God-Man.txt",
+  "key": "D",
+  "keyNote": "strong 6m; could be B minor",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (rAWOekqHPEM), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "5 1 6m"
+  }
+}

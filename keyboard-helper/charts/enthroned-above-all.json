@@ -1,0 +1,12 @@
+{
+  "title": "Enthroned Above All",
+  "file": "songs/E/Enthroned Above All.txt",
+  "key": "D",
+  "keyNote": "Bm possible",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (yM2cT08VrYk), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 4 6m"
+  }
+}

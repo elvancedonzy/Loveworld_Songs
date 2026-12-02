@@ -1,0 +1,12 @@
+{
+  "title": "The King",
+  "file": "songs/T/The King.txt",
+  "key": "G",
+  "keyNote": "1-4 vamp",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (lfKB8NRydqY), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

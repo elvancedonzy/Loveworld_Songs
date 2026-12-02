@@ -1,0 +1,12 @@
+{
+  "title": "The Prince of Glory",
+  "file": "songs/T/The Prince of Glory.txt",
+  "key": "C#",
+  "keyNote": "one window read G#",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (uKl7jKtZLeA), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 5 1"
+  }
+}

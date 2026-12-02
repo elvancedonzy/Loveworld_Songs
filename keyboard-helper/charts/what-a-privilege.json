@@ -1,0 +1,12 @@
+{
+  "title": "What A Privilege",
+  "file": "songs/W/What A Privilege.txt",
+  "key": "F",
+  "keyNote": "1-5 vamp; key split F/C/G",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (-POgQNQy1NM), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 5 1"
+  }
+}

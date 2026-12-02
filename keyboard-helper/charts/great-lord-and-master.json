@@ -1,0 +1,12 @@
+{
+  "title": "Great Lord and Master",
+  "file": "songs/G/Great Lord and Master.txt",
+  "key": "G",
+  "keyNote": "all windows agree on G but fit is weak (0.61) key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (IyGl9oLPtQY), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "4 1 4"
+  }
+}

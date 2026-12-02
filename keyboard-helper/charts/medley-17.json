@@ -1,0 +1,12 @@
+{
+  "title": "Medley 17",
+  "file": "songs/M/Medley 17.txt",
+  "key": "F",
+  "keyNote": "medley; last window may move up to G",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (ZaldhXT1Qpw), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "6m 1 5"
+  }
+}

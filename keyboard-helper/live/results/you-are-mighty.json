@@ -1,0 +1,21 @@
+{
+ "slug": "you-are-mighty",
+ "title": "You Are Mighty",
+ "songFile": "songs/Y/You Are Mighty.txt",
+ "videoId": "aZtyWbuYUNw",
+ "status": "ok",
+ "key": "E",
+ "minorFrom": null,
+ "corr": 0.94,
+ "windows": [
+  "E 0.88",
+  "E 0.86",
+  "E 0.92",
+  "E 0.89"
+ ],
+ "loop": "4 1 4 x6; 1 4 1 x4; 1 5 4 x3",
+ "seq": "4 1 5 1 5 4 5 4 1 4 5 2m 1 4 3m 1 5 4 1 4 1 4 1 4 3m 2m 5 1 2m 4 1 2m 1 4 1 4 5 1 2m 4 1 4 1 2m 1 5 1 5 4 1 6m 5 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": "all windows agree on E, strong"
+}

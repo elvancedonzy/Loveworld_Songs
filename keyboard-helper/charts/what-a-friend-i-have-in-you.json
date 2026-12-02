@@ -1,0 +1,12 @@
+{
+  "title": "What A Friend I Have In You",
+  "file": "songs/W/What A Friend I Have In You.txt",
+  "key": "A",
+  "keyNote": "key solid, loops weak key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (5APf7U6hMxs), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "progressions": {
+    "*": "1 5 1"
+  }
+}
