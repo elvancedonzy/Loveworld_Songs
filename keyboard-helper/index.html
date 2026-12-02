@@ -29,7 +29,7 @@
   body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
   button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 12px 16px 48px; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 12px 16px 48px; }
   .sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
   .nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
@@ -93,7 +93,7 @@
   .answer .sounds { margin: 10px 0 0; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.28); font-size: .95rem; }
   @media (prefers-color-scheme: dark) { .answer .sounds { border-top-color: rgba(0,0,0,.25); } }
   .strip { position: fixed; top: 0; left: 0; right: 0; z-index: 10; background: var(--accent); color: var(--accent-ink); box-shadow: 0 2px 10px rgba(0,0,0,.25); }
-  .strip div { max-width: 720px; margin: 0 auto; padding: 8px 16px; font-weight: 700; display: flex; flex-wrap: wrap; gap: 2px 16px; }
+  .strip div { max-width: 960px; margin: 0 auto; padding: 8px 16px; font-weight: 700; display: flex; flex-wrap: wrap; gap: 2px 16px; }
   .strip span { font-weight: 500; opacity: .9; }
 
   /* Chords */
@@ -101,7 +101,7 @@
   .seg { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: .95rem; }
   .seg .textbtn { min-height: 44px; padding: 0 14px; }
   .seg .textbtn[aria-pressed=true] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-  .sec { padding: 14px 16px; margin: 12px 0; text-align: center; }
+  .sec { padding: 18px 14px; margin: 12px 0; text-align: center; }
   .sec .chords { justify-content: center; }
   .sec .lyrics, .ln .txt { text-align: center; }
   .sec .mixnote, .sec .lineNote { text-align: center; }
@@ -115,12 +115,13 @@
   .rep { font-size: .85rem; font-weight: 700; color: var(--muted); padding: 0 4px; }
   .mixnote { font-size: .85rem; color: var(--warn); margin: 0 0 8px; }
   .mixnote a { color: var(--warn); font-weight: 700; }
-  .lyrics { white-space: pre-line; color: var(--ink); }
-  .ln { margin: 0 0 14px; }
+  .lyrics { white-space: pre-line; color: var(--ink); font-size: 1.45em; line-height: 1.45; }
+  .ln { margin: 0 0 22px; }
   .ln .chords { margin: 0 0 2px; gap: 4px; }
   .ln .ch { min-width: 2.4em; padding: 2px 8px; border-radius: 9px; }
-  .ln .ch b { font-size: 1.05em; } .ln .ch small { font-size: .8rem; }
-  .ln .txt { color: var(--ink); }
+  .ln .ch { min-width: 3em; padding: 4px 12px; }
+  .ln .ch b { font-size: 1.6em; line-height: 1.1; } .ln .ch small { font-size: .85em; }
+  .ln .txt { color: var(--ink); font-size: 1.45em; line-height: 1.35; }
   .ln.gap { height: 10px; margin: 0; }
   .lineNote { font-size: .85rem; color: var(--muted); margin: 0 0 10px; }
   .note { font-size: .85rem; color: var(--muted); margin: 6px 2px; }
