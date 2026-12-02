@@ -14,6 +14,8 @@ The key **the singer sings in on the day**. The key on the recording is only a s
 
 ## Use it
 
+Also open `chords.html` (a teaching page for the extra chords; uses `chords-engine.js`, tested by `node keyboard-helper/chords-test.js`).
+
 Open `index.html` from a web server, for example `python -m http.server --directory keyboard-helper`, then visit `http://localhost:8000`. The page needs `engine.js` and `songs-data.js` beside it, so it won't work if you only copy `index.html`.
 
 ## Add or change songs
