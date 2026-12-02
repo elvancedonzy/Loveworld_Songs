@@ -1,0 +1,21 @@
+{
+ "slug": "i-am-one-with-you",
+ "title": "I am One with You",
+ "songFile": "songs/I/I am One with You.txt",
+ "videoId": "QpVORBnoN8A",
+ "status": "ok",
+ "key": "G#",
+ "minorFrom": null,
+ "corr": 0.84,
+ "windows": [
+  "G# 0.85",
+  "G# 0.89",
+  "G# 0.68",
+  "D# 0.79"
+ ],
+ "loop": "4 1 4 x5; 5 4 1 x4; 1 5 4 x3",
+ "seq": "4 1 6m 1 5 4 1 4 5 1 5 1 4 1 5 6m 4 3m 1 5 4 5 2m 1 3m 5 4 1 4 6m 5 1 4 1 2m 1 2m 1 3m 4 1 4 6m 5 4 1 2m 1 3m 4 1 4 1 5 4 1 4 5 6m 4 1 5 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

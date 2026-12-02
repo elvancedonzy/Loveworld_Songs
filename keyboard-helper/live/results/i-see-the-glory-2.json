@@ -1,0 +1,21 @@
+{
+ "slug": "i-see-the-glory-2",
+ "title": "I See the Glory",
+ "songFile": "songs/I/I See the Glory.txt",
+ "videoId": "6q0ZOrOSMps",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": null,
+ "corr": 0.78,
+ "windows": [
+  "D 0.80",
+  "D 0.77",
+  "A 0.70",
+  "D 0.80"
+ ],
+ "loop": "5 1 4 x4; 4 5 1 x3; 1 4 5 x3",
+ "seq": "4 5 1 4 2m 1 4 1 3m 5 6m 5 1 4 6m 2m 5 2m 5 1 4 5 1 5 3m 1 4 5 3m 1 4 3m 5 6m 1 5 4 5 2m 1 5 1 4 5 1 2m 5 4 1 4 2m 5 3m 1 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": ""
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "lord-over-all",
+ "title": "Lord Over All",
+ "songFile": "songs/L/Lord Over All.txt",
+ "videoId": "laBqRHKS27w",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": "Bm",
+ "corr": 0.84,
+ "windows": [
+  "D 0.91",
+  "D 0.79",
+  "D 0.72",
+  "G 0.81"
+ ],
+ "loop": "4 1 4 x6; 1 2m 4 x5; 2m 4 1 x5",
+ "seq": "2m 6m 2m 1 6m 1 2m 1 2m 4 1 4 1 4 1 6m 1 2m 1 6m 4 1 4 1 6m 4 6m 1 4 6m 4 1 4 1 2m 4 1 3m 2m 6m 4 1 2m 4 1 4 1 2m 4 1 4 2m 4 1 6m 1 2m 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": "4-heavy, G possible"
+}

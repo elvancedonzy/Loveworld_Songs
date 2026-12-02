@@ -1,0 +1,21 @@
+{
+ "slug": "medley-13",
+ "title": "Medley 13",
+ "songFile": "songs/M/Medley 13.txt",
+ "videoId": "vTIzlDSu1lg",
+ "status": "ok",
+ "key": "C#",
+ "minorFrom": null,
+ "corr": 0.86,
+ "windows": [
+  "C# 0.77",
+  "C# 0.84",
+  "C# 0.87",
+  "F# 0.79"
+ ],
+ "loop": "1 4 1 x8; 1 4 5 x6; 4 5 1 x6",
+ "seq": "1 4 5 1 4 5 1 4 5 1 4 5 1 2m 6m 5 1 4 5 1 5 1 4 5 1 4 1 4 1 4 1 3m 2m 1 4 1 4 1 4 1 3m 6m 1 4 2m 1 4 1 4 1 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

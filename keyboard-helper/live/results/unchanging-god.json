@@ -1,0 +1,21 @@
+{
+ "slug": "unchanging-god",
+ "title": "Unchanging God",
+ "songFile": "songs/U/Unchanging God.txt",
+ "videoId": "RHnkuHVGRcE",
+ "status": "ok",
+ "key": "C#",
+ "minorFrom": null,
+ "corr": 0.8,
+ "windows": [
+  "F# 0.76",
+  "C# 0.81",
+  "C# 0.78",
+  "C# 0.83"
+ ],
+ "loop": "1 4 1 x10; 4 1 4 x6; 1 6m 1 x6",
+ "seq": "1 4 1 4 1 6m 1 4 5 4 1 4 1 2m 1 6m 1 4 1 5 1 4 6m 1 4 1 6m 1 6m 1 2m 1 6m 4 1 2m 1 2m 5 1 5 1 4 2m 1 6m 1 4 1 4 1 4 1 4 5 1 4 1 6m 2m 1 6m 1 4 2m 1 4 1 4 2m 1 6m 5 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": "page title 'Unchanging God'"
+}
