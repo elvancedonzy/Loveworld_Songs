@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyboard Helper · Learn</title>
+<style>
+  :root { --bg:#fafaf7; --card:#fff; --ink:#1d2430; --muted:#5d6675; --line:#d9dce3; --accent:#1f5fd1; --warn:#8a5a00; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#12161d; --card:#1b212b; --ink:#eef1f6; --muted:#9aa4b5; --line:#2d3644; --accent:#6ea2ff; --warn:#f0c36a; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:16px; }
+  h1 { font-size:1.15rem; margin:0 0 4px; } h2 { font-size:1rem; margin:22px 0 6px; }
+  a { color:var(--accent); } .muted { color:var(--muted); font-size:.9rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:8px 0; }
+  .ex { display:inline-block; padding:2px 8px; margin:2px 4px 2px 0; border-radius:8px; border:1px solid var(--line); font-weight:700; }
+  .ex.alt { border:2px dashed var(--warn); }
+  input[type=search] { width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--ink); }
+  .vid { display:flex; justify-content:space-between; gap:10px; align-items:baseline; }
+  .tag { font-size:.75rem; color:var(--muted); white-space:nowrap; }
+  .tag.ok { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p><a href="index.html">&larr; Back to the keyboard helper</a></p>
+  <h1>Learn: how to read the chords</h1>
+  <p class="muted">Numbers work in every key. Say the song is in a key where 1 is the first note of the scale; 4 is the fourth note, 5 the fifth, and so on. Then you only learn the pattern once.</p>
+
+  <h2>The 6 plain chords</h2>
+  <div class="card">
+    <span class="ex">1</span><span class="ex">2m</span><span class="ex">3m</span><span class="ex">4</span><span class="ex">5</span><span class="ex">6m</span>
+    <p class="muted">Most worship songs live in these. A chart like <b>1 5 6m 4</b> is just these four, in that order, repeating.</p>
+  </div>
+
+  <h2>Mixed-in chords (dashed outline on the helper)</h2>
+  <div class="card">
+    <span class="ex alt">b7</span><span class="ex alt">1/3</span><span class="ex alt">4/5</span>
+    <p class="muted"><b>b7</b> is the chord built on the note one step below 1 (flat 7). <b>1/3</b> is chord 1 with the 3rd note of the scale in the bass. These are real chords on your keyboard; they just aren't one of the six plain ones. Keep them as written, they are what gives the song its colour.</p>
+  </div>
+
+  <h2>How to use this with the transpose button</h2>
+  <div class="card">
+    <p class="muted">Pick the singer's key. The helper tells you C or C# to finger in and the transpose number. Play the numbers as shapes in that home key. The transpose button makes it sound in the singer's key.</p>
+  </div>
+
+  <h2 id="tutorials">Piano tutorial videos to learn from</h2>
+  <p class="muted" id="intro"></p>
+  <div class="card" id="seen"></div>
+  <input id="q" type="search" placeholder="Find a tutorial by song name">
+  <div id="list"></div>
+  <p class="muted" id="note"></p>
+</div>
+<script src="tutorials-data.js"></script>
+<script>
+(function () {
+  var T = window.KH_TUTORIALS, $ = function (i) { return document.getElementById(i); };
+  if (!T) { $('list').textContent = 'No tutorial data. Run build.js.'; return; }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  $('intro').textContent = 'From the channel "' + T.channel + '". ' + T.howVideosLook;
+  T.sawSoFar.forEach(function (s) { var d = $('seen'); d.appendChild(el('b', '', 'What we have seen so far: ' + s.song)); d.appendChild(el('div', 'muted', s.seen)); });
+  $('note').textContent = T.notAvailable;
+  function draw() {
+    var q = $('q').value.trim().toLowerCase(), box = $('list'); box.textContent = '';
+    T.videos.filter(function (v) { return !q || v.song.toLowerCase().indexOf(q) >= 0; }).forEach(function (v) {
+      var c = el('div', 'card vid'), a = el('a', '', v.song); a.href = v.url; a.target = '_blank'; a.rel = 'noopener';
+      c.appendChild(a);
+      c.appendChild(el('span', v.read ? 'tag ok' : 'tag', v.read ? 'key ' + v.tonic + (v.loopNumbers ? ' · ' + v.loopNumbers : '') : 'not read yet'));
+      box.appendChild(c);
+    });
+  }
+  $('q').oninput = draw; draw();
+})();
+</script>
+</body>
+</html>
