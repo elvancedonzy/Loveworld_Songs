@@ -1,0 +1,11 @@
+{
+  "title": "You Said Let There Be",
+  "file": "songs/Y/You Said Let There Be.txt",
+  "key": "F#",
+  "keyNote": "Recording is in F# (it can lean toward D#m, its relative minor). The key stayed the same through the first 3 minutes. No clear 4-chord loop showed up, so the progression is the four most common chords in a sensible order; check it by ear.",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers Praise Night 18 recording on YouTube (IY7BfmckRmw), 0:20 to 3:20, 2026-12",
+  "progressions": {
+    "*": "4 3m 2m 6m"
+  }
+}

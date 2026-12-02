@@ -1,0 +1,11 @@
+{
+  "title": "I am Satisfied In Your Love",
+  "file": "songs/I/I am Satisfied In Your Love.txt",
+  "key": "D#",
+  "keyNote": "Recording is in Eb (the D#/Eb button). The key stayed the same through the first 3 minutes. The loop is rough: mostly 1 and 4 going back and forth, with 2m coming in now and then.",
+  "confidence": "low",
+  "source": "Measured from Loveworld Lyrics + (Pastor Ruthney and Loveworld Singers, Praise Service) on YouTube (t-Mt8uro8V4), 0:20 to 3:20, 2026-12",
+  "progressions": {
+    "*": "1 2m 4 1"
+  }
+}
