@@ -1,0 +1,21 @@
+{
+ "slug": "the-one-we-adore",
+ "title": "The One We Adore",
+ "songFile": "songs/T/The One We Adore.txt",
+ "videoId": "u0pVS0ghmhM",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.81,
+ "windows": [
+  "D# 0.63",
+  "D# 0.81",
+  "D# 0.75",
+  "D# 0.84"
+ ],
+ "loop": "1 4 1 x9; 4 1 4 x6; 1 4 1 4 x5",
+ "seq": "1 4 3m 6m 2m 1 4 1 4 1 4 6m 1 5 1 4 1 4 1 4 1 4 1 3m 1 4 1 5 4 1 2m 1 4 6m 4 1 4 3m 4 6m 5 1 5 1 4 1 6m 1 4 1 2m 6m 2m 4 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

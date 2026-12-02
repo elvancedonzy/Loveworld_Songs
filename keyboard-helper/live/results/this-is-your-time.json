@@ -1,0 +1,21 @@
+{
+ "slug": "this-is-your-time",
+ "title": "This is your Time",
+ "songFile": "songs/T/This is your Time.txt",
+ "videoId": "ZoWNSe9DKRU",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.75,
+ "windows": [
+  "D# 0.70",
+  "G# 0.77",
+  "G# 0.70",
+  "D# 0.79"
+ ],
+ "loop": "1 4 1 x13; 4 1 4 x12; 1 4 1 4 x10",
+ "seq": "3m 1 4 1 6m 2m 1 4 1 4 1 4 1 4 1 5 4 1 4 1 4 1 4 1 4 2m 4 1 5 1 4 5 4 1 5 4 1 4 5 1 4 1 4 1 4 1 4 1 4 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "1-4 vamp; windows split D# vs G# (could be G# with 5-4 reading)"
+}

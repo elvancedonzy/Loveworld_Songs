@@ -1,0 +1,21 @@
+{
+ "slug": "my-eternal-reward",
+ "title": "My Eternal Reward",
+ "songFile": "songs/M/My Eternal Reward.txt",
+ "videoId": "GCIKfDAxAvU",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.76,
+ "windows": [
+  "D# 0.88",
+  "G# 0.67",
+  "D# 0.76",
+  "B 0.61"
+ ],
+ "loop": "4 1 4 x6; 1 4 1 x5; 4 5 1 x5",
+ "seq": "1 4 1 5 1 4 1 4 3m 4 1 4 5 1 5 1 5 1 6m 4 5 1 2m 4 1 2m 4 1 4 1 6m 4 1 2m 1 5 1 4 5 1 2m 1 5 4 1 4 5 1 2m 1 4 5 1 4 1 4 1 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": ""
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "your-beautiful-world",
+ "title": "Your Beautiful World",
+ "songFile": "songs/Y/Your Beautiful World.txt",
+ "videoId": "phRyjrHoB6c",
+ "status": "ok",
+ "key": "A#",
+ "minorFrom": "Gm",
+ "corr": 0.72,
+ "windows": [
+  "G 0.74",
+  "D 0.71",
+  "A# 0.81",
+  "D 0.59"
+ ],
+ "loop": "6m 5 3m x4; 3m 4 6m x4; 5 3m 6m x3",
+ "seq": "6m 5 2m 5 3m 6m 5 3m 6m 1 2m 3m 6m 3m 6m 3m 4 3m 5 6m 2m 3m 4 2m 3m 4 2m 1 6m 4 5 4 3m 5 6m 5 6m 5 3m 2m 5 6m 4 5 4 5 4 6m 3m 2m 3m 4 6m 5 3m 6m 3m 4 6m 3m 4 6m 5 3m 4 6m 1 6m 4 5 6m 1 3m 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "minor-leaning song (reads as G minor); windows disagree (G/D/A#); key uncertain"
+}

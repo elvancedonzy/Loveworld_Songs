@@ -1,0 +1,21 @@
+{
+ "slug": "medley-18",
+ "title": "Medley 18",
+ "songFile": "songs/M/Medley 18.txt",
+ "videoId": "9DeP1AuZlpQ",
+ "status": "ok",
+ "key": "A",
+ "minorFrom": "F#m",
+ "corr": 0.71,
+ "windows": [
+  "D 0.81",
+  "E 0.69",
+  "D 0.81",
+  "F# 0.79"
+ ],
+ "loop": "1 4 1 x5; 4 1 4 x4; 2m 1 4 x4",
+ "seq": "1 4 5 4 1 4 1 2m 1 4 1 2m 1 2m 1 4 5 1 5 6m 5 2m 5 1 2m 5 2m 1 4 1 4 1 4 1 4 2m 1 4 5 6m 3m 4 2m 6m 2m 3m 6m 4 6m 1 3m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "medley: key changes between windows (D/E/F#); overall key uncertain"
+}

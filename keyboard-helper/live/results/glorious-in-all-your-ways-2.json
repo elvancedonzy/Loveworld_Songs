@@ -1,0 +1,21 @@
+{
+ "slug": "glorious-in-all-your-ways-2",
+ "title": "Glorious in All Your Ways",
+ "songFile": "songs/G/Glorious in All Your Ways.txt",
+ "videoId": "cIWCJH6t7is",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.84,
+ "windows": [
+  "C 0.88",
+  "G 0.79",
+  "G 0.82",
+  "G 0.89"
+ ],
+ "loop": "1 4 1 x12; 4 1 4 x9; 1 4 1 4 x8",
+ "seq": "1 4 1 4 1 4 1 4 1 4 1 4 1 6m 1 4 1 4 1 6m 4 6m 4 1 2m 1 4 1 4 2m 6m 1 4 1 4 1 6m 5 1 6m 1 6m 4 1 4 1 2m",
+ "secs": 180,
+ "confidence": "high",
+ "note": "1-4 vamp, little V chord; first window reads C"
+}

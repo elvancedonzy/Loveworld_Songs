@@ -1,0 +1,21 @@
+{
+ "slug": "awesome-majesty",
+ "title": "Awesome Majesty",
+ "songFile": "songs/A/Awesome Majesty.txt",
+ "videoId": "liSachYtakw",
+ "status": "ok",
+ "key": "F#",
+ "minorFrom": null,
+ "corr": 0.84,
+ "windows": [
+  "F# 0.79",
+  "F# 0.78",
+  "F# 0.79",
+  "F# 0.84"
+ ],
+ "loop": "1 5 1 x7; 5 1 4 x5; 1 5 1 4 x4",
+ "seq": "1 5 1 5 1 5 1 4 1 4 5 1 5 1 4 6m 5 1 4 6m 5 4 1 5 1 4 5 4 1 5 1 4 1 5 1 3m 1 3m 1 4 5 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}
