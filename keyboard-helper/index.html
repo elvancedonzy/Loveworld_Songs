@@ -101,7 +101,10 @@
   .seg { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: .95rem; }
   .seg .textbtn { min-height: 44px; padding: 0 14px; }
   .seg .textbtn[aria-pressed=true] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-  .sec { padding: 14px 16px; margin: 12px 0; }
+  .sec { padding: 14px 16px; margin: 12px 0; text-align: center; }
+  .sec .chords { justify-content: center; }
+  .sec .lyrics, .ln .txt { text-align: center; }
+  .sec .mixnote, .sec .lineNote { text-align: center; }
   .sec h3 { font-size: .85rem; letter-spacing: .08em; margin: 0 0 8px; color: var(--muted); text-transform: uppercase; }
   .chords { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 8px; }
   .chords.none { color: var(--muted); font-size: .9rem; }
