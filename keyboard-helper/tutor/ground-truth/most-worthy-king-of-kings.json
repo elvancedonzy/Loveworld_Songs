@@ -1,0 +1,74 @@
+{
+ "slug": "most-worthy-king-of-kings",
+ "title": "Most Worthy King of Kings",
+ "videoId": "cn8pweJaghg",
+ "chapters": [
+  [
+   "Introduction",
+   0
+  ],
+  [
+   "Introductory chord progression",
+   49
+  ],
+  [
+   "Verse chords",
+   84
+  ],
+  [
+   "Chorus and transitions",
+   154
+  ],
+  [
+   "Advanced variations",
+   236
+  ]
+ ],
+ "tutorKey": "C",
+ "chordsSaid": [
+  {
+   "t": 8,
+   "text": "I'm playing it in a key of C"
+  },
+  {
+   "t": 49,
+   "text": "you do a one and then the intro is a 1 3 4 5 7 and then one"
+  },
+  {
+   "t": 100,
+   "text": "one 3 4 ... I'm adding the seven to it"
+  },
+  {
+   "t": 129,
+   "text": "three four five seven and for the seven I'm still playing five on my right"
+  },
+  {
+   "t": 154,
+   "text": "that portion they play as 6 7 1"
+  },
+  {
+   "t": 175,
+   "text": "1 7 6"
+  },
+  {
+   "t": 190,
+   "text": "six 7 1"
+  },
+  {
+   "t": 214,
+   "text": "two to five"
+  },
+  {
+   "t": 236,
+   "text": "7 6 3 4 5"
+  }
+ ],
+ "sectionChords": {
+  "Intro": "1 3 4 5 7 1",
+  "Verse": "1 3m 4 / 3m 4 5 7",
+  "Chorus": "6m 7 1 / 1 7 6m / 5 / 6m 7 1 / 1 6m 2m 2m 5",
+  "Advanced": "7 6m 3m 4 5 ..."
+ },
+ "confidence": "stated",
+ "notes": "Chapters are auto-generated (generic). Spoken numbers are frequent and tied to sections. Frame at 1:30: overlay shows an interval label 'E Perfect 5th' (two-note shape), so the overlay also names intervals, not only chords. No recording result in live/results for this slug. On-screen overlay: every video shows a MIDI display (chord-name box, lit keys, a key-signature box stuck on 'C Maj' that must be ignored) above a second keyboard with the tutor's hands from above. The chord-name box is a machine-readable per-moment chord label (OCR-able). It is sometimes blank between chords and sometimes names only an interval or single note."
+}

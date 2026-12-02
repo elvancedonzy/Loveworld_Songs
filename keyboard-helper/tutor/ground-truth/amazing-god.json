@@ -1,0 +1,36 @@
+{
+ "slug": "amazing-god",
+ "title": "Amazing God",
+ "videoId": "HEIgToiZrAA",
+ "chapters": [],
+ "tutorKey": "C",
+ "chordsSaid": [
+  {
+   "t": 11,
+   "text": "doing it in the key of C [auto-caption garbled: 'a qc']"
+  },
+  {
+   "t": 21,
+   "text": "progression of the song is somehow simple"
+  },
+  {
+   "t": 87,
+   "text": "you play a six on the left or you can just play your octaves"
+  },
+  {
+   "t": 151,
+   "text": "start on six"
+  },
+  {
+   "t": 165,
+   "text": "five"
+  },
+  {
+   "t": 219,
+   "text": "six six two four"
+  }
+ ],
+ "sectionChords": {},
+ "confidence": "partly",
+ "notes": "No chapters. Almost all of the tutorial is silent playing; only a few numbers are spoken. Key read from a garbled caption (C, low certainty). Frame at 1:10: overlay shows a single note 'F4'. No recording result exists in live/results for this slug. On-screen overlay: every video shows a MIDI display (chord-name box, lit keys, a key-signature box stuck on 'C Maj' that must be ignored) above a second keyboard with the tutor's hands from above. The chord-name box is a machine-readable per-moment chord label (OCR-able). It is sometimes blank between chords and sometimes names only an interval or single note."
+}

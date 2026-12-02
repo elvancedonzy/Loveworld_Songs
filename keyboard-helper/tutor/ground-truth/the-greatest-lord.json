@@ -1,0 +1,51 @@
+{
+ "slug": "the-greatest-lord",
+ "title": "The Greatest Lord",
+ "videoId": "Nibr6pPndM8",
+ "chapters": [],
+ "tutorKey": "Eb",
+ "chordsSaid": [
+  {
+   "t": 7,
+   "text": "playing it in the key of E flat"
+  },
+  {
+   "t": 15,
+   "text": "this is 4 1 4 2 3 4 5 1"
+  },
+  {
+   "t": 49,
+   "text": "intro ... 4 1 5"
+  },
+  {
+   "t": 99,
+   "text": "one five then ... four six then five again"
+  },
+  {
+   "t": 113,
+   "text": "4 2 1"
+  },
+  {
+   "t": 123,
+   "text": "6 5 4"
+  },
+  {
+   "t": 130,
+   "text": "six to five"
+  },
+  {
+   "t": 176,
+   "text": "two six"
+  },
+  {
+   "t": 230,
+   "text": "six"
+  }
+ ],
+ "sectionChords": {
+  "Intro": "4 1 5",
+  "Verse": "1 5 4 6m 5 4 2m 1 6m 5 4"
+ },
+ "confidence": "partly",
+ "notes": "No chapters. Key stated clearly. Chord numbers are spoken but fragmentary and not tied to lyric lines; the section grouping is my guess. Frame at 1:40: overlay 'Bb add9' = 5 in Eb, matching 'one five'. Recording measured D# (= Eb), same key, loop 1 5 1. On-screen overlay: every video shows a MIDI display (chord-name box, lit keys, a key-signature box stuck on 'C Maj' that must be ignored) above a second keyboard with the tutor's hands from above. The chord-name box is a machine-readable per-moment chord label (OCR-able). It is sometimes blank between chords and sometimes names only an interval or single note."
+}

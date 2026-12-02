@@ -1,0 +1,44 @@
+{
+ "slug": "you-sit-above-the-cherubim",
+ "title": "You Sit Above the Cherubim",
+ "videoId": "AscIh4r3AmE",
+ "chapters": [],
+ "tutorKey": "Ab",
+ "chordsSaid": [
+  {
+   "t": 8,
+   "text": "I want us to use A flat"
+  },
+  {
+   "t": 22,
+   "text": "[majesty] one then move to four"
+  },
+  {
+   "t": 39,
+   "text": "[after four] to three then move to six then move to two"
+  },
+  {
+   "t": 54,
+   "text": "a flat five before five"
+  },
+  {
+   "t": 99,
+   "text": "[then] a four ... five ... three ... six ... two five"
+  },
+  {
+   "t": 164,
+   "text": "hallelujah is 4 5 3 / 6 2 then 5 1"
+  },
+  {
+   "t": 215,
+   "text": "I play six 7 1 4"
+  }
+ ],
+ "sectionChords": {
+  "Verse": "1 4 4 3 6 2 b5 5",
+  "Hallelujah": "4 5 3 6 2 5 1",
+  "Tag (tutor's own addition)": "6 7 1 4"
+ },
+ "confidence": "stated",
+ "notes": "No chapters. Key stated. Chords spoken with numbers; verse order approximate. Frame at 1:15: overlay 'Db add9' = 4 in Ab. Recording measured D (loop 4 6m 1); tutor plays Ab, a tritone away, so either the tutor transposed or our recording key is wrong. On-screen overlay: every video shows a MIDI display (chord-name box, lit keys, a key-signature box stuck on 'C Maj' that must be ignored) above a second keyboard with the tutor's hands from above. The chord-name box is a machine-readable per-moment chord label (OCR-able). It is sometimes blank between chords and sometimes names only an interval or single note."
+}

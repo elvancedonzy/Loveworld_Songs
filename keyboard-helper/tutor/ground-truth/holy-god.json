@@ -1,0 +1,35 @@
+{
+ "slug": "holy-god",
+ "title": "Holy God",
+ "videoId": "NOxfCe9yhc8",
+ "chapters": [],
+ "tutorKey": null,
+ "chordsSaid": [
+  {
+   "t": 66,
+   "text": "the progression is one ... chord two ... six and then five"
+  },
+  {
+   "t": 96,
+   "text": "for seven I always play five on my right and seven on the left"
+  },
+  {
+   "t": 107,
+   "text": "one ... two then you move to six ... five then back to one ... six ... five"
+  },
+  {
+   "t": 127,
+   "text": "holy God four then you can play seven or five"
+  },
+  {
+   "t": 146,
+   "text": "1 7 6 six and ... two ... five then you can do 6 7 1"
+  }
+ ],
+ "sectionChords": {
+  "Verse": "1 2 6 5 / 1 2 6 5 1 6 5",
+  "Chorus": "4 7 1 7 6 6 2 5 6 7 1"
+ },
+ "confidence": "partly",
+ "notes": "No chapters. Tutor never says the key aloud. Frame at 1:00: overlay 'C add9' while playing chord one, so key is probably C. Recording measured E, so differ (unless the tutor transposed). Progression numbers are spoken fairly clearly. Older layout (whole MIDI program visible). On-screen overlay: every video shows a MIDI display (chord-name box, lit keys, a key-signature box stuck on 'C Maj' that must be ignored) above a second keyboard with the tutor's hands from above. The chord-name box is a machine-readable per-moment chord label (OCR-able). It is sometimes blank between chords and sometimes names only an interval or single note."
+}

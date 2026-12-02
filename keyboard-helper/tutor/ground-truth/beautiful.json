@@ -1,0 +1,69 @@
+{
+ "slug": "beautiful",
+ "title": "Beautiful",
+ "videoId": "AxUeRhUmqmI",
+ "chapters": [
+  [
+   "Welcome",
+   0
+  ],
+  [
+   "Chords",
+   12
+  ],
+  [
+   "Sovereign God",
+   215
+  ]
+ ],
+ "tutorKey": "C",
+ "chordsSaid": [
+  {
+   "t": 7,
+   "text": "playing it in a key of C"
+  },
+  {
+   "t": 16,
+   "text": "it starts on the four"
+  },
+  {
+   "t": 34,
+   "text": "four one and then you play a six and then a five"
+  },
+  {
+   "t": 47,
+   "text": "four one six five for the very first progression"
+  },
+  {
+   "t": 107,
+   "text": "two six five for the next part"
+  },
+  {
+   "t": 123,
+   "text": "chord five but I'm playing a suspended chord"
+  },
+  {
+   "t": 215,
+   "text": "similar to the first part ... four one six five"
+  },
+  {
+   "t": 238,
+   "text": "one four one six five four one and then to five"
+  },
+  {
+   "t": 256,
+   "text": "two ... six five two six five"
+  },
+  {
+   "t": 291,
+   "text": "last one you don't do a six you just do a chord five but you suspend it"
+  }
+ ],
+ "sectionChords": {
+  "Part 1": "4 1 6m 5",
+  "Part 2": "2m 6m 5(sus)",
+  "Sovereign God section": "4 1 6m 5 / 1 4 1 6m 5 4 1 5 / 2m 6m 5 2m 6m 5"
+ },
+ "confidence": "stated",
+ "notes": "Chapters 'Welcome', 'Chords', 'Sovereign God' look partly auto-generated. Transcript names chords with numbers clearly and mentions sus chords. Frame at 1:30: overlay 'G' = 5 in C, matching 'six and then five again'. No recording result in live/results for this slug. On-screen overlay: every video shows a MIDI display (chord-name box, lit keys, a key-signature box stuck on 'C Maj' that must be ignored) above a second keyboard with the tutor's hands from above. The chord-name box is a machine-readable per-moment chord label (OCR-able). It is sometimes blank between chords and sometimes names only an interval or single note."
+}
