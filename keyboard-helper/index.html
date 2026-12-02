@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyboard Helper</title>
+<style>
+  :root {
+    --bg: #fafaf7; --card: #ffffff; --ink: #1d2430; --muted: #5d6675; --line: #d9dce3;
+    --accent: #1f5fd1; --accent-ink: #ffffff; --chord: #a8360b; --warn: #8a5a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #12161d; --card: #1b212b; --ink: #eef1f6; --muted: #9aa4b5; --line: #2d3644;
+      --accent: #6ea2ff; --accent-ink: #0b1220; --chord: #ffb27a; --warn: #f0c36a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 1.15rem; margin: 0 0 12px; }
+  label.field { display: block; font-size: .85rem; color: var(--muted); margin: 10px 0 4px; }
+  select, input[type=search] { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink); }
+  .keys { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+  .keys button { font: inherit; font-weight: 600; padding: 12px 0; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink); cursor: pointer; position: relative; }
+  .keys button small { display: block; font-weight: 400; font-size: .7rem; color: var(--muted); }
+  .keys button[aria-pressed=true] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .keys button[aria-pressed=true] small { color: var(--accent-ink); }
+  .keys button.orig::after { content: ""; position: absolute; top: 5px; right: 6px; width: 7px; height: 7px; border-radius: 50%; background: var(--chord); }
+  .banner { margin: 14px 0; padding: 16px; border-radius: 14px; background: var(--card); border: 2px solid var(--accent); display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .banner div span { display: block; font-size: .8rem; color: var(--muted); }
+  .banner div b { font-size: 2rem; line-height: 1.1; }
+  .banner .sounds { grid-column: 1 / -1; font-size: .95rem; color: var(--muted); }
+  .opts { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; font-size: .9rem; margin-bottom: 8px; }
+  .opts button { font: inherit; padding: 6px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); cursor: pointer; }
+  .note { font-size: .85rem; color: var(--muted); margin: 6px 0; }
+  .note.warn { color: var(--warn); }
+  .sec { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 10px 0; }
+  .sec h2 { font-size: .8rem; letter-spacing: .08em; margin: 0 0 4px; color: var(--muted); }
+  .chords { font-weight: 700; color: var(--chord); font-size: 1.35em; margin: 2px 0 6px; word-spacing: .55em; }
+  .chords.none { font-weight: 400; font-size: .9em; color: var(--muted); }
+  .lyrics { white-space: pre-line; }
+  details { margin-top: 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  .empty { padding: 24px 0; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Keyboard Helper &middot; play in C or C#</h1>
+
+  <label class="field" for="filter">Find a song</label>
+  <input id="filter" type="search" placeholder="Type part of a title">
+  <label class="field" for="song">Song</label>
+  <select id="song"></select>
+
+  <label class="field">Key the singer is singing in <span id="origNote"></span></label>
+  <div class="keys" id="keys"></div>
+
+  <div class="banner" id="banner" aria-live="polite"></div>
+
+  <div class="opts">
+    <label><input type="checkbox" id="onlyC"> Only use C (no C#)</label>
+    <span>Size <button type="button" id="smaller" aria-label="Smaller text">A&minus;</button> <button type="button" id="bigger" aria-label="Bigger text">A+</button></span>
+    <button type="button" id="awake">Keep screen on</button>
+  </div>
+  <div id="songNote"></div>
+
+  <main id="sheet"></main>
+
+  <details>
+    <summary>Key chart: all 12 keys</summary>
+    <table id="chart"></table>
+  </details>
+</div>
+
+<script src="engine.js"></script>
+<script src="songs-data.js"></script>
+<script>
+(function () {
+  var KEYS = [['C', 'C'], ['C#', 'C#/Db'], ['D', 'D'], ['D#', 'D#/Eb'], ['E', 'E'], ['F', 'F'],
+              ['F#', 'F#/Gb'], ['G', 'G'], ['G#', 'G#/Ab'], ['A', 'A'], ['A#', 'A#/Bb'], ['B', 'B']];
+  var songs = window.KH_SONGS || [];
+  var $ = function (id) { return document.getElementById(id); };
+  var state = { song: null, key: 'C', onlyC: false, size: 18 };
+
+  function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+  function signed(n) { return n > 0 ? '+' + n : n < 0 ? '−' + Math.abs(n) : '0'; }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+  function fillSongSelect() {
+    var q = $('filter').value.trim().toLowerCase(), sel = $('song'), keep = state.song;
+    sel.textContent = '';
+    var shown = songs.filter(function (s) { return !q || s.title.toLowerCase().indexOf(q) >= 0; });
+    shown.forEach(function (s) { var o = el('option', '', s.title); o.value = songs.indexOf(s); sel.appendChild(o); });
+    if (shown.length) {
+      var idx = keep != null && shown.indexOf(songs[keep]) >= 0 ? keep : songs.indexOf(shown[0]);
+      sel.value = idx; pick(idx);
+    } else { state.song = null; render(); }
+  }
+
+  function pick(i) {
+    state.song = +i;
+    var saved = load('kh-key-' + songs[state.song].title);
+    state.key = saved && KH.keyIndex(saved) >= 0 ? saved : songs[state.song].key;
+    render();
+  }
+
+  function render() {
+    var s = songs[state.song];
+    document.body.style.fontSize = state.size + 'px';
+    $('keys').textContent = '';
+    KEYS.forEach(function (k) {
+      var b = el('button'); b.type = 'button'; b.textContent = k[1].split('/')[0];
+      if (k[1].indexOf('/') > 0) b.appendChild(el('small', '', k[1].split('/')[1]));
+      b.setAttribute('aria-pressed', String(k[0] === state.key));
+      if (s && k[0] === s.key) b.className = 'orig';
+      b.onclick = function () { state.key = k[0]; if (s) store('kh-key-' + s.title, k[0]); render(); };
+      $('keys').appendChild(b);
+    });
+    $('origNote').textContent = s ? '(dot = key on the recording)' : '';
+
+    var p = KH.plan(state.key, { onlyC: state.onlyC });
+    var ban = $('banner'); ban.textContent = '';
+    var a = el('div'); a.appendChild(el('span', '', 'Finger in')); a.appendChild(el('b', '', p.play)); ban.appendChild(a);
+    var t = el('div'); t.appendChild(el('span', '', 'Transpose button')); t.appendChild(el('b', '', signed(p.transpose))); ban.appendChild(t);
+    var real = KEYS.filter(function (k) { return k[0] === p.sounds; })[0][1].replace('/', ' / ');
+    ban.appendChild(el('div', 'sounds', 'It will sound in ' + real + '. Tell the band the real key: ' + real + '.'));
+
+    var note = $('songNote'); note.textContent = '';
+    var sheet = $('sheet'); sheet.textContent = '';
+    if (!s) { sheet.appendChild(el('div', 'empty', songs.length ? 'No song matches.' : 'No songs loaded yet. Run build.js.')); return; }
+    if (s.keyNote) note.appendChild(el('p', 'note', s.keyNote));
+    if (s.confidence !== 'high') note.appendChild(el('p', 'note warn', 'Chords for this song are a draft (' + s.confidence + '). Check them by ear.'));
+    s.sections.forEach(function (sec) {
+      var box = el('section', 'sec'); box.appendChild(el('h2', '', sec.label));
+      var letters = KH.progressionToLetters(sec.chords, p.play);
+      box.appendChild(el('div', letters.length ? 'chords' : 'chords none', letters.length ? letters.join('  ') : 'no chords yet'));
+      box.appendChild(el('div', 'lyrics', sec.lines.join('\n')));
+      sheet.appendChild(box);
+    });
+  }
+
+  function drawChart() {
+    var t = $('chart'); t.textContent = '';
+    var h = el('tr'); ['Singer’s key', 'Finger in', 'Transpose'].forEach(function (x) { h.appendChild(el('th', '', x)); }); t.appendChild(h);
+    KEYS.forEach(function (k) {
+      var p = KH.plan(k[0]), r = el('tr');
+      [k[1], p.play, signed(p.transpose)].forEach(function (x) { r.appendChild(el('td', '', x)); }); t.appendChild(r);
+    });
+  }
+
+  $('filter').oninput = fillSongSelect;
+  $('song').onchange = function () { pick(this.value); };
+  $('onlyC').onchange = function () { state.onlyC = this.checked; store('kh-onlyC', this.checked ? '1' : '0'); render(); };
+  $('bigger').onclick = function () { state.size = Math.min(40, state.size + 2); store('kh-size', state.size); render(); };
+  $('smaller').onclick = function () { state.size = Math.max(12, state.size - 2); store('kh-size', state.size); render(); };
+  $('awake').onclick = function () {
+    var b = this;
+    if (!navigator.wakeLock) { b.textContent = 'Not supported here'; return; }
+    navigator.wakeLock.request('screen').then(function () { b.textContent = 'Screen stays on'; }, function () { b.textContent = 'Could not keep on'; });
+  };
+
+  state.onlyC = load('kh-onlyC') === '1'; $('onlyC').checked = state.onlyC;
+  state.size = +load('kh-size') || 18;
+  drawChart(); fillSongSelect();
+})();
+</script>
+</body>
+</html>
