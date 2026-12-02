@@ -41,5 +41,14 @@ eq('bars pass through', prog('| 1 | 4 |', 'C'), ['|', 'C', '|', 'F', '|']);
 eq('bad home passes through', KH.chordToLetters('1', 'D'), '1');
 eq('7 in C#', prog('7', 'C#'), ['C']);
 
+// Repeat markers and mixed-in chords
+eq('repeat marker', ['(x4)', '(x11)', '(X2)'].map(KH.isRepeat), [true, true, true]);
+eq('not repeat', ['x4', '(x)', '1'].map(KH.isRepeat), [false, false, false]);
+eq('repeat is not mixed', ['(x4)', '|'].map(KH.isMixed), [false, false]);
+eq('plain chords', ['1', '4', '5', '6m', '2m', '3m', '5sus4', '1add9', '4maj7', '57', '2m7', '6m7', '3m7', '1sus2'].map(KH.isMixed), Array(14).fill(false));
+eq('mixed chords', ['1m7', '4m7', '17', '5maj7', '3m6', '6m6', '3m9', '19', 'b7', '1/3', '5/7', '#4dim', '2', '3', '6', '4m', '1aug', '7dim'].map(KH.isMixed), Array(18).fill(true));
+eq('slug', [KH.chordSlug('1/3'), KH.chordSlug('#4dim'), KH.chordSlug('b7')], ['1-3', 's4dim', 'b7']);
+eq('repeat passes through letters', prog('1 (x4)', 'C'), ['C', '(x4)']);
+
 console.log(pass + ' passed, ' + fail + ' failed');
 process.exit(fail ? 1 : 0);

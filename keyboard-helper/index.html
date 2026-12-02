@@ -5,16 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14111c" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <title>Keyboard Helper</title>
 <style>
   :root {
+    color-scheme: light dark;
     --bg: #f6f3ee; --card: #ffffff; --ink: #1c1a24; --muted: #6a6676; --line: #e3dfd8;
     --accent: #5b3fd1; --accent-ink: #ffffff; --accent-soft: #ece8fb;
     --chord: #1c1a24; --warn: #a45a00; --warn-soft: #fff1da; --good: #1e7a4c; --good-soft: #e0f3e8;
     --radius: 16px; --shadow: 0 1px 2px rgba(30,20,60,.06), 0 6px 20px rgba(30,20,60,.06);
   }
   @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
+    :root {
       --bg: #14111c; --card: #1e1a2b; --ink: #f2f0f8; --muted: #a29db3; --line: #332e45;
       --accent: #a592ff; --accent-ink: #14111c; --accent-soft: #2b2547;
       --chord: #f2f0f8; --warn: #ffbf69; --warn-soft: #3a2c14; --good: #6fd9a0; --good-soft: #173626;
@@ -26,22 +29,28 @@
   body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
   button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 16px 16px 48px; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 12px 16px 48px; }
+  .sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
-  header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
-  header h1 { font-size: 1.25rem; margin: 0; letter-spacing: -.01em; }
-  header a { color: var(--accent); font-weight: 600; font-size: .9rem; text-decoration: none; padding: 10px 0 10px 12px; }
+  .nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+  .nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 99px; border: 2px solid var(--line); background: var(--card); color: var(--ink); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nav a[aria-current=page] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; letter-spacing: -.01em; }
 
-  .step { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 22px 2px 8px; }
+  .step { font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 18px 2px 8px; }
   .step i { font-style: normal; display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; text-align: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent); margin-right: 8px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+  .hello { margin: 0 2px 10px; color: var(--muted); }
 
   /* Song picker */
-  .search { position: relative; }
-  .search input { width: 100%; font: inherit; font-size: 1.05rem; padding: 14px 16px; min-height: 54px; border: 2px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--ink); }
+  .findhead { margin: 0 0 8px; }
+  .search { position: sticky; top: 0; z-index: 4; background: var(--bg); padding: 4px 0 8px; }
+  .search input { width: 100%; font: inherit; font-size: 1.05rem; padding: 14px 52px 14px 16px; min-height: 54px; border: 2px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--ink); }
+  .search input::-webkit-search-cancel-button { display: none; }
   .search input:focus { border-color: var(--accent); outline: none; }
-  .picker { margin-top: 10px; max-height: 52vh; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 6px; }
-  .picker h3 { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 10px 10px 4px; }
+  .search .clear { position: absolute; right: 4px; top: 8px; width: 48px; height: 48px; border: 0; border-radius: 50%; background: transparent; font-size: 1.4rem; color: var(--muted); }
+  .picker { margin-top: 2px; padding: 6px; }
+  .picker h3 { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 10px 10px 4px; }
   .row { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 52px; padding: 8px 12px; border: 0; border-radius: 12px; background: transparent; text-align: left; }
   .row:hover, .row:focus-visible { background: var(--accent-soft); }
   .row .t { flex: 1; font-weight: 600; }
@@ -49,109 +58,130 @@
   .row .star { color: var(--warn); }
   .none { padding: 18px 12px; color: var(--muted); }
 
-  .current { display: flex; align-items: center; gap: 10px; padding: 12px 12px 12px 18px; }
+  .current { display: flex; align-items: center; gap: 10px; padding: 10px 10px 10px 16px; }
   .current .name { flex: 1; min-width: 0; }
-  .current .name b { display: block; font-size: 1.2rem; line-height: 1.25; }
-  .current .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 4px; font-size: .85rem; color: var(--muted); }
+  .current .name b { display: block; font-size: 1.15rem; line-height: 1.25; }
+  .current .name b:focus { outline: none; }
+  .current .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 2px; font-size: .85rem; color: var(--muted); }
   .iconbtn { min-width: 48px; min-height: 48px; border: 1px solid var(--line); border-radius: 12px; background: transparent; font-size: 1.35rem; line-height: 1; }
   .iconbtn.on { color: var(--warn); border-color: var(--warn); background: var(--warn-soft); }
   .textbtn { min-height: 48px; padding: 0 16px; border: 1px solid var(--line); border-radius: 12px; background: transparent; font-weight: 600; }
-  .badge { display: inline-block; font-size: .75rem; font-weight: 700; padding: 2px 9px; border-radius: 99px; }
-  .badge.high { background: var(--good-soft); color: var(--good); }
-  .badge.medium, .badge.low, .badge.unchecked { background: var(--warn-soft); color: var(--warn); }
+  .badge { display: inline-block; font-size: .8rem; font-weight: 700; padding: 2px 9px; border-radius: 99px; cursor: help; }
+  .badge.checked { background: var(--good-soft); color: var(--good); }
+  .badge.measured { background: var(--accent-soft); color: var(--accent); }
+  .badge.draft { background: var(--warn-soft); color: var(--warn); }
 
   /* Key buttons */
   .keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
   .keys button { position: relative; min-height: 64px; padding: 8px 0; border: 2px solid var(--line); border-radius: 14px; background: var(--card); font-weight: 700; font-size: 1.25rem; line-height: 1.15; }
-  .keys button small { display: block; font-weight: 500; font-size: .75rem; color: var(--muted); min-height: 1em; }
+  .keys button small { display: block; font-weight: 500; font-size: .8rem; color: var(--muted); min-height: 1em; }
   .keys button[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
   .keys button[aria-pressed=true] small { color: var(--accent-ink); opacity: .85; }
-  .keys button.orig:not([aria-pressed=true])::after { content: "recording"; position: absolute; top: 4px; right: 7px; font-size: .6rem; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .04em; }
-  .keys button.orig[aria-pressed=true]::after { content: "recording"; position: absolute; top: 4px; right: 7px; font-size: .6rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; opacity: .85; }
+  .keys .dot { position: absolute; top: 7px; right: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+  .keys button[aria-pressed=true] .dot { background: var(--accent-ink); }
+  .legend { margin: 8px 2px 0; font-size: .85rem; color: var(--muted); }
+  .legend .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); margin-right: 4px; }
   .reset { margin-top: 10px; }
 
   /* Answer */
-  .answer { margin-top: 22px; padding: 20px; border: 0; background: var(--accent); color: var(--accent-ink); border-radius: 22px; box-shadow: var(--shadow); }
-  .answer .lead { font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
-  .answer .big { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px; }
-  .answer .big span { display: block; font-size: .9rem; opacity: .85; }
-  .answer .big b { display: block; font-size: 3.4rem; line-height: 1.05; letter-spacing: -.02em; }
-  .answer .sounds { margin: 12px 0 0; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.28); font-size: .95rem; }
-  :root[data-theme="dark"] .answer .sounds { border-top-color: rgba(0,0,0,.25); }
-  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .answer .sounds { border-top-color: rgba(0,0,0,.25); } }
+  .answer { padding: 16px 20px; border: 0; background: var(--accent); color: var(--accent-ink); border-radius: 22px; box-shadow: var(--shadow); }
+  .answer:focus { outline: none; }
+  .answer .lead { font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: .9; }
+  .answer .big { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 4px; }
+  .answer .big span { display: block; font-size: .9rem; opacity: .9; }
+  .answer .big b { display: block; font-size: 3.2rem; line-height: 1.05; letter-spacing: -.02em; }
+  .answer .sounds { margin: 10px 0 0; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.28); font-size: .95rem; }
+  @media (prefers-color-scheme: dark) { .answer .sounds { border-top-color: rgba(0,0,0,.25); } }
+  .strip { position: fixed; top: 0; left: 0; right: 0; z-index: 10; background: var(--accent); color: var(--accent-ink); box-shadow: 0 2px 10px rgba(0,0,0,.25); }
+  .strip div { max-width: 720px; margin: 0 auto; padding: 8px 16px; font-weight: 700; display: flex; flex-wrap: wrap; gap: 2px 16px; }
+  .strip span { font-weight: 500; opacity: .9; }
 
   /* Chords */
+  .tools { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin: 0 0 4px; }
+  .seg { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: .95rem; }
+  .seg .textbtn { min-height: 44px; padding: 0 14px; }
+  .seg .textbtn[aria-pressed=true] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
   .sec { padding: 14px 16px; margin: 12px 0; }
-  .sec h2 { font-size: .8rem; letter-spacing: .08em; margin: 0 0 8px; color: var(--muted); text-transform: uppercase; }
-  .chords { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+  .sec h3 { font-size: .85rem; letter-spacing: .08em; margin: 0 0 8px; color: var(--muted); text-transform: uppercase; }
+  .chords { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 8px; }
   .chords.none { color: var(--muted); font-size: .9rem; }
   .ch { text-align: center; min-width: 3.2em; padding: 6px 10px; border-radius: 12px; background: var(--accent-soft); color: var(--chord); }
   .ch b { display: block; font-size: 1.9em; line-height: 1.15; }
   .ch small { display: block; font-size: .8em; color: var(--muted); }
   .ch.alt { background: var(--warn-soft); box-shadow: inset 0 0 0 2px var(--warn); }
+  .rep { font-size: .85rem; font-weight: 700; color: var(--muted); padding: 0 4px; }
   .mixnote { font-size: .85rem; color: var(--warn); margin: 0 0 8px; }
+  .mixnote a { color: var(--warn); font-weight: 700; }
   .lyrics { white-space: pre-line; color: var(--ink); }
   .note { font-size: .85rem; color: var(--muted); margin: 6px 2px; }
-  .empty { padding: 28px 8px; color: var(--muted); text-align: center; }
 
   details.more { margin-top: 22px; }
   details.more > summary { cursor: pointer; font-weight: 600; padding: 14px 4px; min-height: 48px; color: var(--muted); }
   .opts { display: grid; gap: 10px; padding: 14px; }
   .opts label.chk { display: flex; align-items: center; gap: 12px; min-height: 48px; }
   .opts input[type=checkbox] { width: 24px; height: 24px; accent-color: var(--accent); }
-  .seg { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-  .seg .textbtn[aria-pressed=true] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
   table { border-collapse: collapse; width: 100%; font-size: 1rem; }
   th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
-  footer { margin-top: 18px; }
-  footer a { color: var(--accent); font-weight: 600; }
   [hidden] { display: none !important; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <h1>Keyboard Helper</h1>
-    <a href="learn.html">Learn the chords</a> &middot; <a href="chords.html">Chord cheat sheet</a>
-  </header>
+  <nav class="nav" aria-label="Pages">
+    <a href="index.html" aria-current="page">Helper</a>
+    <a href="learn.html">Learn the chords</a>
+    <a href="chords.html">Chord cheat sheet</a>
+  </nav>
+  <main>
+  <h1>Keyboard Helper</h1>
 
-  <div class="step"><i>1</i>Song</div>
+  <h2 class="step"><i>1</i>Song</h2>
+  <p class="hello" id="hello" hidden>Pick a song, then the key the singer is using. I’ll tell you which key to play and what to dial.</p>
   <div id="songBar" class="card current" hidden></div>
   <div id="finder">
+    <div class="findhead"><button type="button" class="textbtn" id="cancel" hidden>Cancel</button></div>
     <div class="search">
       <input id="filter" type="search" placeholder="Search songs…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Search songs">
+      <button type="button" class="clear" id="clear" aria-label="Clear search" hidden>×</button>
     </div>
     <div class="card picker" id="picker"></div>
   </div>
 
   <div id="rest" hidden>
-    <div class="step"><i>2</i>Key the singer sings in</div>
-    <div class="keys" id="keys"></div>
+    <div class="strip" id="strip" aria-hidden="true" hidden><div id="stripIn"></div></div>
+    <div class="answer" id="banner" tabindex="-1" aria-live="polite"></div>
+
+    <h2 class="step"><i>2</i>Key the singer sings in</h2>
+    <div class="keys" id="keys" role="group" aria-label="Key the singer sings in"></div>
+    <p class="legend"><span class="dot" aria-hidden="true"></span>marks the key on the recording</p>
     <div class="reset" id="resetWrap" hidden><button type="button" class="textbtn" id="reset">Back to the recording key</button></div>
 
-    <div class="answer" id="banner" aria-live="polite"></div>
-
-    <div class="step"><i>3</i>Play</div>
-    <div id="songNote"></div>
-    <main id="sheet"></main>
-  </div>
-
-  <details class="more">
-    <summary>Settings and key chart</summary>
-    <div class="card opts">
-      <div class="seg">Chords as
+    <h2 class="step"><i>3</i>Play</h2>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Show chords as">Chords as
         <button type="button" class="textbtn" id="modeNum" aria-pressed="true">Numbers</button>
         <button type="button" class="textbtn" id="modeLet" aria-pressed="false">Letters</button>
       </div>
-      <div class="seg">Text size
+      <div class="seg" role="group" aria-label="Text size">Text
         <button type="button" class="textbtn" id="smaller" aria-label="Smaller text">A&minus;</button>
         <button type="button" class="textbtn" id="bigger" aria-label="Bigger text">A+</button>
       </div>
+    </div>
+    <div id="songNote"></div>
+    <div id="sheet"></div>
+  </div>
+
+  <details class="more">
+    <summary>Key chart and settings</summary>
+    <div class="card opts">
       <label class="chk"><input type="checkbox" id="onlyC"> Only use C (no C#)</label>
-      <div class="seg"><button type="button" class="textbtn" id="awake">Keep screen on</button></div>
+      <div class="seg"><button type="button" class="textbtn" id="awake" aria-pressed="false">Keep screen on</button></div>
+      <div class="note" id="awakeMsg" aria-live="polite"></div>
+      <div class="note"><b>Measured</b>: the key was measured from the live recording; the chords are not checked by ear yet. <b>Draft</b>: the chords are a rough guess. <b>Checked</b>: someone checked the chords by ear.</div>
     </div>
     <div class="card" style="margin-top:12px;overflow:hidden"><table id="chart"></table></div>
   </details>
+  </main>
 </div>
 
 <script src="engine.js"></script>
@@ -163,46 +193,52 @@
   var songs = window.KH_SONGS || [];
   var $ = function (id) { return document.getElementById(id); };
   var state = { song: null, key: 'C', onlyC: false, size: 18, mode: 'numbers' };
+  var keyBtns = [];
 
   function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function loadList(k) { try { var a = JSON.parse(load(k) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
 
-  // A chord is "mixed in" when it is not one of the plain chords of the key: 1 2m 3m 4 5 6m (plus simple add/sus/7 versions), or it uses a flat/sharp or a bass note.
-  function isMixed(n) { return /^[b#]/.test(n) || n.indexOf('/') >= 0 || !/^(1|2m|3m|4|5|6m)(sus[24]?|add\d+|maj7|m?7|6|9)?$/.test(n); }
   function signed(n) { return n > 0 ? '+' + n : n < 0 ? '−' + Math.abs(n) : '0'; }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
-  function keyLabel(k) { return KEYS.filter(function (x) { return x[0] === k; })[0][1]; }
+  function keyLabel(k) { var f = KEYS.filter(function (x) { return x[0] === k; })[0]; return f ? f[1] : String(k); }
   function byTitle(t) { for (var i = 0; i < songs.length; i++) if (songs[i].title === t) return i; return -1; }
+  // Search ignores case, apostrophes and hyphens.
+  function norm(s) { return String(s).toLowerCase().replace(/[’'`‘-]/g, ''); }
+  function slugify(s) { return norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+  var normTitles = songs.map(function (s) { return norm(s.title); });
 
   var favs = loadList('kh-favs'), recents = loadList('kh-recents');
   var searching = true;
 
   function badge(s) {
-    var ok = s.confidence === 'high';
-    var b = el('span', 'badge ' + (ok ? 'high' : s.confidence), ok ? 'Checked' : 'Draft');
-    b.title = ok ? 'Chords checked by ear' : 'Chords are a draft (' + s.confidence + '). Check by ear.';
+    var b;
+    if (s.earChecked) { b = el('span', 'badge checked', 'Checked'); b.title = 'Chords checked by ear'; }
+    else if (s.confidence === 'high') { b = el('span', 'badge measured', 'Measured'); b.title = 'Key measured from the live recording; chords not yet checked by ear'; }
+    else { b = el('span', 'badge draft', 'Draft'); b.title = 'Draft chords (' + s.confidence + '). Check by ear.'; }
     return b;
   }
 
   // ---- Song finder ----
   function matches(q) {
-    var words = q.toLowerCase().split(/\s+/).filter(Boolean);
+    var words = norm(q).split(/\s+/).filter(Boolean), q0 = norm(q);
     return songs.map(function (s, i) { return i; }).filter(function (i) {
-      var t = songs[i].title.toLowerCase();
-      return words.every(function (w) { return t.indexOf(w) >= 0; });
+      return words.every(function (w) { return normTitles[i].indexOf(w) >= 0; });
     }).sort(function (a, b) {
-      var q0 = q.toLowerCase(), sa = songs[a].title.toLowerCase().indexOf(q0) === 0 ? 0 : 1, sb = songs[b].title.toLowerCase().indexOf(q0) === 0 ? 0 : 1;
+      var sa = normTitles[a].indexOf(q0) === 0 ? 0 : 1, sb = normTitles[b].indexOf(q0) === 0 ? 0 : 1;
       return sa - sb || a - b;
     });
   }
 
   function songRow(i) {
     var s = songs[i], b = el('button', 'row'); b.type = 'button';
-    if (favs.indexOf(s.title) >= 0) b.appendChild(el('span', 'star', '★'));
+    if (favs.indexOf(s.title) >= 0) {
+      var st = el('span', 'star', '★'); st.setAttribute('aria-hidden', 'true'); b.appendChild(st);
+      b.appendChild(el('span', 'sr', 'Favourite. '));
+    }
     b.appendChild(el('span', 't', s.title));
     b.appendChild(el('span', 'k', 'key ' + s.key));
-    b.onclick = function () { choose(i); };
+    b.onclick = function () { go(songHash(i)); };
     return b;
   }
 
@@ -214,6 +250,7 @@
 
   function drawPicker() {
     var q = $('filter').value.trim(), box = $('picker'); box.textContent = '';
+    $('clear').hidden = !$('filter').value;
     if (!songs.length) { box.appendChild(el('div', 'none', 'No songs loaded yet. Run build.js.')); return; }
     if (q) {
       var m = matches(q);
@@ -234,62 +271,103 @@
     $('finder').hidden = !on;
     $('songBar').hidden = on || state.song == null;
     $('rest').hidden = on || state.song == null;
-    if (on) { drawPicker(); }
+    $('cancel').hidden = state.song == null;
+    $('hello').hidden = !on || state.song != null;
+    if (on) drawPicker(); else $('strip').hidden = true;
   }
 
-  function choose(i) {
-    state.song = +i;
+  // ---- Where we are is kept in the address: #song=<title> or #find, so Back and links work ----
+  function songHash(i) { return '#song=' + encodeURIComponent(songs[i].title); }
+  function findByHash(h) {
+    var m = /^#song=(.+)$/.exec(h), t;
+    if (!m) return -1;
+    try { t = decodeURIComponent(m[1]); } catch (e) { return -1; }
+    var i = byTitle(t);
+    if (i >= 0) return i;
+    var sl = slugify(t);
+    for (var j = 0; j < songs.length; j++) if (slugify(songs[j].title) === sl) return j;
+    return -1;
+  }
+  function go(h) { if (location.hash === h) route(); else location.hash = h; }
+
+  function setSong(i) {
+    state.song = i;
     var s = songs[i], saved = load('kh-key-' + s.title);
-    state.key = saved && KH.keyIndex(saved) >= 0 ? saved : s.key;
+    state.key = saved && KH.keyIndex(saved) >= 0 ? saved : KH.keyIndex(s.key) >= 0 ? s.key : 'C';
     recents = [s.title].concat(recents.filter(function (t) { return t !== s.title; })).slice(0, 10);
     store('kh-recents', JSON.stringify(recents)); store('kh-last', s.title);
-    $('filter').value = '';
-    showFinder(false); render();
-    window.scrollTo(0, 0);
+  }
+
+  function route(quiet) {
+    var i = findByHash(location.hash);
+    if (i >= 0) {
+      if (state.song !== i) setSong(i);
+      var was = searching;
+      $('filter').value = '';
+      showFinder(false); render();
+      if (!quiet) { window.scrollTo(0, 0); if (was) { var t = $('songTitle'); if (t) t.focus(); } }
+    } else {
+      showFinder(true);
+      if (!quiet) { window.scrollTo(0, 0); $('filter').focus(); }
+    }
   }
 
   function drawSongBar() {
     var s = songs[state.song], bar = $('songBar'); bar.textContent = '';
-    var name = el('div', 'name'); name.appendChild(el('b', '', s.title));
+    var name = el('div', 'name'); var title = el('b', '', s.title); title.id = 'songTitle'; title.tabIndex = -1; name.appendChild(title);
     var meta = el('div', 'meta'); meta.appendChild(badge(s)); meta.appendChild(el('span', '', 'Recording in ' + keyLabel(s.key).replace('/', ' / ')));
     name.appendChild(meta); bar.appendChild(name);
     var isFav = favs.indexOf(s.title) >= 0;
-    var star = el('button', 'iconbtn' + (isFav ? ' on' : ''), isFav ? '★' : '☆'); star.type = 'button';
-    star.setAttribute('aria-label', isFav ? 'Remove from favourites' : 'Add to favourites'); star.setAttribute('aria-pressed', String(isFav));
+    var star = el('button', 'iconbtn' + (isFav ? ' on' : '')); star.type = 'button';
+    var glyph = el('span', '', isFav ? '★' : '☆'); glyph.setAttribute('aria-hidden', 'true'); star.appendChild(glyph);
+    star.setAttribute('aria-label', 'Favourite'); star.setAttribute('aria-pressed', String(isFav));
     star.onclick = function () {
       favs = isFav ? favs.filter(function (t) { return t !== s.title; }) : favs.concat([s.title]);
       store('kh-favs', JSON.stringify(favs)); drawSongBar();
+      var again = bar.querySelector('.iconbtn'); if (again) again.focus();
     };
     var change = el('button', 'textbtn', 'Change'); change.type = 'button';
-    change.onclick = function () { showFinder(true); $('filter').focus(); };
+    change.onclick = function () { go('#find'); };
     bar.appendChild(star); bar.appendChild(change);
   }
 
   // ---- Main view ----
+  function buildKeys() {
+    var box = $('keys'); box.textContent = ''; keyBtns = [];
+    KEYS.forEach(function (k) {
+      var b = el('button'); b.type = 'button';
+      b.appendChild(el('span', '', k[1].split('/')[0]));
+      b.appendChild(el('small', '', k[1].indexOf('/') > 0 ? k[1].split('/')[1] : ''));
+      var dot = el('span', 'dot'); dot.setAttribute('aria-hidden', 'true'); dot.hidden = true; b.appendChild(dot);
+      var sr = el('span', 'sr'); b.appendChild(sr);
+      b.onclick = function () { state.key = k[0]; store('kh-key-' + songs[state.song].title, k[0]); update(); };
+      box.appendChild(b); keyBtns.push({ key: k[0], b: b, dot: dot, sr: sr });
+    });
+  }
+
   function render() {
     document.body.style.fontSize = state.size + 'px';
     $('modeNum').setAttribute('aria-pressed', String(state.mode === 'numbers'));
     $('modeLet').setAttribute('aria-pressed', String(state.mode === 'letters'));
+    if (songs[state.song]) { drawSongBar(); update(); }
+  }
+
+  // Everything that depends on the key, without rebuilding the key buttons (so keyboard focus stays put).
+  function update() {
+    document.body.style.fontSize = state.size + 'px';
     var s = songs[state.song];
     if (!s) return;
-    drawSongBar();
-
-    $('keys').textContent = '';
-    KEYS.forEach(function (k) {
-      var b = el('button'); b.type = 'button';
-      b.appendChild(document.createTextNode(k[1].split('/')[0]));
-      b.appendChild(el('small', '', k[1].indexOf('/') > 0 ? k[1].split('/')[1] : ''));
-      b.setAttribute('aria-pressed', String(k[0] === state.key));
-      if (k[0] === s.key) b.className = 'orig';
-      b.onclick = function () { state.key = k[0]; store('kh-key-' + s.title, k[0]); render(); };
-      $('keys').appendChild(b);
+    keyBtns.forEach(function (x) {
+      var orig = x.key === s.key;
+      x.b.setAttribute('aria-pressed', String(x.key === state.key));
+      x.dot.hidden = !orig; x.sr.textContent = orig ? ' (recording key)' : '';
     });
     $('resetWrap').hidden = state.key === s.key;
-    $('reset').onclick = function () { state.key = s.key; store('kh-key-' + s.title, s.key); render(); };
+    $('reset').onclick = function () { state.key = s.key; store('kh-key-' + s.title, s.key); update(); };
 
-    var p = KH.plan(state.key, { onlyC: state.onlyC });
+    var p = KH.plan(state.key, { onlyC: state.onlyC }) || KH.plan('C', { onlyC: state.onlyC });
     var ban = $('banner'); ban.textContent = '';
-    ban.appendChild(el('div', 'lead', 'Your answer'));
+    ban.appendChild(el('div', 'lead', 'Your answer · singer in ' + keyLabel(state.key).replace('/', ' / ')));
     var big = el('div', 'big');
     var a = el('div'); a.appendChild(el('span', '', 'Finger in')); a.appendChild(el('b', '', p.play)); big.appendChild(a);
     var t = el('div'); t.appendChild(el('span', '', 'Transpose')); t.appendChild(el('b', '', signed(p.transpose))); big.appendChild(t);
@@ -297,25 +375,38 @@
     var real = keyLabel(p.sounds).replace('/', ' / ');
     ban.appendChild(el('p', 'sounds', 'It sounds in ' + real + '. Tell the band: ' + real + '.'));
 
+    var si = $('stripIn'); si.textContent = '';
+    si.appendChild(document.createTextNode('Finger in ' + p.play)); si.appendChild(document.createTextNode('Transpose ' + signed(p.transpose)));
+    si.appendChild(el('span', '', 'Sounds in ' + real));
+
     var note = $('songNote'); note.textContent = '';
     if (s.keyNote) { var d = el('details', 'note'); d.appendChild(el('summary', '', 'Note about this song')); d.appendChild(el('p', '', s.keyNote)); note.appendChild(d); }
     var sheet = $('sheet'); sheet.textContent = '';
     s.sections.forEach(function (sec) {
-      var box = el('section', 'card sec'); box.appendChild(el('h2', '', sec.label));
+      var box = el('section', 'card sec'); box.appendChild(el('h3', '', sec.label));
       var nums = String(sec.chords || '').split(/\s+/).filter(Boolean);
       var letters = KH.progressionToLetters(sec.chords, p.play);
       var row = el('div', nums.length ? 'chords' : 'chords none');
       if (!nums.length) row.textContent = 'No chords yet';
       var mixed = [];
       nums.forEach(function (n, i) {
-        var alt = isMixed(n); if (alt && mixed.indexOf(n) < 0) mixed.push(n);
+        if (KH.isRepeat(n)) { row.appendChild(el('span', 'rep', 'repeat ' + n.slice(1, -1).toLowerCase())); return; }
+        if (n === '|') { row.appendChild(el('span', 'rep', '|')); return; }
+        var alt = KH.isMixed(n); if (alt && mixed.indexOf(n) < 0) mixed.push(n);
         var c = el('span', alt ? 'ch alt' : 'ch');
         var top = state.mode === 'numbers' ? n : letters[i], sub = state.mode === 'numbers' ? letters[i] : n;
         c.appendChild(el('b', '', top)); c.appendChild(el('small', '', sub));
         row.appendChild(c);
       });
       box.appendChild(row);
-      if (mixed.length) box.appendChild(el('div', 'mixnote', 'Mixed-in chord: ' + mixed.join(', ')));
+      if (mixed.length) {
+        var mn = el('div', 'mixnote', 'Mixed-in chord: ');
+        mixed.forEach(function (n, i) {
+          if (i) mn.appendChild(document.createTextNode(', '));
+          var l = el('a', '', n); l.href = 'chords.html#' + KH.chordSlug(n); mn.appendChild(l);
+        });
+        box.appendChild(mn);
+      }
       box.appendChild(el('div', 'lyrics', sec.lines.join('\n')));
       sheet.appendChild(box);
     });
@@ -330,28 +421,61 @@
     });
   }
 
+  // ---- Keep screen on: a real toggle that comes back after the tab returns to the front ----
+  var sentinel = null, wantAwake = false;
+  function awakeUi(msg) { $('awake').setAttribute('aria-pressed', String(wantAwake)); $('awake').textContent = wantAwake ? 'Screen stays on' : 'Keep screen on'; $('awakeMsg').textContent = msg || ''; }
+  function takeLock() {
+    return navigator.wakeLock.request('screen').then(function (s) {
+      sentinel = s; s.addEventListener('release', function () { if (sentinel === s) sentinel = null; });
+    });
+  }
+  $('awake').onclick = function () {
+    if (!navigator.wakeLock) { awakeUi('Needs https (or a browser that supports it).'); return; }
+    if (wantAwake) { wantAwake = false; if (sentinel) { sentinel.release(); sentinel = null; } awakeUi(); return; }
+    wantAwake = true;
+    takeLock().then(function () { awakeUi(); }, function () { wantAwake = false; awakeUi('Could not keep the screen on.'); });
+  };
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible' && wantAwake && !sentinel && navigator.wakeLock) takeLock().catch(function () {});
+  });
+
   $('filter').oninput = drawPicker;
   $('filter').onkeydown = function (e) {
     if (e.key === 'Enter') { var b = $('picker').querySelector('.row'); if (b) b.click(); }
   };
-  $('onlyC').onchange = function () { state.onlyC = this.checked; store('kh-onlyC', this.checked ? '1' : '0'); render(); };
+  $('clear').onclick = function () { $('filter').value = ''; drawPicker(); $('filter').focus(); };
+  $('cancel').onclick = function () { if (state.song != null) go(songHash(state.song)); };
+  $('onlyC').onchange = function () { state.onlyC = this.checked; store('kh-onlyC', this.checked ? '1' : '0'); update(); };
   $('modeNum').onclick = function () { state.mode = 'numbers'; store('kh-mode', state.mode); render(); };
   $('modeLet').onclick = function () { state.mode = 'letters'; store('kh-mode', state.mode); render(); };
   $('bigger').onclick = function () { state.size = Math.min(40, state.size + 2); store('kh-size', state.size); render(); };
   $('smaller').onclick = function () { state.size = Math.max(14, state.size - 2); store('kh-size', state.size); render(); };
-  $('awake').onclick = function () {
-    var b = this;
-    if (!navigator.wakeLock) { b.textContent = 'Not supported here'; return; }
-    navigator.wakeLock.request('screen').then(function () { b.textContent = 'Screen stays on'; }, function () { b.textContent = 'Could not keep on'; });
-  };
+  window.addEventListener('hashchange', function () { try { route(); } catch (e) { state.song = null; showFinder(true); } });
+
+  // A compact answer strip appears when the big answer has scrolled off the top.
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      var e = es[es.length - 1];
+      $('strip').hidden = $('rest').hidden || e.isIntersecting || e.boundingClientRect.bottom > 0;
+    }).observe($('banner'));
+  }
 
   state.onlyC = load('kh-onlyC') === '1'; $('onlyC').checked = state.onlyC;
-  state.size = +load('kh-size') || 18;
+  state.size = Math.min(40, Math.max(14, Math.round(+load('kh-size') || 18)));
   if (load('kh-mode') === 'letters') state.mode = 'letters';
-  drawChart();
-  var last = byTitle(load('kh-last'));
-  if (last >= 0) { state.song = last; var sv = load('kh-key-' + songs[last].title); state.key = sv && KH.keyIndex(sv) >= 0 ? sv : songs[last].key; showFinder(false); render(); }
-  else showFinder(true);
+  drawChart(); buildKeys();
+  try {
+    if (findByHash(location.hash) < 0 && location.hash !== '#find') {
+      var last = byTitle(load('kh-last'));
+      if (last >= 0) history.replaceState(null, '', songHash(last));
+    }
+    route(true);
+  } catch (e) { state.song = null; showFinder(true); }
+
+  // Offline: only where service workers are allowed (https or localhost).
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname))) {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+  }
 })();
 </script>
 </body>

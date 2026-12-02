@@ -5,16 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14111c" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <title>Learn Chords</title>
 <style>
-  :root { --bg:#f6f3ee; --card:#fff; --ink:#1c1a24; --muted:#6a6676; --line:#e3dfd8; --accent:#5b3fd1; --accent-ink:#fff; --accent-soft:#ece8fb; --warn:#a45a00; --warn-soft:#fff1da; --good:#1e7a4c; --good-soft:#e0f3e8; --radius:16px; --shadow:0 1px 2px rgba(30,20,60,.06),0 6px 20px rgba(30,20,60,.06); }
-  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#14111c; --card:#1e1a2b; --ink:#f2f0f8; --muted:#a29db3; --line:#332e45; --accent:#a592ff; --accent-ink:#14111c; --accent-soft:#2b2547; --warn:#ffbf69; --warn-soft:#3a2c14; --good:#6fd9a0; --good-soft:#173626; --shadow:none; } }
+  :root { color-scheme:light dark; --bg:#f6f3ee; --card:#fff; --ink:#1c1a24; --muted:#6a6676; --line:#e3dfd8; --accent:#5b3fd1; --accent-ink:#fff; --accent-soft:#ece8fb; --warn:#a45a00; --warn-soft:#fff1da; --good:#1e7a4c; --good-soft:#e0f3e8; --radius:16px; --shadow:0 1px 2px rgba(30,20,60,.06),0 6px 20px rgba(30,20,60,.06); }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14111c; --card:#1e1a2b; --ink:#f2f0f8; --muted:#a29db3; --line:#332e45; --accent:#a592ff; --accent-ink:#14111c; --accent-soft:#2b2547; --warn:#ffbf69; --warn-soft:#3a2c14; --good:#6fd9a0; --good-soft:#173626; --shadow:none; } }
   * { box-sizing:border-box; }
   html { -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
   a:focus-visible, input:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
   .wrap { max-width:720px; margin:0 auto; padding:16px 16px 48px; }
-  .back { display:inline-block; padding:10px 0; color:var(--accent); font-weight:600; text-decoration:none; }
+  .nav { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 10px; }
+  .nav a { display:inline-flex; align-items:center; min-height:44px; padding:0 16px; border-radius:99px; border:2px solid var(--line); background:var(--card); color:var(--ink); font-weight:600; font-size:.95rem; text-decoration:none; }
+  .nav a[aria-current=page] { background:var(--accent); border-color:var(--accent); color:var(--accent-ink); }
+  a:focus-visible, summary:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  details.about { margin-top:14px; } details.about > summary { cursor:pointer; font-weight:600; min-height:44px; padding:10px 2px; color:var(--muted); }
+  .empty { text-align:center; color:var(--muted); padding:24px 0; }
   h1 { font-size:1.5rem; margin:4px 0 6px; letter-spacing:-.01em; }
   h2 { font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:28px 2px 8px; }
   a { color:var(--accent); } .muted { color:var(--muted); font-size:.95rem; margin:6px 0 0; }
@@ -23,23 +30,29 @@
   .ex.alt { background:var(--warn-soft); box-shadow:inset 0 0 0 2px var(--warn); }
   input[type=search] { width:100%; font:inherit; font-size:1.05rem; padding:14px 16px; min-height:54px; border:2px solid var(--line); border-radius:var(--radius); background:var(--card); color:var(--ink); margin:8px 0; }
   input[type=search]:focus { border-color:var(--accent); outline:none; }
-  .vid { display:flex; justify-content:space-between; gap:12px; align-items:center; min-height:56px; }
-  .vid a { font-weight:600; text-decoration:none; }
+  .vid { display:flex; justify-content:space-between; gap:12px; align-items:center; min-height:56px; color:var(--ink); text-decoration:none; font-weight:600; }
+  a.vid { color:var(--accent); }
+  a.vid:hover { background:var(--accent-soft); }
+  .sr { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
   .tag { font-size:.8rem; font-weight:700; padding:3px 10px; border-radius:99px; background:var(--warn-soft); color:var(--warn); text-align:right; }
   .tag.ok { background:var(--good-soft); color:var(--good); }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <a class="back" href="index.html">&larr; Back to Keyboard Helper</a>
-  <p class="muted" style="margin:0 0 8px"><a href="chords.html"><b>New: Chords you don't know yet</b></a> (notes, keyboard pictures, sound)</p>
+  <nav class="nav" aria-label="Pages">
+    <a href="index.html">Helper</a>
+    <a href="learn.html" aria-current="page">Learn the chords</a>
+    <a href="chords.html">Chord cheat sheet</a>
+  </nav>
+  <main>
   <h1>Learn: how to read the chords</h1>
   <p class="muted">Numbers work in every key. 1 is the first note of the scale, 4 the fourth, 5 the fifth, and so on. Learn the pattern once and it fits every song.</p>
 
   <h2>The 6 plain chords</h2>
   <div class="card">
     <span class="ex">1</span><span class="ex">2m</span><span class="ex">3m</span><span class="ex">4</span><span class="ex">5</span><span class="ex">6m</span>
-    <p class="muted">Most worship songs live in these. A chart like <b>1 5 6m 4</b> is just these four, in that order, repeating.</p>
+    <p class="muted">Most worship songs live in these. A chart like <b>1 5 6m 4</b> is just these four, in that order, repeating. A small label like <b>repeat x4</b> just means go round that many times.</p>
   </div>
 
   <h2>Mixed-in chords (orange outline on the helper)</h2>
@@ -54,11 +67,15 @@
   </div>
 
   <h2 id="tutorials">Piano tutorial videos</h2>
-  <p class="muted" id="intro"></p>
-  <div class="card" id="seen"></div>
   <input id="q" type="search" placeholder="Search tutorials…" aria-label="Search tutorials">
   <div id="list"></div>
-  <p class="muted" id="note"></p>
+  <details class="about">
+    <summary>About these tutorials</summary>
+    <p class="muted" id="intro"></p>
+    <div class="card" id="seen"></div>
+    <p class="muted" id="note"></p>
+  </details>
+  </main>
 </div>
 <script src="tutorials-data.js"></script>
 <script>
@@ -71,9 +88,14 @@
   $('note').textContent = T.notAvailable;
   function draw() {
     var q = $('q').value.trim().toLowerCase(), box = $('list'); box.textContent = '';
-    T.videos.filter(function (v) { return !q || v.song.toLowerCase().indexOf(q) >= 0; }).forEach(function (v) {
-      var c = el('div', 'card vid'), a = el('a', '', v.song); a.href = v.url; a.target = '_blank'; a.rel = 'noopener';
-      c.appendChild(a);
+    var shown = T.videos.filter(function (v) { return !q || v.song.toLowerCase().indexOf(q) >= 0; });
+    if (!shown.length) box.appendChild(el('p', 'empty', 'No tutorials match.'));
+    shown.forEach(function (v) {
+      var ok = typeof v.url === 'string' && /^https:\/\//.test(v.url);
+      var c = el(ok ? 'a' : 'div', 'card vid');
+      if (ok) { c.href = v.url; c.target = '_blank'; c.rel = 'noopener noreferrer'; }
+      c.appendChild(el('span', '', v.song));
+      if (ok) c.appendChild(el('span', 'sr', ' (opens the video in a new tab)'));
       c.appendChild(el('span', v.read ? 'tag ok' : 'tag', v.read ? v.tonic + (v.loopNumbers ? ' · ' + v.loopNumbers : '') : 'not read yet'));
       box.appendChild(c);
     });

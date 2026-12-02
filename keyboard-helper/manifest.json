@@ -1,0 +1,13 @@
+{
+  "name": "Keyboard Helper",
+  "short_name": "Keys",
+  "description": "Which key to play and what to dial on the transpose button.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f3ee",
+  "theme_color": "#f6f3ee",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -54,7 +54,18 @@
     return String(text || '').split(/\s+/).filter(Boolean).map(function (t) { return chordToLetters(t, home); });
   }
 
-  var api = { plan: plan, keyIndex: keyIndex, chordToLetters: chordToLetters, progressionToLetters: progressionToLetters, SHARPS: SHARPS };
+  // A repeat marker in a chart, like (x4). Not a chord.
+  function isRepeat(t) { return /^\(x\d+\)$/i.test(t); }
+
+  // "Mixed in" = not one of the plain chords of the key. Plain: 1 4 5 (with sus/add/6), 1maj7 4maj7 57 (the 5 with a 7),
+  // 2m 6m (with sus/add9/7), 3m (with sus4/7). Anything with a b, a # or a slash bass is mixed in. Repeat marks and bars are not chords.
+  var PLAIN_RE = /^(?:(?:1|4|5)(?:sus[24]?|add[269]|6)?|1maj7|4maj7|57|(?:2m|6m)(?:sus[24]?|add9|7)?|3m(?:sus4|7)?)$/;
+  function isMixed(t) { return !(isRepeat(t) || t === '|' || PLAIN_RE.test(t)); }
+
+  // Page anchor on chords.html: '1/3' -> '1-3', '#4dim' -> 's4dim'.
+  function chordSlug(t) { return String(t).replace(/\//g, '-').replace(/#/g, 's'); }
+
+  var api = { isRepeat: isRepeat, isMixed: isMixed, chordSlug: chordSlug, plan: plan, keyIndex: keyIndex, chordToLetters: chordToLetters, progressionToLetters: progressionToLetters, SHARPS: SHARPS };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.KH = api;
 })(typeof window !== 'undefined' ? window : this);

@@ -3,6 +3,8 @@
 // Pure functions, no DOM: chords.html and chords-test.js both load this file.
 (function (root) {
   var SHARPS = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
+  // Flat spelling, used in C for flat-degree chords so this page agrees with the helper page (b7 in C is Bb).
+  var FLATS = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B'];
   var HOMES = { 'C': 0, 'C#': 1 };
   var MAJOR = [0, 2, 4, 5, 7, 9, 11];
   // Semitones above the chord's root. 14 = the 9th (an octave and a tone up).
@@ -32,16 +34,18 @@
     var rootPc = wrap12(HOMES[home] + degreeSemis(c.acc, c.degree));
     var offs = QUALITIES[c.quality];
     var pcs = offs.map(function (o) { return wrap12(rootPc + o); });
+    // In C, flat-degree chords (b7, b3, b6, b2) and the minor 4 are spelled with flats; everything else with sharps.
+    var NAMES = home === 'C' && (c.acc === 'b' || c.bassAcc === 'b' || (c.degree === 4 && c.quality === 'm')) ? FLATS : SHARPS;
     var names, pos, bass = -1;
     if (c.bassDegree) {
       var bassPc = wrap12(HOMES[home] + degreeSemis(c.bassAcc, c.bassDegree));
       var upper = [];
       pcs.forEach(function (pc) { if (pc !== bassPc && upper.indexOf(pc) < 0) upper.push(pc); });
-      names = [SHARPS[bassPc]].concat(upper.map(function (pc) { return SHARPS[pc]; }));
+      names = [NAMES[bassPc]].concat(upper.map(function (pc) { return NAMES[pc]; }));
       bass = bassPc;
       pos = [bassPc].concat(upper.map(function (pc) { return 12 + pc; }));
     } else {
-      names = pcs.map(function (pc) { return SHARPS[pc]; });
+      names = pcs.map(function (pc) { return NAMES[pc]; });
       pos = offs.map(function (o) { var p = rootPc + o; return p > 23 ? p - 12 : p; });
     }
     return { names: names, pos: pos, bass: bass };
@@ -54,10 +58,22 @@
     return n.pos.map(function (p, i) { return (n.bass >= 0 && i === 0 ? 36 : 48) + p; });
   }
 
+  // The pitch classes of a chord as a sorted string, so two chords that sound the same notes compare equal (1add6 and 6m7 do).
+  function pitchSet(token, home) {
+    var n = chordNotes(token, home);
+    if (!n) return null;
+    var seen = {};
+    n.pos.forEach(function (p) { seen[p % 12] = 1; });
+    return Object.keys(seen).map(Number).sort(function (a, b) { return a - b; }).join(',');
+  }
+
+  // Page anchor for a chord: '1/3' -> '1-3', '#4dim' -> 's4dim'. Same function as engine.js chordSlug.
+  function slug(token) { return String(token).replace(/\//g, '-').replace(/#/g, 's'); }
+
   // 1..7 -> note name in a home key (plain scale).
   function scaleNote(degree, home) { return SHARPS[wrap12(HOMES[home] + MAJOR[degree - 1])]; }
 
-  var api = { parse: parse, chordNotes: chordNotes, chordMidi: chordMidi, scaleNote: scaleNote, QUALITIES: QUALITIES, SHARPS: SHARPS };
+  var api = { parse: parse, chordNotes: chordNotes, chordMidi: chordMidi, scaleNote: scaleNote, pitchSet: pitchSet, slug: slug, QUALITIES: QUALITIES, SHARPS: SHARPS };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.KHChords = api;
 })(typeof window !== 'undefined' ? window : this);
