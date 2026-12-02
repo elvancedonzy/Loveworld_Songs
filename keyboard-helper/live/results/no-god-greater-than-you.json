@@ -1,0 +1,21 @@
+{
+ "slug": "no-god-greater-than-you",
+ "title": "No God Greater Than You",
+ "songFile": "songs/N/No God Greater Than You.txt",
+ "videoId": "52UP1OMaTZk",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.79,
+ "windows": [
+  "G 0.71",
+  "G 0.77",
+  "G 0.69",
+  "G 0.75"
+ ],
+ "loop": "5 4 1 x4; 1 5 4 x4; 4 1 4 x4",
+ "seq": "3m 1 5 2m 5 1 4 5 4 1 5 4 1 5 6m 1 5 1 6m 3m 1 5 2m 1 5 4 1 4 1 4 2m 4 1 4 1 4 1 5 6m 4 1 6m 1 5 4 5 1 5 3m 1 6m 1 5 4 1 6m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": ""
+}

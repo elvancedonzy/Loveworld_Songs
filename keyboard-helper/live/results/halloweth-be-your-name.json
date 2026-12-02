@@ -1,0 +1,21 @@
+{
+ "slug": "halloweth-be-your-name",
+ "title": "Halloweth Be Your Name",
+ "songFile": "songs/H/Halloweth Be Your Name.txt",
+ "videoId": "k5e9byfcbzo",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.87,
+ "windows": [
+  "G 0.83",
+  "G 0.88",
+  "G 0.80",
+  "C 0.80"
+ ],
+ "loop": "1 4 1 x13; 4 1 4 x12; 1 4 1 4 x10",
+ "seq": "1 4 1 2m 1 4 1 4 2m 1 4 1 4 6m 1 4 2m 4 1 4 1 4 6m 1 4 1 4 1 4 1 4 1 6m 2m 1 2m 5 4 1 4 1 4 1 2m 1 4 1 4 1 4 2m 1 4 1 4 6m 2m",
+ "secs": 180,
+ "confidence": "high",
+ "note": "1-4 vamp"
+}

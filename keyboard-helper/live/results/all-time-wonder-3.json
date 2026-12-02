@@ -1,0 +1,21 @@
+{
+ "slug": "all-time-wonder-3",
+ "title": "All-Time Wonder",
+ "songFile": "songs/A/All-Time Wonder.txt",
+ "videoId": "F5t50xxb0kY",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.84,
+ "windows": [
+  "D# 0.85",
+  "D# 0.80",
+  "G# 0.79",
+  "D# 0.82"
+ ],
+ "loop": "1 4 1 x12; 4 1 4 x10; 4 1 4 1 x8",
+ "seq": "1 4 1 4 1 4 5 1 4 1 4 1 4 1 4 2m 1 6m 4 1 5 1 2m 1 2m 4 1 4 1 3m 4 1 4 1 5 1 2m 1 4 1 5 4 1 4 1 2m 4 5 1 4 1 4 1 4 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": "1-4 vamp"
+}

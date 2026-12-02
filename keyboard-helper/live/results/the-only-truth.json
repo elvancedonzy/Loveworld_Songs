@@ -1,0 +1,21 @@
+{
+ "slug": "the-only-truth",
+ "title": "The Only Truth",
+ "songFile": "songs/T/The Only Truth.txt",
+ "videoId": "apN4DbZpe4Y",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": "Em",
+ "corr": 0.66,
+ "windows": [
+  "C 0.73",
+  "G 0.69",
+  "G 0.77",
+  "C 0.71"
+ ],
+ "loop": "2m 4 1 x3; 4 1 6m x3; 2m 4 5 x3",
+ "seq": "1 6m 2m 4 1 6m 2m 4 5 4 2m 4 1 6m 4 6m 2m 5 1 6m 3m 1 5 1 4 1 4 5 3m 1 4 2m 1 4 1 5 4 1 2m 4 1 6m 1 2m 4 5 1 5 6m 4 1 4 2m 4 5 6m 4 1",
+ "secs": 180,
+ "confidence": "low",
+ "note": "key split G/C; long stacked ads key uncertain"
+}

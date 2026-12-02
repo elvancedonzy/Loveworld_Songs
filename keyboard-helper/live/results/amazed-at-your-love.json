@@ -1,0 +1,21 @@
+{
+ "slug": "amazed-at-your-love",
+ "title": "Amazed At Your Love",
+ "songFile": "songs/A/Amazed At Your Love.txt",
+ "videoId": "_axrAiNtVK8",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.77,
+ "windows": [
+  "D# 0.75",
+  "A# 0.72",
+  "A# 0.72",
+  "D# 0.71"
+ ],
+ "loop": "1 4 1 x6; 5 1 5 x5; 1 5 1 x4",
+ "seq": "4 1 4 5 1 5 1 4 1 4 1 5 1 5 1 5 3m 5 6m 5 1 5 4 1 5 3m 1 4 1 5 3m 1 4 1 5 1 4 5 1 5 2m 1 5 3m 1 3m 1 4 1 4 1 3m 5 6m 4 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "key split D#/A#"
+}

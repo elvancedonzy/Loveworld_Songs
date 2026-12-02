@@ -1,0 +1,21 @@
+{
+ "slug": "you-are-amazing",
+ "title": "You Are Amazing",
+ "songFile": "songs/Y/You Are Amazing.txt",
+ "videoId": "eRm6qQHrr3U",
+ "status": "ok",
+ "key": "F#",
+ "minorFrom": null,
+ "corr": 0.72,
+ "windows": [
+  "C# 0.79",
+  "F# 0.82",
+  "C# 0.63",
+  "F# 0.69"
+ ],
+ "loop": "5 4 2m x5; 3m 5 4 x3; 3m 5 4 2m x3",
+ "seq": "5 1 5 1 4 1 4 5 1 5 6m 4 6m 2m 5 4 2m 4 1 2m 6m 4 6m 5 6m 1 6m 3m 1 6m 1 4 5 4 3m 5 4 2m 1 5 4 2m 3m 1 3m 5 4 2m 4 5 1 3m 5 4 2m 1 6m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "key split F#/C#"
+}
