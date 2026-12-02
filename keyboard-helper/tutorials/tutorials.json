@@ -17,82 +17,185 @@
    "id": "0Iu06akk0Fk",
    "song": "How great you are",
    "url": "https://www.youtube.com/watch?v=0Iu06akk0Fk",
-   "read": false,
-   "tonic": null,
-   "loopNumbers": null,
-   "notes": ""
+   "read": true,
+   "tonic": "G#/Ab",
+   "loopNumbers": "2m 6m 5 1",
+   "notes": "Seen at ~61s G#, ~121s C# add9, ~309-322s A#m, Fm, D#, G#5 in sequence. Many frames show only tagline. Order of loop inferred from 4s-spaced frames.",
+   "loopLetters": [
+    "A#m",
+    "Fm",
+    "D#",
+    "G#5"
+   ],
+   "mixedIn": [
+    "C# add9 (=4add9)"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "HvaVAsm6j7A",
    "song": "Till You Return",
    "url": "https://www.youtube.com/watch?v=HvaVAsm6j7A",
-   "read": false,
-   "tonic": null,
-   "loopNumbers": null,
-   "notes": ""
+   "read": true,
+   "tonic": "D",
+   "loopNumbers": "1 6m 2 1 4",
+   "notes": "Samples: 41s E7sus-ish/C#, 101s Bm, 161s E, 221s D P8, 341s D, 501s GM9 add(13,b9,#11), 601s Bm. Dense run 400-420s was all tagline. Key D inferred (ends on D); could be A with E=5,Bm=2m,D=4, low-medium.",
+   "loopLetters": [
+    "D",
+    "Bm",
+    "E",
+    "D P8",
+    "GM9"
+   ],
+   "mixedIn": [
+    "E major as 2 (or 5 if key is A)",
+    "E7omit3/C# slash",
+    "GM9 add13,b9,#11 (=4 colour)",
+    "D P8 octave interval"
+   ],
+   "confidence": "low-medium"
   },
   {
    "id": "iuc3drY0sAw",
    "song": "Gracious is the Lord",
    "url": "https://www.youtube.com/watch?v=iuc3drY0sAw",
-   "read": false,
-   "tonic": null,
-   "loopNumbers": null,
-   "notes": ""
+   "read": true,
+   "tonic": "F? or C#/Db",
+   "loopNumbers": "unclear",
+   "notes": "Chords seen in order near 60s: G#5, F, Fm3(interval) add9, E; ~330s Fm, Fm, F5 add13, A#m, C#; ~700s C# P8, F. Ambiguous key; if tonic F then C#=b5? more plausibly tonic C#/Db with F=3 and A#m=6m, G#=5.",
+   "loopLetters": [
+    "F",
+    "Fm",
+    "E",
+    "A#m",
+    "C#",
+    "G#5",
+    "F5 add13"
+   ],
+   "mixedIn": [
+    "Fm and F both shown (major/minor mixing)",
+    "E",
+    "C# P8 interval",
+    "Fm3 interval add9",
+    "F5 add13"
+   ],
+   "confidence": "low"
   },
   {
    "id": "acIrw91p78Y",
    "song": "King Of My Heart",
    "url": "https://www.youtube.com/watch?v=acIrw91p78Y",
-   "read": false,
-   "tonic": null,
-   "loopNumbers": null,
-   "notes": ""
+   "read": true,
+   "tonic": "G#/Ab",
+   "loopNumbers": "1 2sus 5 5",
+   "notes": "Samples at 60-66s: A#7sus4 add13 / F held long, then D#5; ~400s G#6/9 add#11, G#M9 add(13,#11)/..., D#; ~800s G#M9 add(13,#11). Very long (1105s) video.",
+   "loopLetters": [
+    "G#M9 add(13,#11)",
+    "A#7sus4 add13/F",
+    "D#5",
+    "D#"
+   ],
+   "mixedIn": [
+    "G#6/9 add#11 and G#M9 add13 #11 (1 as colour chords)",
+    "A#7sus4/F slash chord"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "D6GLcc6okZE",
    "song": "Omnipotent Father 2022",
    "url": "https://www.youtube.com/watch?v=D6GLcc6okZE",
-   "read": false,
-   "tonic": null,
-   "loopNumbers": null,
-   "notes": ""
+   "read": true,
+   "tonic": "G# (unconfirmed)",
+   "loopNumbers": "1?",
+   "notes": "Only G# observed (~93-96s); other 12 frames at 90s and 400s were all tagline. Problematic: too few chord frames.",
+   "loopLetters": [
+    "G#"
+   ],
+   "mixedIn": [],
+   "confidence": "low"
   },
   {
    "id": "VOmzOk0TS28",
    "song": "Self-Existing God 2022",
    "url": "https://www.youtube.com/watch?v=VOmzOk0TS28",
-   "read": false,
-   "tonic": null,
-   "loopNumbers": null,
-   "notes": ""
+   "read": true,
+   "tonic": "F",
+   "loopNumbers": "4 1 2m/5 (Gm/D) 5 1/3",
+   "notes": "~100-102s A#6/9 add#11; ~103-105s F; ~500s Gm/D, C; ~504s F/A. Dense order not confirmed; ~900s tagline.",
+   "loopLetters": [
+    "A#6/9 add#11",
+    "F",
+    "Gm/D",
+    "C",
+    "F/A"
+   ],
+   "mixedIn": [
+    "A#6/9 add#11 (4 lydian colour)",
+    "Gm/D slash",
+    "F/A slash (1/3)"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "clOZBmpdJqc",
    "song": "God of heaven and earth 2022",
    "url": "https://www.youtube.com/watch?v=clOZBmpdJqc",
-   "read": false,
-   "tonic": null,
-   "loopNumbers": null,
-   "notes": ""
+   "read": true,
+   "tonic": "C (unconfirmed)",
+   "loopNumbers": "1? 2m?",
+   "notes": "Only C and Dm observed (~100s C, ~102-103s Dm, ~1100s C); remaining frames tagline. Problematic: too few chord frames; 1406s long.",
+   "loopLetters": [
+    "C",
+    "Dm"
+   ],
+   "mixedIn": [],
+   "confidence": "low"
   },
   {
    "id": "htzDFC8PvsY",
    "song": "Beautiful God",
    "url": "https://www.youtube.com/watch?v=htzDFC8PvsY",
-   "read": false,
-   "tonic": null,
-   "loopNumbers": null,
-   "notes": ""
+   "read": true,
+   "tonic": "F",
+   "loopNumbers": "2m 1 2 1/3 (maj7) 1m",
+   "notes": "~100-103s Cm or Gm (first read unclear), Gm, F; ~1000s G, FM7/A, F, Fm. ~500s tagline. Key guess F.",
+   "loopLetters": [
+    "Gm",
+    "F",
+    "G",
+    "FM7/A",
+    "Fm"
+   ],
+   "mixedIn": [
+    "G major (2)",
+    "FM7/A slash",
+    "Fm minor borrowed"
+   ],
+   "confidence": "low-medium"
   },
   {
    "id": "R9-eU_Qm3vY",
    "song": "Unrivaled Authority",
    "url": "https://www.youtube.com/watch?v=R9-eU_Qm3vY",
-   "read": false,
-   "tonic": null,
-   "loopNumbers": null,
-   "notes": ""
+   "read": true,
+   "tonic": "A# (Bb) - weak guess",
+   "loopNumbers": "unconfirmed; if tonic is A#: 4 5 4 5 4 2 1",
+   "notes": "Run 1 (~150-205s): D#, F, D#, F, D#, C, (C m3 interval), C, A# held. Run 2 (~700-720s): A# held, A#5, tagline gap, G#. Banners only show when keys are held, most frames are tagline. Tonic is a guess from A# being the long resolving chord. Zoom images were tiny so sharps vs flats and quality suffixes may be misread.",
+   "loopLetters": [
+    "D#",
+    "F",
+    "D#",
+    "F",
+    "D#",
+    "C",
+    "A#"
+   ],
+   "mixedIn": [
+    "C (major, maybe 2; or C with m3 interval)",
+    "G# seen near 700s (b7 if tonic A#)"
+   ],
+   "confidence": "low"
   },
   {
    "id": "Btz7v0DlWCc",
@@ -161,10 +264,21 @@
    "id": "y2nHmsKYP4Q",
    "song": "Great King of Kings",
    "url": "https://www.youtube.com/watch?v=y2nHmsKYP4Q",
-   "read": false,
-   "tonic": null,
-   "loopNumbers": null,
-   "notes": ""
+   "read": true,
+   "tonic": "D (tentative)",
+   "loopNumbers": "1 1add9 1sus2 5/7(3rd-bass) 5 5 4",
+   "notes": "Partial, sampled out of order, not a verified loop. Banner shows chord name plus alternate names under it (e.g. D add9 / Dsus2 add3 / Asus4 add13 over D) and the note letters above the keys; slash chords like A/C# appear. Long stretches show only the tagline 'Where words leave off, music begins' with no chord (no keys held). Video is ~1458s. Banner text is readable only with the viewport emulated at 1400x900 and zooming on region [0,30,550,250].",
+   "loopLetters": [
+    "D5",
+    "D add9",
+    "Dsus2",
+    "A/C#",
+    "A",
+    "A5",
+    "G5"
+   ],
+   "mixedIn": null,
+   "confidence": "low"
   },
   {
    "id": "O5pIC2FP_Rk",
@@ -301,5 +415,6 @@
    "loopNumbers": null,
    "notes": ""
   }
- ]
+ ],
+ "methodNote": "Read by eye from screenshots of the tutorial banner. Low yield: most frames show no chord. Treat every entry as a draft, tonic guesses especially."
 }

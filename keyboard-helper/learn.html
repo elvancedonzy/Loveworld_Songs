@@ -65,7 +65,7 @@
     T.videos.filter(function (v) { return !q || v.song.toLowerCase().indexOf(q) >= 0; }).forEach(function (v) {
       var c = el('div', 'card vid'), a = el('a', '', v.song); a.href = v.url; a.target = '_blank'; a.rel = 'noopener';
       c.appendChild(a);
-      c.appendChild(el('span', v.read ? 'tag ok' : 'tag', v.read ? 'key ' + v.tonic + (v.loopNumbers ? ' · ' + v.loopNumbers : '') : 'not read yet'));
+      c.appendChild(el('span', v.read ? 'tag ok' : 'tag', v.read ? 'key ' + v.tonic + (v.loopNumbers ? ' · ' + v.loopNumbers : '') + ' (' + (v.confidence || '?') + ')' : 'not read yet'));
       box.appendChild(c);
     });
   }
