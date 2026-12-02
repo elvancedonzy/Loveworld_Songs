@@ -1,0 +1,21 @@
+{
+ "slug": "fully-god-fully-man",
+ "title": "Fully God Fully Man",
+ "songFile": "songs/F/Fully God Fully Man.txt",
+ "videoId": "hJ3jZ333gos",
+ "status": "ok",
+ "key": "A",
+ "minorFrom": null,
+ "corr": 0.78,
+ "windows": [
+  "A 0.78",
+  "A 0.77",
+  "D 0.73",
+  "A 0.72"
+ ],
+ "loop": "4 1 4 x9; 1 4 1 x6; 4 1 4 1 x6",
+ "seq": "5 6m 2m 4 5 4 3m 4 1 4 1 3m 2m 6m 1 4 3m 4 1 4 1 2m 1 5 1 4 6m 2m 4 1 4 5 4 5 4 1 4 1 4 1 4 6m 1 5 4 1 4 1 4 1 4 5 6m 1 2m 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": ""
+}

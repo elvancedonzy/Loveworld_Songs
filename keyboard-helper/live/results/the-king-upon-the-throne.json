@@ -1,0 +1,21 @@
+{
+ "slug": "the-king-upon-the-throne",
+ "title": "The King Upon The Throne",
+ "songFile": "songs/T/The King Upon The Throne.txt",
+ "videoId": "XDF7OQyoKSw",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": null,
+ "corr": 0.91,
+ "windows": [
+  "D 0.89",
+  "D 0.85",
+  "D 0.86",
+  "D 0.85"
+ ],
+ "loop": "1 4 1 x17; 4 1 4 x17; 1 4 1 4 x14",
+ "seq": "1 4 1 4 1 4 2m 4 5 1 5 4 1 2m 4 1 4 1 4 1 4 1 4 1 4 1 6m 1 4 1 4 5 4 1 4 1 5 2m 1 4 1 4 1 4 1 4 5 4 1 4 1 4 1 4 1 4 1 4 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

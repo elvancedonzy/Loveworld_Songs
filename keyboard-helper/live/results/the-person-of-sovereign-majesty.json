@@ -1,0 +1,21 @@
+{
+ "slug": "the-person-of-sovereign-majesty",
+ "title": "The Person Of Sovereign Majesty",
+ "songFile": "songs/T/The Person Of Sovereign Majesty.txt",
+ "videoId": "fqVfwARALVg",
+ "status": "ok",
+ "key": "A#",
+ "minorFrom": null,
+ "corr": 0.83,
+ "windows": [
+  "A# 0.84",
+  "A# 0.73",
+  "A# 0.74",
+  "A# 0.78"
+ ],
+ "loop": "5 4 1 x4; 4 1 5 x4; 5 4 1 5 x4",
+ "seq": "5 4 3m 4 5 1 3m 4 6m 5 4 1 5 1 4 5 4 1 5 4 1 5 4 6m 5 1 4 1 4 1 6m 1 4 3m 5 1 3m 1 3m 6m 1 4 3m 5 4 2m 1 5 1 3m 6m 5 4 1 5 3m 1 3m 6m 1 4 5 3m 4 2m 1 6m 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

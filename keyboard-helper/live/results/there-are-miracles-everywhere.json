@@ -1,0 +1,21 @@
+{
+ "slug": "there-are-miracles-everywhere",
+ "title": "There Are Miracles Everywhere",
+ "songFile": "songs/T/There Are Miracles Everywhere.txt",
+ "videoId": "b1Y8Wm7_JK0",
+ "status": "ok",
+ "key": "E",
+ "minorFrom": null,
+ "corr": 0.74,
+ "windows": [
+  "B 0.76",
+  "E 0.64",
+  "E 0.74",
+  "B 0.62"
+ ],
+ "loop": "1 5 1 x4; 5 4 2m x3; 5 1 5 x3",
+ "seq": "5 4 2m 5 1 5 1 2m 1 2m 5 6m 1 3m 4 5 4 5 4 5 3m 1 5 4 1 5 1 4 1 3m 1 5 1 5 2m 1 4 1 5 4 2m 1 5 1 5 2m 5 4 3m 6m 1 4 1 5 4 2m 5 3m 2m 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": ""
+}

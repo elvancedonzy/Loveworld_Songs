@@ -1,0 +1,21 @@
+{
+ "slug": "nothing-is-beyond-you-2",
+ "title": "Nothing is Beyond You",
+ "songFile": "songs/N/Nothing is Beyond You.txt",
+ "videoId": "Uvvm5fsV9ck",
+ "status": "ok",
+ "key": "C",
+ "minorFrom": null,
+ "corr": 0.77,
+ "windows": [
+  "F 0.81",
+  "F 0.71",
+  "C 0.79",
+  "C 0.68"
+ ],
+ "loop": "4 1 4 x7; 1 4 1 x4; 1 5 4 x3",
+ "seq": "1 5 4 5 4 3m 4 5 4 2m 4 1 4 1 4 2m 4 2m 6m 1 4 1 5 4 5 1 4 5 6m 2m 4 1 4 6m 1 5 4 1 4 5 2m 5 4 1 4 1 4 1 5 1 5 2m 6m 4 1 4 5 4 1 6m 1 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "windows split C and F (4 chord dominant); key may be F"
+}

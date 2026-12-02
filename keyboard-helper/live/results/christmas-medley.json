@@ -1,0 +1,21 @@
+{
+ "slug": "christmas-medley",
+ "title": "Christmas Medley",
+ "songFile": "songs/C/Christmas Medley.txt",
+ "videoId": "F3-unKlDXY0",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.7,
+ "windows": [
+  "E 0.59",
+  "F 0.75",
+  "D# 0.88",
+  "D# 0.88"
+ ],
+ "loop": "1 4 1 x5; 4 1 4 x4; 4 1 4 1 x3",
+ "seq": "1 4 1 4 1 2m 5 3m 5 2m 3m 2m 3m 5 2m 5 2m 5 3m 2m 1 2m 5 1 4 6m 4 1 4 5 2m 1 6m 4 1 4 1 6m 1 4 1 4 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "windows disagree on key; key may be uncertain; medley; key changes across windows (E, F, D#)"
+}

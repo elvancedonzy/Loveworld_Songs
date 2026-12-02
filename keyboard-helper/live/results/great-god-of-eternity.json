@@ -1,0 +1,21 @@
+{
+ "slug": "great-god-of-eternity",
+ "title": "Great God of Eternity",
+ "songFile": "songs/G/Great God of Eternity.txt",
+ "videoId": "a786Y1Feo0I",
+ "status": "ok",
+ "key": "A#",
+ "minorFrom": null,
+ "corr": 0.83,
+ "windows": [
+  "A# 0.90",
+  "A# 0.82",
+  "A# 0.73",
+  "A# 0.64"
+ ],
+ "loop": "1 4 3m x3; 2m 5 1 x3; 5 1 3m x3",
+ "seq": "1 5 3m 6m 4 3m 1 4 3m 5 1 2m 5 1 5 4 6m 2m 1 2m 4 5 1 3m 2m 5 1 4 3m 2m 5 1 3m 6m 5 4 1 6m 1 4 2m 1 2m 4 6m 5 1 3m 1 4 1 5 1 6m 1 4 3m 5 3m 4 1 5",
+ "secs": 180,
+ "confidence": "high",
+ "note": "key solid; chord loop weak"
+}

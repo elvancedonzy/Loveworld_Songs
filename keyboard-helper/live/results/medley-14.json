@@ -1,0 +1,21 @@
+{
+ "slug": "medley-14",
+ "title": "Medley 14",
+ "songFile": "songs/M/Medley 14.txt",
+ "videoId": "ncYYGPIWESw",
+ "status": "ok",
+ "key": "F#",
+ "minorFrom": null,
+ "corr": 0.84,
+ "windows": [
+  "G# 0.67",
+  "B 0.84",
+  "F# 0.91",
+  "F# 0.91"
+ ],
+ "loop": "1 5 1 x5; 5 1 4 x5; 1 5 1 4 x5",
+ "seq": "5 2m 1 5 2m 6m 5 2m 6m 5 4 2m 4 1 4 2m 4 1 5 1 4 6m 5 1 5 1 4 6m 1 5 1 4 6m 5 1 5 1 4 1 5 1 4 1 6m 5 4 1 4 6m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": ""
+}

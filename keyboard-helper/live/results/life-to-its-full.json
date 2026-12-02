@@ -1,0 +1,21 @@
+{
+ "slug": "life-to-its-full",
+ "title": "Life to Its Full",
+ "songFile": "songs/L/Life to Its Full.txt",
+ "videoId": "5MuWmnoRN-U",
+ "status": "ok",
+ "key": "E",
+ "minorFrom": null,
+ "corr": 0.73,
+ "windows": [
+  "E 0.76",
+  "A 0.62",
+  "E 0.70",
+  "E 0.73"
+ ],
+ "loop": "4 1 4 x9; 1 4 1 x7; 4 1 4 1 x5",
+ "seq": "1 5 4 1 4 1 4 5 1 5 4 1 4 1 5 1 4 1 4 5 1 4 1 4 2m 4 1 5 4 5 4 1 6m 1 2m 4 1 6m 4 1 4 1 4 1 5 4 5 4 1 4 1 4 5 1 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "windows disagree on key; key may be uncertain; heavy 1-4 vamp; E vs A ambiguous"
+}

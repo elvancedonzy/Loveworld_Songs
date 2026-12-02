@@ -1,0 +1,21 @@
+{
+ "slug": "born-for-me",
+ "title": "Born For Me",
+ "songFile": "songs/B/Born For Me.txt",
+ "videoId": "wb6IA_K0VOI",
+ "status": "ok",
+ "key": "F#",
+ "minorFrom": null,
+ "corr": 0.88,
+ "windows": [
+  "F# 0.87",
+  "F# 0.86",
+  "F# 0.91",
+  "F# 0.85"
+ ],
+ "loop": "1 3m 1 x3; 3m 1 5 x3; 2m 1 3m x2",
+ "seq": "2m 1 3m 1 5 4 2m 1 4 5 4 1 4 1 3m 4 5 1 4 5 1 2m 1 6m 2m 1 3m 5 4 3m 1 4 6m 4 1 4 1 3m 1 3m 4 1 5 1 6m 5 1 3m 1 5 4 3m 1 5 6m 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": "key solid; chord loop weak (no repeating loop)"
+}

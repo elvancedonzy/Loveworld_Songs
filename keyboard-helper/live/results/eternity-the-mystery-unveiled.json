@@ -1,0 +1,21 @@
+{
+ "slug": "eternity-the-mystery-unveiled",
+ "title": "Eternity, the Mystery Unveiled",
+ "songFile": "songs/E/Eternity, the Mystery Unveiled.txt",
+ "videoId": "2XsFXprwNnA",
+ "status": "ok",
+ "key": "A#",
+ "minorFrom": null,
+ "corr": 0.74,
+ "windows": [
+  "D# 0.83",
+  "A# 0.77",
+  "D# 0.64",
+  "D# 0.74"
+ ],
+ "loop": "1 4 1 x8; 4 1 4 x8; 1 4 1 4 x6",
+ "seq": "4 3m 4 2m 4 5 3m 4 1 2m 1 4 1 4 1 4 1 4 1 4 5 1 5 1 3m 1 4 5 1 4 1 6m 4 1 4 1 4 1 4 1 5 4 5 1 2m 1 4 5 4 1 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "windows disagree on key; key may be uncertain; heavy 1-4 vamp; 3 of 4 windows read D#, so key may be D# (A# is its fifth)"
+}
