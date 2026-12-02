@@ -1,0 +1,21 @@
+{
+ "slug": "like-the-woman-at-the-well",
+ "title": "Like The Woman At The Well",
+ "songFile": "songs/L/Like The Woman At The Well.txt",
+ "videoId": "LRJvbWZmJiE",
+ "status": "ok",
+ "key": "A",
+ "minorFrom": null,
+ "corr": 0.68,
+ "windows": [
+  "A 0.60",
+  "A 0.76",
+  "E 0.64",
+  "A 0.68"
+ ],
+ "loop": "1 3m 1 x3; 1 2m 5 x3; 2m 5 2m x2",
+ "seq": "1 3m 1 2m 5 2m 4 2m 1 6m 1 3m 6m 5 3m 6m 2m 5 6m 3m 5 6m 1 5 6m 1 2m 1 2m 5 2m 5 1 3m 1 3m 1 6m 5 1 6m 5 1 2m 5 1 5 1 3m 6m 5 3m 6m",
+ "secs": 180,
+ "confidence": "low",
+ "note": "no strong repeating loop"
+}

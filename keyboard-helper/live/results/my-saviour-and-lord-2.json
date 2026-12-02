@@ -1,0 +1,21 @@
+{
+ "slug": "my-saviour-and-lord-2",
+ "title": "My Saviour and Lord",
+ "songFile": "songs/M/My Saviour and Lord.txt",
+ "videoId": "BDWpGek0Kn4",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": null,
+ "corr": 0.76,
+ "windows": [
+  "D 0.75",
+  "D 0.77",
+  "G 0.75",
+  "D 0.74"
+ ],
+ "loop": "5 4 1 x5; 4 1 4 x5; 4 5 4 x3",
+ "seq": "4 5 4 1 2m 4 1 5 4 1 4 2m 4 1 6m 5 1 6m 2m 6m 5 4 1 4 1 2m 1 2m 4 2m 4 1 4 1 2m 1 4 2m 4 5 4 5 4 1 5 4 1 4 6m 1 4 1 4 6m 2m 4 2m 5 6m 2m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "4 outweighs 1; true key may be a fifth lower (A)"
+}

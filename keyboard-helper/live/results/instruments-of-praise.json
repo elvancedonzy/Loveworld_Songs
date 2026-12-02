@@ -1,0 +1,21 @@
+{
+ "slug": "instruments-of-praise",
+ "title": "Instruments of Praise",
+ "songFile": "songs/I/Instruments of Praise.txt",
+ "videoId": "rZvmWUkmOvE",
+ "status": "ok",
+ "key": "G#",
+ "minorFrom": null,
+ "corr": 0.82,
+ "windows": [
+  "G# 0.77",
+  "G# 0.70",
+  "G# 0.74",
+  "G# 0.79"
+ ],
+ "loop": "1 4 1 x5; 4 1 4 x5; 4 5 4 x4",
+ "seq": "2m 6m 5 1 5 1 4 5 1 4 5 4 5 4 5 4 3m 2m 1 4 1 4 5 4 1 5 4 5 1 3m 4 5 1 4 1 4 1 4 3m 1 6m 1 4 1 4 1 6m 4 1 5 2m 5 4 1 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

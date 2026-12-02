@@ -1,0 +1,21 @@
+{
+ "slug": "you-conquered-the-world",
+ "title": "You Conquered the World",
+ "songFile": "songs/Y/You Conquered the World.txt",
+ "videoId": "D7Y44NJVnk4",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.82,
+ "windows": [
+  "D# 0.85",
+  "D# 0.68",
+  "D# 0.86",
+  "D# 0.71"
+ ],
+ "loop": "4 1 4 x12; 1 4 1 x12; 4 1 4 1 x11",
+ "seq": "4 1 4 1 5 4 1 5 1 4 1 4 1 4 1 2m 1 6m 4 1 4 1 4 1 4 1 4 1 4 1 5 4 1 4 1 2m 1 5 1 6m 4 1 4 1 4 1 6m 4 1 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}
