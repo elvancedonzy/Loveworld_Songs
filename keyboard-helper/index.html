@@ -381,6 +381,24 @@
 
     var note = $('songNote'); note.textContent = '';
     if (s.keyNote) { var d = el('details', 'note'); d.appendChild(el('summary', '', 'Note about this song')); d.appendChild(el('p', '', s.keyNote)); note.appendChild(d); }
+    if (s.heard && s.heard.seq) {
+      var hd = el('details', 'note'); hd.appendChild(el('summary', '', 'Chords heard in the recording'));
+      hd.appendChild(el('p', '', 'What the recording played while it was measured (about the first minutes), in order. A guide only: check it by ear.'));
+      var heardRow = function (txt, title) {
+        var toks = String(txt).split(/\s+/).filter(Boolean), lt = KH.progressionToLetters(txt, p.play);
+        if (title) hd.appendChild(el('div', 'mixnote', title));
+        var r = el('div', 'chords');
+        toks.forEach(function (n, i) {
+          var c = el('span', KH.isMixed(n) ? 'ch alt' : 'ch');
+          c.appendChild(el('b', '', state.mode === 'numbers' ? n : lt[i])); c.appendChild(el('small', '', state.mode === 'numbers' ? lt[i] : n));
+          r.appendChild(c);
+        });
+        hd.appendChild(r);
+      };
+      (s.heard.loops || []).forEach(function (l, i) { heardRow(l, i === 0 ? 'Most repeated loop' : 'Another loop'); });
+      heardRow(s.heard.seq.split(/\s+/).slice(0, 48).join(' '), 'In order, from the start');
+      note.appendChild(hd);
+    }
     var sheet = $('sheet'); sheet.textContent = '';
     s.sections.forEach(function (sec) {
       var box = el('section', 'card sec'); box.appendChild(el('h3', '', sec.label));

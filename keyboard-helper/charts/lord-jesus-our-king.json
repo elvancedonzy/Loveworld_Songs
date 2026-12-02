@@ -1,0 +1,20 @@
+{
+  "title": "Lord Jesus, Our King",
+  "file": "songs/L/Lord Jesus, Our King.txt",
+  "key": "F#",
+  "keyNote": "all windows agree on F#; loops weak key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (KqhYk3WuvnM), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "3m 5 4",
+      "4 1 4",
+      "1 4 5"
+    ],
+    "seq": "1 4 2m 1 3m 5 4 3m 1 5 4 6m 3m 4 1 4 1 4 5 2m 4 5 4 5 1 5 1 4 5 4 1 4 5 1 5 1 2m 4 3m 5 4 5 3m 5 4 1 5 2m 1 5 3m 2m 4 6m 1 4 1 3m 4 1"
+  },
+  "progressions": {
+    "*": "3m 5 4"
+  }
+}

@@ -47,7 +47,7 @@ for (const f of charts) {
   const unmatched = Object.keys(prog).filter(k => k !== '*' && !sections.some(s => s.label === k || baseLabel(s.label) === k));
   if (unmatched.length) problems.push(f + ': chart labels with no section in the lyrics: ' + unmatched.join(', '));
   songs.push({
-    title: c.title, key: c.key, keyNote: c.keyNote || '', confidence: conf, earChecked: c.earChecked === true, source: c.source || '',
+    title: c.title, key: c.key, keyNote: c.keyNote || '', confidence: conf, earChecked: c.earChecked === true, source: c.source || '', heard: c.heard || null,
     sections
   });
 }

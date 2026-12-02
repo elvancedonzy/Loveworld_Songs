@@ -1,0 +1,20 @@
+{
+  "title": "What You Say Is Final",
+  "file": "songs/W/What You Say Is Final.txt",
+  "key": "B",
+  "keyNote": "windows split B/E/F#; 2m heavy so E or relative modes possible",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (Wt0r8dHvjfQ), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "2m 1 2m",
+      "1 2m 1",
+      "2m 5 4"
+    ],
+    "seq": "6m 2m 1 2m 1 6m 1 4 2m 5 4 1 2m 5 4 6m 1 2m 5 4 5 6m 4 5 2m 6m 1 2m 5 1 2m 1 2m 3m 2m 1 5 4 1 2m 1 2m 1 5 2m 1 5 4 5 2m 1 2m 5 1 5 1 2m 6m 5 6m 2m 5 4 1 6m 4 2m 4 6m 2m 1 3m 6m 1 6m 1"
+  },
+  "progressions": {
+    "*": "2m 1 2m"
+  }
+}

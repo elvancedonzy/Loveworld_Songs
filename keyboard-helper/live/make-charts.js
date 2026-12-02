@@ -22,6 +22,7 @@ for (const f of fs.readdirSync(res).filter(f => f.endsWith('.json'))) {
     keyNote: r.note || '', confidence: r.confidence || 'low',
     source: 'Measured from the Loveworld Singers live recording on YouTube (' + r.videoId + '), ' + r.secs + ' seconds listened to, 2026-12',
     generated: true,
+    heard: { loops: r.loop.split(';').map(x => x.replace(/\s*x\d+\s*$/i, '').trim()).filter(Boolean).slice(0, 3), seq: (r.seq || '').trim() },
     progressions: { '*': loop }
   };
   fs.writeFileSync(path.join(out, r.slug + '.json'), JSON.stringify(chart, null, 2) + '\n');

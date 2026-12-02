@@ -6,6 +6,14 @@
   "confidence": "high",
   "source": "Measured from the Loveworld Singers live recording on YouTube (jjP3slEomec), 180 seconds listened to, 2026-12",
   "generated": true,
+  "heard": {
+    "loops": [
+      "1 5 1",
+      "5 1 5",
+      "1 5 1 5"
+    ],
+    "seq": "1 4 1 4 5 1 2m 1 3m 1 5 1 5 1 5 3m 1 5 1 5 1 5 1 5 4 3m 2m 5 4 5 1 4 5 1 5 1 5 1 4 5 1 5 1 3m 5 1 3m 1 5 1 5 1 5 1"
+  },
   "progressions": {
     "*": "1 5 1"
   }
