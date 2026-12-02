@@ -1,0 +1,21 @@
+{
+ "slug": "daddy-see-what-i-can-do",
+ "title": "Daddy, See What I Can Do",
+ "songFile": "songs/D/Daddy, See What I Can Do.txt",
+ "videoId": "bcQlMAJ-sac",
+ "status": "ok",
+ "key": "F",
+ "minorFrom": null,
+ "corr": 0.81,
+ "windows": [
+  "C 0.85",
+  "F 0.65",
+  "C 0.68",
+  "F 0.59"
+ ],
+ "loop": "1 5 1 x6; 5 1 6m x3; 2m 4 1 x3",
+ "seq": "1 5 1 6m 1 4 1 5 1 6m 2m 6m 2m 1 4 1 5 6m 3m 5 6m 3m 4 1 4 2m 4 1 3m 1 5 4 1 4 6m 4 2m 1 2m 6m 2m 1 5 1 5 1 5 1 5 1 6m 4 1 2m 6m 1 2m 4 1 6m 1 4 2m 4 1 6m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "windows split F/C (a fifth apart); key uncertain"
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "let-your-spirit-glow",
+ "title": "Let your Spirit Glow",
+ "songFile": "songs/L/Let your Spirit Glow.txt",
+ "videoId": "b5YaTnxHGJo",
+ "status": "ok",
+ "key": "C#",
+ "minorFrom": null,
+ "corr": 0.89,
+ "windows": [
+  "C# 0.82",
+  "C# 0.88",
+  "C# 0.86",
+  "C# 0.73"
+ ],
+ "loop": "1 6m 1 x4; 1 3m 1 x3; 1 5 1 x2",
+ "seq": "3m 1 3m 1 5 1 5 6m 1 3m 2m 1 6m 1 2m 1 2m 1 6m 5 1 4 1 4 2m 5 1 5 1 6m 1 3m 1 6m 1 6m 4 5 1 3m 1 6m 4 5 1 6m 1 2m 6m 1 5 2m 1 2m 4 3m",
+ "secs": 180,
+ "confidence": "high",
+ "note": "1 is very dominant; loose loops"
+}

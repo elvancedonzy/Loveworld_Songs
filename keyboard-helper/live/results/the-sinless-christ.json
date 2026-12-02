@@ -1,0 +1,21 @@
+{
+ "slug": "the-sinless-christ",
+ "title": "The Sinless Christ",
+ "songFile": "songs/T/The Sinless Christ.txt",
+ "videoId": "39gE3sFTNWM",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.86,
+ "windows": [
+  "G 0.86",
+  "G 0.77",
+  "G 0.71",
+  "G 0.88"
+ ],
+ "loop": "1 4 1 x9; 4 1 4 x6; 4 1 4 1 x5",
+ "seq": "6m 4 1 4 1 6m 1 4 1 5 4 1 2m 6m 2m 4 1 4 2m 4 6m 1 6m 1 4 1 5 2m 4 6m 1 4 2m 1 6m 4 1 4 1 2m 4 1 6m 4 2m 1 4 1 4 1 4 1 2m 1 4 1 4 1 5 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": "stuck ad flag; fixed by one reload"
+}

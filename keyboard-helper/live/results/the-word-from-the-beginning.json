@@ -1,0 +1,21 @@
+{
+ "slug": "the-word-from-the-beginning",
+ "title": "The Word From The Beginning",
+ "songFile": "songs/T/The Word From The Beginning.txt",
+ "videoId": "H3oNZfFMpEg",
+ "status": "ok",
+ "key": "G#",
+ "minorFrom": null,
+ "corr": 0.59,
+ "windows": [
+  "G# 0.70",
+  "D# 0.50",
+  "D# 0.62",
+  "C# 0.56"
+ ],
+ "loop": "5 1 5 x5; 1 5 3m x5; 5 3m 4 x4",
+ "seq": "5 1 5 4 2m 1 4 5 3m 5 4 1 5 1 3m 1 5 3m 4 2m 5 3m 1 5 3m 4 1 5 1 5 3m 4 2m 5 6m 1 5 3m 2m 4 5 1 4 3m 2m 6m 4 5 1 5 2m 6m 5 1 5 4 2m 5 3m 4 2m 4 1 5 2m 4 5 1 5 3m 5 4",
+ "secs": 180,
+ "confidence": "low",
+ "note": "windows disagree (G#/D#/C#); key uncertain key uncertain"
+}

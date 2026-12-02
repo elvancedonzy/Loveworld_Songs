@@ -1,0 +1,21 @@
+{
+ "slug": "divine-omnipotence",
+ "title": "Divine Omnipotence",
+ "songFile": "songs/D/Divine Omnipotence.txt",
+ "videoId": "6C6KFyK-tu8",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.88,
+ "windows": [
+  "D# 0.89",
+  "D# 0.84",
+  "D# 0.80",
+  "D# 0.82"
+ ],
+ "loop": "1 4 1 x11; 4 1 4 x7; 4 1 4 1 x7",
+ "seq": "1 4 5 2m 1 4 1 4 1 4 1 5 4 1 4 1 4 1 2m 1 4 1 4 1 2m 1 4 1 4 1 5 4 1 4 1 5 1 5 1 4 2m 1 4 1 6m",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

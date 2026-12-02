@@ -1,0 +1,21 @@
+{
+ "slug": "from-dateless-past",
+ "title": "From Dateless Past",
+ "songFile": "songs/F/From Dateless Past.txt",
+ "videoId": "TzIFGkw8gAU",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": "Em",
+ "corr": 0.61,
+ "windows": [
+  "G 0.55",
+  "C 0.54",
+  "G 0.62",
+  "G 0.69"
+ ],
+ "loop": "1 6m 1 x5; 6m 1 6m x4; 6m 1 4 x4",
+ "seq": "6m 1 6m 1 4 6m 1 5 1 2m 6m 2m 4 5 4 1 4 5 3m 4 2m 5 3m 4 1 6m 2m 4 6m 1 4 1 6m 1 5 1 5 1 6m 1 4 5 6m 5 4 5 1 4 2m 5 1 4 1 4 5 1 6m 4 1 4 6m 1 6m 1 6m 3m 6m 1 6m 1 4 1 2m 6m",
+ "secs": 180,
+ "confidence": "low",
+ "note": "minor-leaning (6m strong; may be E minor) key uncertain"
+}

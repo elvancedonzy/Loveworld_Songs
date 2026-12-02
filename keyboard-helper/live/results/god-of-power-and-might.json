@@ -1,0 +1,21 @@
+{
+ "slug": "god-of-power-and-might",
+ "title": "God of Power and Might",
+ "songFile": "songs/G/God of Power and Might.txt",
+ "videoId": "TzFc76GCs7A",
+ "status": "ok",
+ "key": "E",
+ "minorFrom": "C#m",
+ "corr": 0.69,
+ "windows": [
+  "G# 0.82",
+  "E 0.55",
+  "A 0.87",
+  "E 0.75"
+ ],
+ "loop": "4 1 4 x3; 6m 5 6m x2; 5 3m 6m x2",
+ "seq": "6m 5 6m 5 6m 3m 6m 5 3m 6m 3m 1 5 3m 6m 2m 3m 1 3m 4 6m 4 1 4 1 4 6m 4 1 4 2m 1 4 5 3m 2m 4 1 5 1 4 1 5 4 2m 1 5 4 1",
+ "secs": 180,
+ "confidence": "low",
+ "note": "minor-leaning (C# minor possible); windows disagree (G#/E/A/E); key uncertain; loose loops key uncertain"
+}

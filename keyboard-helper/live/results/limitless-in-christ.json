@@ -1,0 +1,21 @@
+{
+ "slug": "limitless-in-christ",
+ "title": "Limitless In Christ",
+ "songFile": "songs/L/Limitless In Christ.txt",
+ "videoId": "iXRyK2dxW-I",
+ "status": "ok",
+ "key": "G#",
+ "minorFrom": null,
+ "corr": 0.81,
+ "windows": [
+  "G# 0.83",
+  "G# 0.67",
+  "G# 0.81",
+  "G# 0.78"
+ ],
+ "loop": "4 5 4 x5; 5 4 1 x5; 1 4 5 x4",
+ "seq": "1 4 6m 5 1 4 5 4 6m 1 5 1 4 5 2m 4 1 5 4 5 4 5 4 1 5 4 1 4 5 4 1 3m 1 4 2m 5 6m 5 3m 4 5 2m 4 5 1 5 4 1 4 5 4 1 5 1 5 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

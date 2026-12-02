@@ -1,0 +1,21 @@
+{
+ "slug": "medley-17",
+ "title": "Medley 17",
+ "songFile": "songs/M/Medley 17.txt",
+ "videoId": "ZaldhXT1Qpw",
+ "status": "ok",
+ "key": "F",
+ "minorFrom": null,
+ "corr": 0.71,
+ "windows": [
+  "F 0.71",
+  "F 0.67",
+  "F 0.76",
+  "G 0.61"
+ ],
+ "loop": "6m 1 5 x7; 1 5 2m x7; 1 6m 1 x4",
+ "seq": "1 6m 1 5 2m 6m 1 5 2m 1 5 2m 1 2m 1 5 2m 6m 1 5 2m 1 5 1 6m 1 5 1 6m 1 5 1 6m 1 5 1 5 6m 5 1 5 6m 1 4 5 1 5 2m 1 4 5 1 6m 2m 6m 1 5 2m 6m 3m 6m 2m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "medley; last window may move up to G"
+}

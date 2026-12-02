@@ -1,0 +1,21 @@
+{
+ "slug": "medley-15",
+ "title": "Medley 15",
+ "songFile": "songs/M/Medley 15.txt",
+ "videoId": "ZGuBmN9dxuA",
+ "status": "ok",
+ "key": "F#",
+ "minorFrom": "D#m",
+ "corr": 0.75,
+ "windows": [
+  "D# 0.72",
+  "G# 0.62",
+  "F# 0.85",
+  "F# 0.92"
+ ],
+ "loop": "4 1 4 x5; 1 4 1 x4; 5 2m 6m x3",
+ "seq": "4 5 6m 5 6m 2m 5 6m 2m 5 2m 6m 5 2m 6m 4 5 2m 6m 5 6m 4 2m 5 6m 5 2m 4 1 4 6m 5 1 5 1 4 6m 5 1 4 1 5 4 1 4 1 3m 6m 4 5 4 1 4 1 4 1 6m 4 1 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "medley: early part minor-leaning (D# minor), later F# major; key changes"
+}
