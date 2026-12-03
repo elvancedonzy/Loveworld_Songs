@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION when the page files change so old caches are cleaned up.
-const VERSION = 'kh-v2';
+const VERSION = 'kh-v3';
 const STATIC = ['./', 'index.html', 'learn.html', 'chords.html', 'engine.js', 'chords-engine.js', 'tutorials-data.js', 'songs-data.js', 'manifest.json', 'icon.svg'];
 // Data files: ask the network first so song updates arrive, fall back to the cached copy offline.
 const FRESH = /./; // every file: network first, so a changed page always shows up when you are online

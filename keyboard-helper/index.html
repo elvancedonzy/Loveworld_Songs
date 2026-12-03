@@ -230,6 +230,7 @@
   function badge(s) {
     var b;
     if (s.earChecked) { b = el('span', 'badge checked', 'Checked'); b.title = 'Chords checked by ear'; }
+    else if (s.tutor) { b = el('span', 'badge measured', 'Tutor'); b.title = 'Chords from the Loveworld tutorial video' + (s.tutor.stated ? ' (tutor named them)' : ' (tutor only partly clear)') + '. Not yet checked by ear.'; }
     else if (s.confidence === 'high') { b = el('span', 'badge measured', 'Measured'); b.title = 'Key measured from the live recording; chords not yet checked by ear'; }
     else { b = el('span', 'badge draft', 'Draft'); b.title = 'Draft chords (' + s.confidence + '). Check by ear.'; }
     return b;
