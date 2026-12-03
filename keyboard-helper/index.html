@@ -193,7 +193,7 @@
       <label class="chk"><input type="checkbox" id="onlyC"> Only use C (no C#)</label>
       <div class="seg"><button type="button" class="textbtn" id="awake" aria-pressed="false">Keep screen on</button></div>
       <div class="note" id="awakeMsg" aria-live="polite"></div>
-      <div class="note"><b>Measured</b>: the key was measured from the live recording; the chords are not checked by ear yet. <b>Draft</b>: the chords are a rough guess. <b>Checked</b>: someone checked the chords by ear.</div>
+      <div class="note"><b>Estimated</b>: the key was estimated from the live recording (it can be off, so pick your singer's key); the chords are not checked by ear yet. <b>Tutor</b>: the chords come from the Loveworld piano tutorial video. <b>Draft</b>: the chords are a rough guess. <b>Checked</b>: someone checked the chords by ear.</div>
     </div>
     <div class="card" style="margin-top:12px;overflow:hidden"><table id="chart"></table></div>
   </details>
@@ -231,7 +231,7 @@
     var b;
     if (s.earChecked) { b = el('span', 'badge checked', 'Checked'); b.title = 'Chords checked by ear'; }
     else if (s.tutor) { b = el('span', 'badge measured', 'Tutor'); b.title = 'Chords from the Loveworld tutorial video' + (s.tutor.stated ? ' (tutor named them)' : ' (tutor only partly clear)') + '. Not yet checked by ear.'; }
-    else if (s.confidence === 'high') { b = el('span', 'badge measured', 'Measured'); b.title = 'Key measured from the live recording; chords not yet checked by ear'; }
+    else if (s.confidence === 'high') { b = el('span', 'badge measured', 'Estimated'); b.title = 'Key estimated from the live recording (often off by a fifth); chords not yet checked by ear. Pick the key your singer uses.'; }
     else { b = el('span', 'badge draft', 'Draft'); b.title = 'Draft chords (' + s.confidence + '). Check by ear.'; }
     return b;
   }

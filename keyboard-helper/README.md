@@ -42,7 +42,7 @@ Each song is one file in `charts/`:
 
 - `key` is the key on the recording, written with sharps (`A#`, not `Bb`). For a song that sounds minor, give its relative major (Am sounds like C).
 - Chords are **numbers**, so one chart works in every key: `1 4 6m 5`, `b7`, `1/3`, `5sus4`. `*` is the default for any section without its own entry. Sections match the labels in the song file (`VERSE 1` falls back to `VERSE`).
-- `confidence`: `high` shows the **Measured** badge (the key was measured from the live recording; the chords are not checked by ear), `medium` and `low` show **Draft**. The **Checked** badge is only for a chart with `"earChecked": true`, which someone sets after checking the chords by ear.
+- `confidence`: `high` shows the **Estimated** badge (the key was estimated from the live recording; the chords are not checked by ear), `medium` and `low` show **Draft**. The **Checked** badge is only for a chart with `"earChecked": true`, which someone sets after checking the chords by ear.
 - Repeat marks like `(x4)` can go in a progression; they show as a small "repeat x4" label, not a chord. `|` is a bar line.
 
 Then rebuild the page data and run the tests:
