@@ -1,0 +1,36 @@
+{
+ "slug": "glorious-icon-of-the-father",
+ "title": "Glorious Icon Of The Father",
+ "videoId": "gkRV7dwJ520",
+ "chapters": [["Introduction and setup",0],["Analyzing the intro chords",74],["Verse and stanza progression",180],["Chorus and harmonic structure",310],["Final walkthrough and closing",420]],
+ "tutorKey": "Bb",
+ "chordsSaid": [
+  {"t":9,"text":"playing it in the key of B flat"},
+  {"t":77,"text":"It's a two five"},
+  {"t":84,"text":"you do a three, six, but you play a major chord"},
+  {"t":102,"text":"This three ... to six major"},
+  {"t":112,"text":"Five."},
+  {"t":142,"text":"then you do the six again, but major ... a five"},
+  {"t":168,"text":"five one"},
+  {"t":310,"text":"flat seven over five ... one 3 4 you move to five with a four still maintaining"},
+  {"t":329,"text":"Then you move to three six ... maintain then five"},
+  {"t":384,"text":"then three 2 3 and then to the six"},
+  {"t":394,"text":"Then you do a 2 3 4 ... flat five and then five"},
+  {"t":422,"text":"F 4 3 2 ... second one 3 2 then move to five"},
+  {"t":460,"text":"Then 2 3 4 flat 5"}
+ ],
+ "sectionChords": {
+  "Intro/Verse start": "2m7 5 / 3m7 6 / 5 / 3m 6 / 5 1",
+  "Pre-chorus/Chorus": "b7/5 1 3m 4 5/4 / 3m 6 5"
+ },
+ "loopChords": "2m 5 3m 6(major) 5",
+ "confidence": "partly",
+ "notes": "Chapters are auto-generated. Tutor says 'six major' and 'three, six' = 3m then 6 major (secondary dominant), box confirms. Later part (300-470 s) spoken numbers are terse and ambiguous (e.g. 'flat five' once). Sung lyric fragments skipped. Box at 92 s read 'Bb2' (bass note only).",
+ "boxSamples": [
+  {"t":98,"name":"C min 7","number":"2m7"},
+  {"t":106,"name":"D min 7","number":"3m7"},
+  {"t":118,"name":"F add9","number":"5add9"},
+  {"t":133,"name":"F add9","number":"5add9"},
+  {"t":146,"name":"G","number":"6"}
+ ]
+}

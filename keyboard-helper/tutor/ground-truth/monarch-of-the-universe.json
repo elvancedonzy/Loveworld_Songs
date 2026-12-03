@@ -1,0 +1,23 @@
+{
+ "slug": "monarch-of-the-universe",
+ "title": "Monarch of the Universe",
+ "videoId": "HeB43ShurRk",
+ "chapters": [["Introduction to the song",0],["Breaking down the intro",84],["Verse and chord progression",242],["Playing the song in context",504],["Conclusion and next steps",732]],
+ "tutorKey": "Db",
+ "chordsSaid": [
+  {"t":8,"text":"playing it in a key of c"},
+  {"t":13,"text":"key of c sharp ... c sharp or d flat"},
+  {"t":164,"text":"so it's a one two three"},
+  {"t":189,"text":"six"},
+  {"t":313,"text":"then you do a three six"},
+  {"t":388,"text":"four six"},
+  {"t":397,"text":"three six two five"}
+ ],
+ "sectionChords": {"Intro": "1 2m 3m 6m", "Verse/last part": "4 6m 3m 6m 2m 5"},
+ "loopChords": "3m 6m 2m 5",
+ "confidence": "partly",
+ "notes": "Speech is sparse; mostly playing. Transcript says 'key of c' at 0:08 then talks about c sharp / d flat course and the on-screen box confirms flats (Eb min 7 at 2:30 = 2m7 in Db), so tutorKey is Db (C#) not C. Intro fragments: 1 2 3 (2:44), 6 (3:09), 3 6 (5:13), 4 6 (6:28), 3 6 2 5 (6:37); grouping into sections is my inference from the chapter headings (intro up to 4:02; verse after). Tutor also mentions 'I bless your name' / last part (hallelujah) near 8:37-11:20 without numbers. Qualities (m) are diatonic assumption. Box at 3:20 and 5:30 was blank.",
+ "boxSamples": [
+  {"t":150,"name":"Eb min 7","number":"2m7"}
+ ]
+}

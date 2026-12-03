@@ -1,0 +1,30 @@
+{
+ "slug": "mighty-is-our-king",
+ "title": "Mighty Is Our King",
+ "videoId": "T8LnZYjZLeg",
+ "chapters": [],
+ "tutorKey": "C",
+ "chordsSaid": [
+  {"t":16,"text":"playing in a key of C ... simple progression that's a six four one five"},
+  {"t":100,"text":"that's the whole song so this is your chord six"},
+  {"t":107,"text":"maintain your chord six and play a chord 4 on the left"},
+  {"t":123,"text":"move this little pinky to the F note and then you have your chord four"},
+  {"t":132,"text":"an add nine ... for chord one you can play any of the chord once"},
+  {"t":148,"text":"and then the chord five"},
+  {"t":156,"text":"six four one and then five"},
+  {"t":193,"text":"use this progression to play every part of the song"}
+ ],
+ "sectionChords": {
+  "Whole song": "6m 4 1 5"
+ },
+ "loopChords": "6m 4 1 5",
+ "confidence": "stated",
+ "notes": "No chapters. Short video (3.5 min), clean statement: whole song is 6 4 1 5 in C. The 4 is played as 6m over a 4 bass (Am7/F-ish) or F add9 / Fmaj7 per his voicing note; box confirms F maj7 at 112 s (4maj7). Box also shows G (5) at 100 s, C add9 (1add9) at 136, G add9 (5add9) at 152, C (1) at 176. Box here is right of the webcam and left of a 'Key: C Maj' score box (ignore). Wait ~1 s after seeking.",
+ "boxSamples": [
+  {"t":100,"name":"G","number":"5"},
+  {"t":112,"name":"F maj7","number":"4maj7"},
+  {"t":136,"name":"C add9","number":"1add9"},
+  {"t":152,"name":"G add9","number":"5add9"},
+  {"t":176,"name":"C","number":"1"}
+ ]
+}

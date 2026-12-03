@@ -1,0 +1,16 @@
+{
+ "slug": "what-a-privilege",
+ "title": "What A Privilege",
+ "videoId": "qHZgcs3nBp0",
+ "chapters": [],
+ "tutorKey": null,
+ "chordsSaid": [],
+ "sectionChords": {},
+ "loopChords": "",
+ "confidence": "none",
+ "notes": "No transcript available on this video (no 'Show transcript' button), no chapters, description has only a WhatsApp link. Key is not spoken or written. Box samples hint at C major (G7 and C add9 as 5 and 1add9) but this is an inference only; the tutor's key was NOT stated. Video length 6:14, 2024 upload (same on-screen MIDI display).",
+ "boxSamples": [
+  {"t":60,"name":"G 7","number":"5(7) if key is C (inferred)"},
+  {"t":140,"name":"C add9","number":"1add9 if key is C (inferred)"}
+ ]
+}

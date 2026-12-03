@@ -1,0 +1,31 @@
+{
+ "slug": "lord-eternal",
+ "title": "Lord Eternal",
+ "videoId": "efFkejewxic",
+ "chapters": [["Introduction and intro chords",0],["First verse breakdown",67],["Second verse and performance",182],["Closing remarks",330]],
+ "tutorKey": null,
+ "chordsSaid": [
+  {"t":33,"text":"6 ... 5 4 then (intro)"},
+  {"t":66,"text":"main verse ... chord four ... Then back to one"},
+  {"t":81,"text":"Then five ... 2 to four"},
+  {"t":91,"text":"There's a chord four then to one"},
+  {"t":110,"text":"That's chord one. Then five. Moving to two to four"},
+  {"t":123,"text":"This time around we're moving to six"},
+  {"t":137,"text":"I'll maintain the five here and then I play a flat 7"},
+  {"t":145,"text":"move to a three on your left, a one on your right, to four"},
+  {"t":173,"text":"Then back to three"},
+  {"t":191,"text":"the intro ... is 654"},
+  {"t":202,"text":"four ... one ... five ... two and then to four ... then one"}
+ ],
+ "sectionChords": {"Intro": "6m 5 4", "Verse": "4 1 5 2m 4 1 / 4 1 5 2m 4 / 6m ... 5 b7 3(1/3?) 4"},
+ "loopChords": "4 1 5 2m 4 1",
+ "confidence": "partly",
+ "notes": "Tutor never states the key in speech (transcript has none). Box samples fit key F: Bb add9 = 4add9, D min 7 = 6m7, A min b6 = 3m, G min 9 = 2m9. Under that key the spoken numbers (4 1 5 2 4) are consistent with F. Lines like 'mighty God chord four most excellent' are sung lyrics interleaved with numbers. 'three on your left, a one on your right' = a 3 bass with a 1 chord, i.e. 1/3. Unclear whether the 'six' at 0:33 is minor; the box shows Dm7 so 6m. Chord box often blank. Match is fuzzy but video title 'Lord Eternal' is right.",
+ "boxSamples": [
+  {"t":75,"name":"Bb add9","number":"4add9"},
+  {"t":125,"name":"Bb add9","number":"4add9"},
+  {"t":150,"name":"D min 7","number":"6m7"},
+  {"t":215,"name":"A min b6","number":"3m(b6)"},
+  {"t":270,"name":"G min 9","number":"2m9"}
+ ]
+}

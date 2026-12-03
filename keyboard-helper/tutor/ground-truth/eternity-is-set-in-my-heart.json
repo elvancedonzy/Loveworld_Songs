@@ -1,0 +1,36 @@
+{
+ "slug": "eternity-is-set-in-my-heart",
+ "title": "Eternity Is Set In My Heart",
+ "videoId": "aj6RpQnL61s",
+ "chapters": [],
+ "tutorKey": "G",
+ "chordsSaid": [
+  {"t":9,"text":"we'll be playing in a key of G"},
+  {"t":24,"text":"chord one in G, chord two 3 4 5 6 ... seven ... back to one"},
+  {"t":166,"text":"one, so you do a three into six and then two 5 and then one then you move to a six"},
+  {"t":193,"text":"then you come back to one"},
+  {"t":214,"text":"then you move to a four ... from the four you maintain your left then you move to a five on your right"},
+  {"t":224,"text":"then ... they move to two"},
+  {"t":231,"text":"you do a flat five before the five ... a suspended five"},
+  {"t":239,"text":"seeing me play four and move to five without moving the left"},
+  {"t":247,"text":"and then 3 six ... two 5 1"},
+  {"t":265,"text":"6 2 5 1 6 2 5 1 6"},
+  {"t":283,"text":"four three so it's four 4 2 flat two"},
+  {"t":363,"text":"there's a modulation"}
+ ],
+ "sectionChords": {
+  "Verse": "1 3m 6m 2m 5 1 6m / 1",
+  "Pre-chorus": "4 (left hand held) 5 / 2m",
+  "Chorus": "4 5sus4 5 3m 6m 2m 5 1 6m 2m 5 1 6m 2m 5 1 6m",
+  "Tag": "4 3 4 2 b2"
+ },
+ "loopChords": "6m 2m 5 1",
+ "confidence": "partly",
+ "notes": "No chapters. Key G stated at 0:09. Tutor will not play the song itself 'for copyright', so the lesson is a breakdown from 2:33. Numbers are loose; the 'flat five before the five' and 'four three, four 4 2 flat two' tag are unclear. Mentions a modulation at the end (not explained). Box needs ~1 s after seeking; no chord shown in the gaps at 168 and 176 s (blank). Minor qualities diatonic assumption except A min 7 confirmed by box.",
+ "boxSamples": [
+  {"t":28,"name":"A min 7","number":"2m7"},
+  {"t":216,"name":"C add9","number":"4add9"},
+  {"t":250,"name":"D","number":"5"},
+  {"t":262,"name":"D add9","number":"5add9"}
+ ]
+}

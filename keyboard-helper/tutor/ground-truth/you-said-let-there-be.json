@@ -1,0 +1,29 @@
+{
+ "slug": "you-said-let-there-be",
+ "title": "You Said, Let There Be",
+ "videoId": "UWndzv1t_Ak",
+ "chapters": [["Introduction and key",0],["Introductory improvisation",23],["Verse chords and progression",102],["Chorus musical structure",183],["Bridge and vocal phrasing",236],["Final performance and wrap",305]],
+ "tutorKey": "F#",
+ "chordsSaid": [
+  {"t":11,"text":"key of F sharp, 1 2 3 4 5 6 7 back to one"},
+  {"t":45,"text":"it's a 456 somewhere, so you could improvise"},
+  {"t":67,"text":"on the six then five to four then you do three"},
+  {"t":81,"text":"2 then you play the three as a major on your right then to six"},
+  {"t":132,"text":"six 5 4 ... some can play four 5 six, it's accepted"},
+  {"t":151,"text":"two and then a three, I can play the three minor or major"},
+  {"t":170,"text":"six 5 4 two three"},
+  {"t":194,"text":"six five 4"},
+  {"t":213,"text":"2 3 6"},
+  {"t":224,"text":"maintain four five six but I like playing 2 three"},
+  {"t":300,"text":"1 5 then four"},
+  {"t":405,"text":"so you can do 4 5 6 or you can do 2 3 6"}
+ ],
+ "sectionChords": {"Intro": "6m 5 4 3 2m 3 6m", "Verse": "6m 5 4 2m 3", "Chorus": "6m 5 4 2m 3 6m / 4 5 6m or 2m 3 6m"},
+ "loopChords": "6m 5 4 2m 3",
+ "confidence": "partly",
+ "notes": "Key F# stated at 0:11. Core: 6 5 4 2 3, with 3 played as major or minor (tutor says either; he plays major in the intro). Alternates: 4 5 6 or 2 3 6 at the end of phrase. Chapter titles are auto-generated, section boundaries approximate. Qualities of 6 and 2 assumed minor (box shows 2m7). Short video (about 7 min).",
+ "boxSamples": [
+  {"t":75,"name":"B add9","number":"4add9"},
+  {"t":150,"name":"Ab min 7","number":"2m7 (G#m7 in F#)"}
+ ]
+}

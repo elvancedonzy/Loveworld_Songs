@@ -1,0 +1,31 @@
+{
+ "slug": "resounding-praise",
+ "title": "Resounding Praise",
+ "videoId": "UH1JR1Wvhzs",
+ "chapters": [["Introduction to the song",0],["Chord progression basics",63],["Breaking down the structure",146],["Techniques for modulation",326],["Applying modulations in keys",443]],
+ "tutorKey": "F",
+ "chordsSaid": [
+  {"t":48,"text":"starting from f to f sharp then to g"},
+  {"t":40,"text":"it's a song that is modulated"},
+  {"t":65,"text":"it starts from a chord one"},
+  {"t":146,"text":"one two ... three ... six back to four ... five"},
+  {"t":183,"text":"six two five one four"},
+  {"t":239,"text":"five ... seven flat, a third and then a four"},
+  {"t":282,"text":"six one two four"},
+  {"t":346,"text":"you play a one four ... five, you suspend it"},
+  {"t":370,"text":"one, two, three, six, two, five, one (in f sharp)"},
+  {"t":453,"text":"six two five one four"},
+  {"t":513,"text":"in g: one four five one with a five"},
+  {"t":548,"text":"a seven over five ... flat seven over five"},
+  {"t":602,"text":"play a five here and then one four five one"}
+ ],
+ "sectionChords": {},
+ "loopChords": "6m 2m 5 1 4",
+ "confidence": "partly",
+ "notes": "Modulating song: tutor teaches F, then F# (about 5:26), then G (about 7:23), same pattern in each key. Chord quality not spoken (6m 2m are diatonic assumption). Sung-lyric fragments skipped. Also a 1 2 3 6 4 5 shape at 2:26 and 'one two three two six five one' in F# at 6:10. Modulation approach: 'play a five here then one four five one'. 'Seven flat, a third, a four' at 4:24 describes voicing of the five chord (likely 5 with b7/3/4 = 5sus-ish); ambiguous.",
+ "boxSamples": [
+  {"t":131,"name":"Bb add9","number":"4add9"},
+  {"t":250,"name":"G min 7","number":"2m7"},
+  {"t":405,"name":"C","number":"in F# section; C is not diatonic to F# (key uncertain)"}
+ ]
+}

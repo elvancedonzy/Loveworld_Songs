@@ -1,0 +1,38 @@
+{
+ "slug": "you-are-the-christ",
+ "title": "You Are The Christ",
+ "videoId": "5STnMBgzBeI",
+ "chapters": [["Introduction and setup",0],["Chord progression analysis",68],["Advanced chord variations",333],["Closing and resources",507]],
+ "tutorKey": "B",
+ "chordsSaid": [
+  {"t":27,"text":"we're going to be playing it the key of B"},
+  {"t":49,"text":"six again, six, this is the intro"},
+  {"t":68,"text":"let me play the intro again, six then you do two five"},
+  {"t":84,"text":"four and then you move to three, but you play it a major"},
+  {"t":105,"text":"four one"},
+  {"t":124,"text":"four one six"},
+  {"t":132,"text":"six two six back to the five four one then four"},
+  {"t":158,"text":"six five"},
+  {"t":167,"text":"one then you move to four back to one"},
+  {"t":183,"text":"1 6 2 ... six to the five four"},
+  {"t":197,"text":"one ... four"},
+  {"t":205,"text":"six four back to six then five"},
+  {"t":225,"text":"six five rather four"},
+  {"t":231,"text":"that's a three ... six"},
+  {"t":245,"text":"that's four"},
+  {"t":333,"text":"you play a six major"},
+  {"t":375,"text":"6 7 ... a flat two to two, the target is two"},
+  {"t":412,"text":"from six move straight to two, or do the walk"},
+  {"t":442,"text":"maintain this then move to two then to four"},
+  {"t":514,"text":"a two, a six then two then three"}
+ ],
+ "sectionChords": {"Intro": "6m 2m 5 4 3"},
+ "loopChords": "6m 2m 5 4 3",
+ "confidence": "partly",
+ "notes": "Key B stated at 0:27. Intro: six, two, five, four, then three played as MAJOR (3 not 3m), then 4 1 / 4 1 6 / 6 2 6 5 4 1 4 / 6 5 / 1 4 1 / 1 6 2 / 6 5 4 / 1 4 / 6 4 6 5. Later: 6 played as major (6 7 b2 2 'walk' to 2 then 4). Qualities of 6 and 2 not spoken (minor assumed). Tutor on channel avoids copyrighted audio so little music in video. Section names not stated by tutor (sections are only loosely implied by sung words, which are not copied).",
+ "boxSamples": [
+  {"t":62,"name":"E Perfect 5th","number":"6 (E in B), matches spoken intro six"},
+  {"t":95,"name":"Eb","number":"3 major (D#/Eb in B), matches 'play three major'"},
+  {"t":170,"name":"B add9","number":"1add9"}
+ ]
+}

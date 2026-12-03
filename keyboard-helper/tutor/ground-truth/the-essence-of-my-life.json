@@ -1,0 +1,23 @@
+{
+ "slug": "the-essence-of-my-life",
+ "title": "The Essence of My Life",
+ "videoId": "XGedUigJ8B8",
+ "chapters": [],
+ "tutorKey": "Bb",
+ "chordsSaid": [
+  {"t":7,"text":"playing it in a key of B flat ... then I'll do it in C"},
+  {"t":25,"text":"simple progression ... a one and then a five, six and then a four"},
+  {"t":39,"text":"one five six four"},
+  {"t":46,"text":"latter part: a five over one ... a diminished chord before six"},
+  {"t":55,"text":"five and then a four"},
+  {"t":125,"text":"again one five ... six"},
+  {"t":159,"text":"then the last part five, six and four"},
+  {"t":192,"text":"a five, a one over five, one and then five ... six and then four"},
+  {"t":225,"text":"in a key of C: 2 five ... five four then back to one"}
+ ],
+ "sectionChords": {"Main/verse": "1 5 6m 4", "Latter part": "5/1 dim 6m 5 4"},
+ "loopChords": "1 5 6m 4",
+ "confidence": "stated",
+ "notes": "No chapters. Tutor states B flat as the main key (also shows C version at 3:37). Loop 1 5 6 4 stated clearly. '5 over one' read as 5/1 (a 'one over five' is also mentioned at 3:21 = 1/5); the diminished chord before the six is stated without a number. Six taken as 6m (diatonic assumption). Chord-name box was blank at every sampled moment (1:10, 1:40, 2:10, 2:40, 3:15, 3:55); no boxSamples.",
+ "boxSamples": []
+}

@@ -1,0 +1,39 @@
+{
+ "slug": "everlasting-king",
+ "title": "Everlasting King",
+ "videoId": "LizcOtx9o7E",
+ "chapters": [],
+ "tutorKey": null,
+ "inferredKeyFromBox": "Ab",
+ "chordsSaid": [
+  {"t":61,"text":"the song starts ... chord one"},
+  {"t":69,"text":"so four back to one"},
+  {"t":87,"text":"playing the chord for you then you play six"},
+  {"t":96,"text":"then you move to three, for then you move to"},
+  {"t":115,"text":"65 so let me play it again"},
+  {"t":147,"text":"6 3 four then you do a six"},
+  {"t":204,"text":"623"},
+  {"t":212,"text":"five to your"},
+  {"t":224,"text":"three five Everlasting King"},
+  {"t":257,"text":"you do a three a two to a four back to six and then five"},
+  {"t":274,"text":"to four six and then five"}
+ ],
+ "sectionChords": {
+  "Start (vamp)": "1 4 1 4",
+  "Verse": "1 4 6m 3m 4 / 6m 3m 4 6m",
+  "Chorus ('Everlasting King')": "6m 2m 3m ... 5 / 3m 5",
+  "Ending": "3m 2m 4 6m 5 / 4 6m 5"
+ },
+ "loopChords": "1 4 (opening vamp); 6m 3m 4 (verse)",
+ "confidence": "partly",
+ "notes": "No chapters, and the tutor never states the key in speech. Key inferred from the MIDI box: at 64 s 'F min 7', 73/92 s 'G# add9' then 'C# add9', 100 s 'F min 7', 108 s 'C add9'. With 1=G#(Ab), 4=C#(Db), 6=F, 3=C this matches the spoken 'one, four, six, three'. So key = Ab (G#). Box here sits in the middle of a busy DAW layout (x about 380-690, y 310-460 of the player), left of a 'Key: C Maj' score box that must be ignored. Box needs ~1 s after a seek. Quality letters (6m, 3m, 2m) are chord-box/diatonic. Speech is sparse; numbers partly ambiguous in the chorus. Sung lyrics skipped.",
+ "boxSamples": [
+  {"t":64,"name":"F min 7","number":"6m7 (in Ab)"},
+  {"t":73,"name":"G# add9","number":"1add9 (in Ab)"},
+  {"t":92,"name":"C# add9","number":"4add9 (in Ab)"},
+  {"t":100,"name":"F min 7","number":"6m7 (in Ab)"},
+  {"t":108,"name":"C add9","number":"3 (major, add9; in Ab)"},
+  {"t":206,"name":"C add9","number":"3 (major, add9; in Ab)"},
+  {"t":262,"name":"C add9","number":"3 (major, add9; in Ab)"}
+ ]
+}

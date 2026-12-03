@@ -1,0 +1,30 @@
+{
+ "slug": "lord-over-all",
+ "title": "Lord Over All",
+ "videoId": "eTHIk1gJTHE",
+ "chapters": [["Introduction to the song",0],["Analyzing the chord structure",32],["Playing the song in G",171],["Explaining major third chords",273],["Transposing to key of C",342],["Conclusion and wrap up",571]],
+ "tutorKey": "G",
+ "chordsSaid": [
+  {"t":8,"text":"the original key is G, then I also play C"},
+  {"t":16,"text":"the intro starts on a six five four"},
+  {"t":25,"text":"this is chord six of G ... and chord five"},
+  {"t":126,"text":"six, chord four, then one"},
+  {"t":157,"text":"so six four one"},
+  {"t":201,"text":"five six seven one"},
+  {"t":224,"text":"you could play an add nine on the four"},
+  {"t":281,"text":"you do three but not a minor, a major"},
+  {"t":319,"text":"chord 2, 3, 6 are always minor but sometimes the three is major"},
+  {"t":350,"text":"transposing to C: intro is six five four"},
+  {"t":389,"text":"six four one"},
+  {"t":402,"text":"then you start again six four two one"},
+  {"t":520,"text":"three played as a major"}
+ ],
+ "sectionChords": {"Intro": "6m 5 4", "Verse": "6m 4 1", "Later part": "6m 4 2m 1", "Chorus/refrain turnaround": "5 6m 7 1"},
+ "loopChords": "6m 4 1",
+ "confidence": "partly",
+ "notes": "Key G (original), then repeated in C. Intro is 6 5 4; main loop 6 4 1 then 6 4 2 1; 3 is played as a MAJOR (3 not 3m) in one part (about 4:41 to 5:30), and add9 on the 4. 'five six seven one' at 3:21 is a run-up. Chapter titles are auto-generated. No section names spoken. Qualities of 6 assumed minor (tutor says 6, 2, 3 are normally minor).",
+ "boxSamples": [
+  {"t":170,"name":"C","number":"4"},
+  {"t":315,"name":"B","number":"3 major (B in G)"}
+ ]
+}

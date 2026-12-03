@@ -1,0 +1,29 @@
+{
+ "slug": "how-excellent-is-your-name",
+ "title": "How Excellent Is Your Name",
+ "videoId": "yNCuwxT9OyQ",
+ "chapters": [["Introduction",0],["Course and support info",89],["Song tutorial",92],["Conclusion",394]],
+ "tutorKey": "C",
+ "chordsSaid": [
+  {"t":29,"text":"in a key of c"},
+  {"t":92,"text":"we're starting with a chord four"},
+  {"t":119,"text":"to a chord five then you do two"},
+  {"t":130,"text":"you start chord four, chord five"},
+  {"t":139,"text":"then you do a chord two"},
+  {"t":168,"text":"that's a chord two, so from four to two"},
+  {"t":176,"text":"then you do a five six"},
+  {"t":184,"text":"now instead of the five you can do a three"},
+  {"t":253,"text":"chord two ... five for three"},
+  {"t":261,"text":"the last part you do a seven to a one"},
+  {"t":280,"text":"six, then a seven, two, one"}
+ ],
+ "sectionChords": {"Opening": "4 5 2m", "Next": "4 2m 5 6m (or 3 instead of 5)", "Ending": "6m 7 2m 1"},
+ "loopChords": "4 5 2m",
+ "confidence": "partly",
+ "notes": "Key C stated at 0:29. Starts on chord 4 then 5 then 2; from 4 to 2 then 5 6; option to play 3 instead of the 5; last part 7 to 1 (6 7 2 1). Short video (about 7 min). Chapter list is auto-generated and the 'Course and support info' chapter is only boilerplate; the song part starts at 1:32. Chord qualities not spoken. Section names not stated.",
+ "boxSamples": [
+  {"t":100,"name":"G","number":"5"},
+  {"t":170,"name":"D min 7","number":"2m7"},
+  {"t":262,"name":"C Major 3rd","number":"1 (partial, third only)"}
+ ]
+}
