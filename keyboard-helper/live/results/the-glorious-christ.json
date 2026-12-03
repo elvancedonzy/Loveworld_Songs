@@ -1,0 +1,21 @@
+{
+ "slug": "the-glorious-christ",
+ "title": "The Glorious Christ",
+ "songFile": "songs/T/The Glorious Christ.txt",
+ "videoId": "Ybp9fUnWpSo",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": "Bm",
+ "corr": 0.78,
+ "windows": [
+  "D 0.78",
+  "D 0.79",
+  "D 0.70",
+  "D 0.74"
+ ],
+ "loop": "6m 1 4 x4; 1 4 6m x3; 2m 6m 1 x3",
+ "seq": "5 1 4 6m 5 1 4 2m 6m 1 4 6m 4 2m 5 4 1 6m 4 5 2m 6m 1 4 5 1 5 2m 1 4 1 4 3m 1 4 1 4 5 2m 6m 1 4 5 6m 1 4 6m 4 5 4 1 3m 4 2m 4 5 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "all windows agree on D; Bm possible"
+}

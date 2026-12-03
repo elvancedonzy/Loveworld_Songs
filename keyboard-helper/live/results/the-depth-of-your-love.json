@@ -1,0 +1,21 @@
+{
+ "slug": "the-depth-of-your-love",
+ "title": "The Depth Of Your Love",
+ "songFile": "songs/T/The Depth Of Your Love.txt",
+ "videoId": "DCN0GjGGros",
+ "status": "ok",
+ "key": "C",
+ "minorFrom": "Am",
+ "corr": 0.7,
+ "windows": [
+  "C 0.64",
+  "G 0.54",
+  "C 0.76",
+  "C 0.66"
+ ],
+ "loop": "3m 4 6m x3; 4 5 3m x2; 5 3m 6m x2",
+ "seq": "3m 4 6m 3m 4 3m 2m 4 5 3m 6m 3m 5 3m 6m 4 1 3m 4 2m 3m 4 6m 4 5 1 4 5 3m 1 3m 5 1 3m 6m 5 4 1 6m 5 6m 1 3m 5 4 3m 5 6m 4 2m 3m 4 5 1 5 4 3m 5 1 5 3m 4 6m",
+ "secs": 180,
+ "confidence": "low",
+ "note": "3 of 4 windows C; Am possible (6m/3m heavy) key uncertain"
+}

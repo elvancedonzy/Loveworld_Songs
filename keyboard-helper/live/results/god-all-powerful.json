@@ -1,0 +1,21 @@
+{
+ "slug": "god-all-powerful",
+ "title": "God All-Powerful",
+ "songFile": "songs/G/God All-Powerful.txt",
+ "videoId": "7ZDpofrhgc8",
+ "status": "ok",
+ "key": "C#",
+ "minorFrom": "A#m",
+ "corr": 0.7,
+ "windows": [
+  "C# 0.62",
+  "C# 0.74",
+  "F# 0.73",
+  "F# 0.73"
+ ],
+ "loop": "4 1 4 x7; 1 4 1 x5; 6m 4 1 x5",
+ "seq": "5 4 6m 5 1 4 1 4 1 4 6m 4 1 4 1 4 6m 5 2m 4 1 4 1 6m 4 1 6m 4 1 6m 4 1 6m 1 4 5 1 5 4 1 6m 4 1 4 1 4 2m 1 4 2m 4 1 2m 4 6m 2m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "windows split C#/F# 2-2; 4-heavy so F# is possible"
+}

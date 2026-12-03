@@ -1,0 +1,21 @@
+{
+ "slug": "what-you-say-is-final",
+ "title": "What You Say Is Final",
+ "songFile": "songs/W/What You Say Is Final.txt",
+ "videoId": "Wt0r8dHvjfQ",
+ "status": "ok",
+ "key": "B",
+ "minorFrom": "G#m",
+ "corr": 0.72,
+ "windows": [
+  "E 0.80",
+  "B 0.74",
+  "F# 0.67",
+  "B 0.77"
+ ],
+ "loop": "2m 1 2m x4; 1 2m 1 x4; 2m 5 4 x4",
+ "seq": "6m 2m 1 2m 1 6m 1 4 2m 5 4 1 2m 5 4 6m 1 2m 5 4 5 6m 4 5 2m 6m 1 2m 5 1 2m 1 2m 3m 2m 1 5 4 1 2m 1 2m 1 5 2m 1 5 4 5 2m 1 2m 5 1 5 1 2m 6m 5 6m 2m 5 4 1 6m 4 2m 4 6m 2m 1 3m 6m 1 6m 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "windows split B/E/F#; 2m heavy so E or relative modes possible"
+}

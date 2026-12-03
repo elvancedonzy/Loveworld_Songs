@@ -1,0 +1,21 @@
+{
+ "slug": "the-pride-of-all-ages",
+ "title": "The Pride Of All Ages",
+ "songFile": "songs/T/The Pride Of All Ages.txt",
+ "videoId": "TwGv0aUz448",
+ "status": "ok",
+ "key": "A#",
+ "minorFrom": null,
+ "corr": 0.81,
+ "windows": [
+  "A# 0.66",
+  "A# 0.87",
+  "A# 0.80",
+  "A# 0.82"
+ ],
+ "loop": "5 4 1 x3; 1 5 1 x3; 1 2m 6m x2",
+ "seq": "1 3m 1 5 6m 5 6m 3m 1 2m 6m 4 2m 1 5 4 1 2m 1 4 5 1 5 1 4 5 4 1 6m 4 2m 1 5 1 5 1 6m 1 2m 5 1 6m 5 3m 6m 4 6m 5 4 1 2m 6m 5 1 4 1 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": "all windows agree on A#"
+}

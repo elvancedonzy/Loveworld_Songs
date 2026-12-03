@@ -1,0 +1,20 @@
+{
+  "title": "The Pride Of All Ages",
+  "file": "songs/T/The Pride Of All Ages.txt",
+  "key": "A#",
+  "keyNote": "all windows agree on A#",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (TwGv0aUz448), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "5 4 1",
+      "1 5 1",
+      "1 2m 6m"
+    ],
+    "seq": "1 3m 1 5 6m 5 6m 3m 1 2m 6m 4 2m 1 5 4 1 2m 1 4 5 1 5 1 4 5 4 1 6m 4 2m 1 5 1 5 1 6m 1 2m 5 1 6m 5 3m 6m 4 6m 5 4 1 2m 6m 5 1 4 1 4"
+  },
+  "progressions": {
+    "*": "5 4 1"
+  }
+}

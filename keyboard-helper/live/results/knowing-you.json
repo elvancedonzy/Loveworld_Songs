@@ -1,0 +1,21 @@
+{
+ "slug": "knowing-you",
+ "title": "Knowing You",
+ "songFile": "songs/K/Knowing You.txt",
+ "videoId": "t_tnD2NCPkQ",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.78,
+ "windows": [
+  "D# 0.78",
+  "D# 0.73",
+  "D# 0.70",
+  "A# 0.71"
+ ],
+ "loop": "1 5 1 x3; 1 3m 1 x3; 1 4 1 x3",
+ "seq": "4 3m 5 1 5 1 2m 1 3m 1 6m 1 5 1 3m 2m 1 5 2m 1 4 5 1 4 1 4 3m 1 3m 1 4 1 3m 4 1 4 1 3m 4 5 1 3m 1 5 1 5 6m 1 6m 1",
+ "secs": 180,
+ "confidence": "low",
+ "note": "3 of 4 windows D# key uncertain"
+}
