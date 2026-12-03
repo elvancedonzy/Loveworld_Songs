@@ -1,0 +1,20 @@
+{
+  "title": "Lord Of Host",
+  "file": "songs/L/Lord Of Host.txt",
+  "key": "C",
+  "keyNote": "Reader v3 (choir), 180 s listened (30-210 s). Key is an estimate, low confidence; top candidates C, G. Loops are a draft (draft+: repeat period found).",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (jjC0Mk3zWo4), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "2m 5 2m",
+      "6m 2m 5",
+      "2m 5 2m 5"
+    ],
+    "seq": "2m 5 2m 5 1 2m 5 2m 5 1 6m 2m 5 2m 5 1 2m 5 2m 5 4 6m 2m 5 2m 5 4 2m 5 6m 2m 5 4 6m 2m 6m 4 5 6m 2m b7 2m 6m 4 2m 5 2m b7 2m 6m 2m 5 4 2m b7 6m 2m 5 2m b7 4 6m 2m 5 2m 4"
+  },
+  "progressions": {
+    "*": "2m 5 2m"
+  }
+}
