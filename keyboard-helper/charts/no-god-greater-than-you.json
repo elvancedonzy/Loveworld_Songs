@@ -2,19 +2,17 @@
   "title": "No God Greater Than You",
   "file": "songs/N/No God Greater Than You.txt",
   "key": "G",
-  "keyNote": "",
-  "confidence": "medium",
-  "source": "Measured from the Loveworld Singers live recording on YouTube (52UP1OMaTZk), 180 seconds listened to, 2026-12",
-  "generated": true,
-  "heard": {
-    "loops": [
-      "5 4 1",
-      "1 5 4",
-      "4 1 4"
-    ],
-    "seq": "3m 1 5 2m 5 1 4 5 4 1 5 4 1 5 6m 1 5 1 6m 3m 1 5 2m 1 5 4 1 4 1 4 2m 4 1 4 1 4 1 5 6m 4 1 6m 1 5 4 5 1 5 3m 1 6m 1 5 4 1 6m"
+  "keyNote": "The tutor plays this in G; the recording key shown may differ. Pick the key the singer is using. His intro is 1 5 4 3m 2m 1 5 and a chorus-like part is 4 6m 5 then 4 5 6m, but the section names are not clear in the video.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "1c1vPvvenKU",
+    "key": "G",
+    "stated": false
   },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video 1c1vPvvenKU), 2026-12; not yet checked against the recording by ear",
   "progressions": {
-    "*": "5 4 1"
+    "*": "2m 6m 1 5"
   }
 }

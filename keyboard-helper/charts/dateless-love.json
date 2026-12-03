@@ -2,19 +2,17 @@
   "title": "Dateless Love",
   "file": "songs/D/Dateless Love.txt",
   "key": "A",
-  "keyNote": "windows split A/E 2-2; E possible",
-  "confidence": "medium",
-  "source": "Measured from the Loveworld Singers live recording on YouTube (EQpBfQXHTWQ), 180 seconds listened to, 2026-12",
-  "generated": true,
-  "heard": {
-    "loops": [
-      "5 1 6m",
-      "1 5 1",
-      "5 1 5"
-    ],
-    "seq": "5 1 5 6m 1 2m 5 1 6m 1 5 1 6m 2m 1 4 1 5 1 5 6m 5 1 6m 5 1 2m 5 1 6m 1 2m 5 1 5 1 4 5 4 1 5 1 4 1 4 6m 5 6m 3m 1 4 5 4 1 3m 1 5"
+  "keyNote": "The tutor plays this in A; the recording key shown may differ. Pick the key the singer is using. He describes a stepwise descending bass line (1 7 6 5 4 3 2) under the chords; the 1/7 and 1/3 shapes follow his on-screen chord names and the other chords are assumed. Later parts (4 3 2 5, 4 5 6 7 1) are loose and not charted.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "lbikBT8eCro",
+    "key": "A",
+    "stated": false
   },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video lbikBT8eCro), 2026-12; not yet checked against the recording by ear",
   "progressions": {
-    "*": "5 1 6m"
+    "*": "1 1/7 6m 5 4 1/3 2m 5"
   }
 }

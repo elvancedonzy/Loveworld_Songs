@@ -2,19 +2,17 @@
   "title": "Resounding Praise",
   "file": "songs/R/Resounding Praise.txt",
   "key": "A",
-  "keyNote": "windows disagree (D, G#, A, A): possible key change; later windows say A",
-  "confidence": "medium",
-  "source": "Measured from the Loveworld Singers live recording on YouTube (WvK1MFD4H18), 180 seconds listened to, 2026-12",
-  "generated": true,
-  "heard": {
-    "loops": [
-      "4 1 4 (x7)",
-      "1 4 1 (x7)",
-      "3m 5 3m (x6)"
-    ],
-    "seq": "1 4 2m 5 6m 4 2m 4 1 4 1 5 6m 4 5 3m 5 3m 5 3m 2m 3m 5 3m 5 3m 5 3m 5 3m 1 4 5 1 5 1 4 1 4 5 1 4 1 4 1 4 1 4 1 4 1 4"
+  "keyNote": "The tutor plays this in F; the recording key shown may differ. Pick the key the singer is using. He plays F, then F#, then G with the same pattern, so the song rises a semitone twice. His 6m 2m 5 1 4 loop is the clearest; 1 2 3 6 4 5 also appears.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "UH1JR1Wvhzs",
+    "key": "F",
+    "stated": false
   },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video UH1JR1Wvhzs), 2026-12; not yet checked against the recording by ear",
   "progressions": {
-    "*": "4 1 4 (x7)"
+    "*": "6m 2m 5 1 4"
   }
 }

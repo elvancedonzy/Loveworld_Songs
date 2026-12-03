@@ -1,0 +1,18 @@
+{
+  "title": "Mighty Is Our King",
+  "file": "songs/M/Mighty Is Our King.txt",
+  "key": "C",
+  "keyNote": "The tutor plays this in C; no recording key was measured, so check by ear and pick the key the singer is using. He says this one progression is used for every part of the song.",
+  "confidence": "medium",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "T8LnZYjZLeg",
+    "key": "C",
+    "stated": true
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video T8LnZYjZLeg), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "*": "6m 4 1 5"
+  }
+}

@@ -2,19 +2,19 @@
   "title": "In Your Image",
   "file": "songs/I/In Your Image.txt",
   "key": "D",
-  "keyNote": "4 is the home chord: could be A (with 4 as D)",
-  "confidence": "high",
-  "source": "Measured from the Loveworld Singers live recording on YouTube (hSsqyJJmkA0), 180 seconds listened to, 2026-12",
-  "generated": true,
-  "heard": {
-    "loops": [
-      "4 1 4",
-      "1 4 1",
-      "4 1 4 1"
-    ],
-    "seq": "4 1 4 1 4 2m 4 1 4 6m 4 1 4 5 4 6m 4 2m 4 1 4 1 4 1 4 6m 1 4 1 6m 1 5 1 6m 4 2m 6m 4 6m 4 1 4 1 4 5 4 1 2m 6m 4 6m 1 5 4"
+  "keyNote": "The tutor plays this in G; the recording key shown may differ. Pick the key the singer is using. G is a fifth above the recording reading of D, so the recording may really be in G. His bridge-like part continues 1 2m 3m 4 6m then 6 7 1 (unclear 7), not charted.",
+  "confidence": "medium",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "Cv1fbloz5wk",
+    "key": "G",
+    "stated": true
   },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video Cv1fbloz5wk), 2026-12; not yet checked against the recording by ear",
   "progressions": {
-    "*": "4 1 4"
+    "VERSE": "1 2m 6m 4 5 1",
+    "CHORUS": "5 4 1 6m 2m 5 5 4 1 5 6m 5",
+    "BRIDGE": "1 2m 1/3 4 6m"
   }
 }

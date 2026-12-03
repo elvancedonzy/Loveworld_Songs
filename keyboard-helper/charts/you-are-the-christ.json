@@ -2,19 +2,17 @@
   "title": "You Are The Christ",
   "file": "songs/Y/You Are The Christ.txt",
   "key": "B",
-  "keyNote": "used alternate video MM9xonmwlro (primary stuck on ad)",
-  "confidence": "medium",
-  "source": "Measured from the Loveworld Singers live recording on YouTube (MM9xonmwlro), 180 seconds listened to, 2026-12",
-  "generated": true,
-  "heard": {
-    "loops": [
-      "6m 1 5",
-      "1 5 1",
-      "2m 6m 1"
-    ],
-    "seq": "4 6m 3m 1 6m 1 6m 5 1 5 1 6m 4 1 3m 1 2m 6m 1 5 2m 1 3m 6m 1 5 1 6m 3m 2m 6m 1 5 2m 1 3m 6m 1 5 4 6m 4 3m 1 6m 5 3m 5 6m 1 6m 1 5 1 4 3m 6m 1 4 3m 6m 3m 2m 6m 1"
+  "keyNote": "The tutor plays this in B; the recording key shown may differ. Pick the key the singer is using. This is his intro; the 3 is played major. Later he moves around 4 1 6 and 6 5 4 1 without clear sections, and plays a major 6 in one part.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "5STnMBgzBeI",
+    "key": "B",
+    "stated": false
   },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video 5STnMBgzBeI), 2026-12; not yet checked against the recording by ear",
   "progressions": {
-    "*": "6m 1 5"
+    "*": "6m 2m 5 4 3"
   }
 }

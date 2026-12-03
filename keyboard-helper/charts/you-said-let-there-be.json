@@ -2,19 +2,18 @@
   "title": "You Said, Let There Be",
   "file": "songs/Y/You Said, Let There Be.txt",
   "key": "F#",
-  "keyNote": "minor-leaning, D#m possible key uncertain",
+  "keyNote": "The tutor plays this in F#; the recording key shown may differ. Pick the key the singer is using. He plays the 3 major in the intro and says major or minor both work. He also ends phrases with 4 5 6m or 2m 3 6m.",
   "confidence": "low",
-  "source": "Measured from the Loveworld Singers live recording on YouTube (IY7BfmckRmw), 180 seconds listened to, 2026-12",
-  "generated": true,
-  "heard": {
-    "loops": [
-      "3m 5 6m",
-      "5 6m 3m",
-      "4 3m 5"
-    ],
-    "seq": "6m 4 3m 6m 3m 5 6m 3m 2m 4 6m 5 2m 1 4 5 3m 2m 3m 6m 5 4 2m 3m 6m 3m 6m 4 5 6m 3m 5 3m 1 4 1 6m 5 4 3m 5 6m 4 1 5 4 3m 5 4 1 4 6m 4 1 5 1 4 1 5 4 1 4 6m 4 1 4 3m 5 4 5 1 3m 5 6m 3m 2m"
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "UWndzv1t_Ak",
+    "key": "F#",
+    "stated": false
   },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video UWndzv1t_Ak), 2026-12; not yet checked against the recording by ear",
   "progressions": {
-    "*": "3m 5 6m"
+    "*": "6m 5 4 2m 3",
+    "CHORUS": "6m 5 4 2m 3 6m"
   }
 }

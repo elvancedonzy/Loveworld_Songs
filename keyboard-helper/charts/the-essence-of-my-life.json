@@ -1,0 +1,18 @@
+{
+  "title": "The Essence of My Life",
+  "file": "songs/T/The Essence of My Life.txt",
+  "key": "A#",
+  "keyNote": "The tutor plays this in Bb; no recording key was measured, so check by ear and pick the key the singer is using. He plays in Bb (A#) and also shows C. His latter part is 5/1, a diminished chord, 6m 5 4, but the diminished chord is not named, so it is not charted.",
+  "confidence": "medium",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "XGedUigJ8B8",
+    "key": "Bb",
+    "stated": true
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video XGedUigJ8B8), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "*": "1 5 6m 4"
+  }
+}

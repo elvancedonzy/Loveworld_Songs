@@ -2,19 +2,17 @@
   "title": "How Excellent Is Your Name",
   "file": "songs/H/How Excellent Is Your Name.txt",
   "key": "C#",
-  "keyNote": "minor-leaning, A#m possible",
-  "confidence": "high",
-  "source": "Measured from the Loveworld Singers live recording on YouTube (N3rA552fCN8), 180 seconds listened to, 2026-12",
-  "generated": true,
-  "heard": {
-    "loops": [
-      "1 6m 3m",
-      "5 6m 1",
-      "5 1 6m"
-    ],
-    "seq": "6m 5 1 6m 1 6m 3m 5 6m 1 6m 3m 5 6m 1 3m 5 4 2m 6m 4 1 2m 4 1 6m 3m 5 1 6m 2m 3m 5 6m 4 1 5 1 4 5 6m 1 5 2m 4 1 2m 1 6m 3m 4 6m 1 6m 5 6m 1 5 4 5 1 6m 1 3m 5 4 2m 6m"
+  "keyNote": "The tutor plays this in C; the recording key shown may differ. Pick the key the singer is using. He also plays 4 2m 5 6m (or a 3 in place of the 5) and ends 6m 7 2m 1, but does not name sections.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "yNCuwxT9OyQ",
+    "key": "C",
+    "stated": false
   },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video yNCuwxT9OyQ), 2026-12; not yet checked against the recording by ear",
   "progressions": {
-    "*": "1 6m 3m"
+    "*": "4 5 2m"
   }
 }

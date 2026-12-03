@@ -1,0 +1,20 @@
+{
+  "title": "Eternity Is Set In My Heart",
+  "file": "songs/E/Eternity Is Set In My Heart.txt",
+  "key": "G",
+  "keyNote": "The tutor plays this in G; no recording key was measured, so check by ear and pick the key the singer is using. He mentions a modulation near the end without explaining it, and a short tag (4 3 4 2 b2) that is unclear, so neither is charted.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "aj6RpQnL61s",
+    "key": "G",
+    "stated": false
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video aj6RpQnL61s), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "VERSE": "1 3m 6m 2m 5 1 6m 1",
+    "CHORUS": "4 5sus4 5 3m 6m 2m 5 1 6m 2m 5 1 6m 2m 5 1 6m",
+    "*": "6m 2m 5 1"
+  }
+}

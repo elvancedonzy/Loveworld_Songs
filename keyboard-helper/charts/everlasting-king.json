@@ -1,0 +1,19 @@
+{
+  "title": "Everlasting King",
+  "file": "songs/E/Everlasting King.txt",
+  "key": "G#",
+  "keyNote": "The tutor plays this in a key he does not state; no recording key was measured, so check by ear and pick the key the singer is using. He never says the key; G# (Ab) is read from the chord names on his screen. His chorus and ending movements (6m 2m 3m 5 and 3m 2m 4 6m 5) have gaps, so they are not charted.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "LizcOtx9o7E",
+    "key": null,
+    "stated": false
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video LizcOtx9o7E), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "INTRO": "1 4 1 4",
+    "VERSE": "1 4 6m 3m 4 6m 3m 4 6m"
+  }
+}

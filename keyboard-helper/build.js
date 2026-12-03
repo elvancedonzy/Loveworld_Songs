@@ -33,6 +33,7 @@ for (const f of charts) {
   const conf = c.confidence || 'unchecked';
   if (!CONFIDENCE.includes(conf)) problems.push(f + ': unknown confidence "' + c.confidence + '" (use ' + CONFIDENCE.join(', ') + ')');
   if (titles[c.title]) problems.push(f + ': duplicate title "' + c.title + '" (also in ' + titles[c.title] + ')'); else titles[c.title] = f;
+  if (c.tutor != null && (typeof c.tutor !== 'object' || Array.isArray(c.tutor) || !c.tutor.videoId)) problems.push(f + ': tutor must be an object with a videoId');
   const prog = c.progressions || {};
   for (const [label, text] of Object.entries(prog)) {
     for (const t of String(text).split(/\s+/).filter(Boolean)) {
@@ -47,7 +48,7 @@ for (const f of charts) {
   const unmatched = Object.keys(prog).filter(k => k !== '*' && !sections.some(s => s.label === k || baseLabel(s.label) === k));
   if (unmatched.length) problems.push(f + ': chart labels with no section in the lyrics: ' + unmatched.join(', '));
   songs.push({
-    title: c.title, key: c.key, keyNote: c.keyNote || '', confidence: conf, earChecked: c.earChecked === true, source: c.source || '', heard: c.heard || null,
+    title: c.title, key: c.key, keyNote: c.keyNote || '', confidence: conf, earChecked: c.earChecked === true, tutor: c.tutor || null, source: c.source || '', heard: c.heard || null,
     sections
   });
 }
