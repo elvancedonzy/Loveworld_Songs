@@ -1,0 +1,20 @@
+{
+  "title": "How Great You Are",
+  "file": "songs/H/How Great You Are.txt",
+  "key": "G#",
+  "keyNote": "Reader v3 (choir), 180 s listened (30-210 s). Key is an estimate, low confidence; top candidates G#, D#. Loops are a draft (draft+: repeat period found).",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (zhoasP0wWNM), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 2m 6m",
+      "6m 5 4",
+      "4 1 6m"
+    ],
+    "seq": "1 2m 6m 4 5 2m 1 2m 6m 1 2m 6m 1 2m 6m 5 4 1 6m 5 2m 1 6m 5 2m 5 1 6m 5 4 5 1 6m 5 4 1 6m 4 1 6m 4 1 6m 4 1 2m 6m 5 4 1"
+  },
+  "progressions": {
+    "*": "1 2m 6m"
+  }
+}
