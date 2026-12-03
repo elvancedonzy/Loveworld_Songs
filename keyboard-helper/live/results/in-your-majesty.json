@@ -1,0 +1,21 @@
+{
+ "slug": "in-your-majesty",
+ "title": "In Your Majesty",
+ "songFile": "songs/I/In Your Majesty.txt",
+ "videoId": "STHXgEQBXx8",
+ "status": "ok",
+ "key": "G#",
+ "minorFrom": null,
+ "corr": 0.74,
+ "windows": [
+  "G# 0.75",
+  "G# 0.72",
+  "G# 0.57",
+  "G# 0.82"
+ ],
+ "loop": "5 1 5 x6; 1 5 4 x5; 4 1 4 x5",
+ "seq": "4 1 5 1 5 4 2m 5 1 4 1 4 1 4 5 1 5 1 4 1 5 4 5 1 5 4 5 4 5 4 1 4 5 1 4 5 1 5 4 1 5 1 5 1 5 6m 5 4 1 5 4 1 4 6m 5 4 1 4 5 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "all windows agree on G#; capture began after stacked ads"
+}

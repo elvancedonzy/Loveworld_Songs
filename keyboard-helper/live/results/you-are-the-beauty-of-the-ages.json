@@ -1,0 +1,21 @@
+{
+ "slug": "you-are-the-beauty-of-the-ages",
+ "title": "You Are the Beauty of the Ages",
+ "songFile": "songs/Y/You Are the Beauty of the Ages.txt",
+ "videoId": "okyAABWPr-E",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.71,
+ "windows": [
+  "G 0.76",
+  "G 0.51",
+  "C 0.60",
+  "G 0.64"
+ ],
+ "loop": "1 4 1 x6; 4 1 4 x5; 1 5 1 x4",
+ "seq": "4 2m 1 4 6m 2m 1 5 1 4 1 4 6m 4 1 4 1 5 2m 5 1 5 1 5 1 5 6m 4 2m 1 4 1 4 1 6m 1 2m 4 1 4 2m 1 4 1 4 6m 5 2m 5 1 4 2m 5 1 5 1 4 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "fuzzy title match; verify 3 of 4 windows G"
+}

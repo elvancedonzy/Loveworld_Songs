@@ -1,0 +1,20 @@
+{
+  "title": "Oh How Marvelous",
+  "file": "songs/O/Oh How Marvelous.txt",
+  "key": "D",
+  "keyNote": "I-IV vamp, 3 of 4 windows D; G possible",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (OOXgTIMI4iw), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 4 1",
+      "4 1 4",
+      "4 1 4 1"
+    ],
+    "seq": "4 1 2m 1 4 3m 4 3m 6m 2m 5 1 4 1 4 5 1 4 1 4 1 4 1 4 1 4 1 4 1 4 1 4 1 4 1 4 1 4 1 4 1 2m 4 1 6m 4 1 4 2m 1 6m 4 1 2m 4 1 4 1 2m 4 1 4 1 6m 2m 4"
+  },
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

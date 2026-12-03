@@ -1,0 +1,21 @@
+{
+ "slug": "strength-and-shield",
+ "title": "Strength And Shield",
+ "songFile": "songs/S/Strength And Shield.txt",
+ "videoId": "IQhXpywz1o4",
+ "status": "ok",
+ "key": "A#",
+ "minorFrom": "Gm",
+ "corr": 0.76,
+ "windows": [
+  "A# 0.69",
+  "A# 0.73",
+  "A# 0.83",
+  "A# 0.60"
+ ],
+ "loop": "1 4 1 x5; 4 1 4 x4; 2m 4 1 x3",
+ "seq": "5 4 6m 5 1 5 4 2m 6m 1 6m 4 2m 6m 1 3m 4 5 1 5 1 4 1 4 2m 4 1 2m 4 1 4 1 3m 6m 4 1 4 1 6m 5 1 4 1 5 4 5 4 1 5 6m 4 5 1 6m 4 6m 2m 4 1 4 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "fuzzy title match; verify all windows agree on A#; Gm possible"
+}

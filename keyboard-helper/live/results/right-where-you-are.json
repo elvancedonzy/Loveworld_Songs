@@ -1,0 +1,21 @@
+{
+ "slug": "right-where-you-are",
+ "title": "Right Where You Are",
+ "songFile": "songs/R/Right Where You Are.txt",
+ "videoId": "0am1l8E91RQ",
+ "status": "ok",
+ "key": "C",
+ "minorFrom": "Am",
+ "corr": 0.73,
+ "windows": [
+  "C 0.82",
+  "C 0.70",
+  "C 0.56",
+  "C 0.78"
+ ],
+ "loop": "5 1 5 x4; 1 5 6m x3; 5 6m 5 x3",
+ "seq": "4 5 6m 1 5 6m 5 3m 4 6m 4 6m 5 1 6m 1 6m 5 6m 2m 6m 1 4 3m 4 5 3m 1 5 1 5 6m 5 6m 2m 6m 4 2m 5 1 6m 4 3m 5 1 5 1 6m 1 4 6m 1 5 6m 5 4 3m 6m 1 6m 5 1 5 1 5",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "all windows agree on C; 6m dominant so Am likely"
+}

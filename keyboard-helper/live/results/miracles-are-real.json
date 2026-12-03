@@ -1,0 +1,21 @@
+{
+ "slug": "miracles-are-real",
+ "title": "Miracles Are Real",
+ "songFile": "songs/M/Miracles Are Real.txt",
+ "videoId": "UP0miEYnUyU",
+ "status": "ok",
+ "key": "A",
+ "minorFrom": "F#m",
+ "corr": 0.79,
+ "windows": [
+  "A 0.70",
+  "A 0.79",
+  "A 0.78",
+  "A 0.80"
+ ],
+ "loop": "1 4 1 x6; 4 1 4 x6; 1 4 1 4 x5",
+ "seq": "5 4 5 1 4 1 5 4 1 6m 5 4 2m 4 1 2m 4 2m 1 6m 2m 1 4 1 4 1 4 6m 5 4 2m 1 2m 1 4 1 4 6m 4 6m 5 4 2m 3m 4 1 4 1 4 1 4 5 4 1 2m 4 5 1 6m 5",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "all windows agree on A"
+}

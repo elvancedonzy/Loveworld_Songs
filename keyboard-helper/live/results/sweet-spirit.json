@@ -1,0 +1,21 @@
+{
+ "slug": "sweet-spirit",
+ "title": "Sweet Spirit",
+ "songFile": "songs/S/Sweet Spirit.txt",
+ "videoId": "x-e0I9x9xVg",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.84,
+ "windows": [
+  "D# 0.66",
+  "D# 0.81",
+  "D# 0.78",
+  "D# 0.84"
+ ],
+ "loop": "1 4 1 x8; 1 5 1 x5; 4 1 4 x5",
+ "seq": "4 2m 1 5 1 4 1 4 1 5 1 4 1 5 1 2m 6m 1 4 1 2m 1 4 1 4 1 4 1 4 5 4 1 4 1 5 1 5 1 2m 6m 5 1 5",
+ "secs": 180,
+ "confidence": "high",
+ "note": "all windows agree on D#"
+}
