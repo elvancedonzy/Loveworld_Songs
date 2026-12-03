@@ -475,10 +475,10 @@
 
   function drawChart() {
     var t = $('chart'); t.textContent = '';
-    var h = el('tr'); ['Singer’s key', 'Finger in', 'Transpose'].forEach(function (x) { h.appendChild(el('th', '', x)); }); t.appendChild(h);
+    var h = el('tr'); ['Singer’s key', 'Finger in', 'Transpose', 'NP-12: METRONOME +'].forEach(function (x) { h.appendChild(el('th', '', x)); }); t.appendChild(h);
     KEYS.forEach(function (k) {
       var p = KH.plan(k[0]), r = el('tr');
-      [k[1], p.play, signed(p.transpose)].forEach(function (x) { r.appendChild(el('td', '', x)); }); t.appendChild(r);
+      [k[1], p.play, signed(p.transpose), np12Key(p.transpose)].forEach(function (x) { r.appendChild(el('td', '', x)); }); t.appendChild(r);
     });
   }
 
