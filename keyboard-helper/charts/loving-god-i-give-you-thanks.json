@@ -1,0 +1,20 @@
+{
+  "title": "Loving God, I Give You Thanks",
+  "file": "songs/L/Loving God, I Give You Thanks.txt",
+  "key": "B",
+  "keyNote": "Reader v3 (choir), 180 s listened (30-210 s). Key is an estimate, low confidence; top candidates B, E. Loops are a draft (draft+: repeat period found).",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (bsBcwd_vDTI), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "4 1 6m",
+      "1 6m 1",
+      "4 1 6m 1"
+    ],
+    "seq": "3m 1 4 1 6m 2m 4 1 4 1 6m 1 4 1 4 1 6m 1 2m 4 1 6m 1 4 1 6m 1 2m 4 1 6m 1 4 6m 4 1 6m 1 4 2m 6m 1 6m 4 5 6m 1 5 6m 4 1 6m 1 6m 1 b7 4 1 6m 1 6m 3m 5 6m 4 2m 6m"
+  },
+  "progressions": {
+    "*": "4 1 6m"
+  }
+}

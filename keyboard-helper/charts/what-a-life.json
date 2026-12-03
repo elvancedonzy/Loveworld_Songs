@@ -1,0 +1,20 @@
+{
+  "title": "What A Life",
+  "file": "songs/W/What A Life.txt",
+  "key": "F#",
+  "keyNote": "Reader v3 (choir), 180 s listened (30-210 s). Key is an estimate, low confidence; top candidates F#, B. Loops are a draft. Thin or unclear audio (mean confidence 0.45): key is very low confidence.",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (Tom6pDSNZGQ), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 3m 2m",
+      "3m 2m 3m",
+      "3m 2m 1"
+    ],
+    "seq": "1 2m 4 b7 5 2m 4 5 3m 2m 1 3m 2m 1 4 1 5 3m 2m 3m 5 b7 4 2m 4 1 3m 4 3m 1 3m 2m 3m 1 3m 2m 6m 1 2m 1 2m 1 4 1 4 2m 4 2m 3m 6m 5 1 6m 4 1 3m 4 1 3m 2m 6m 5 2m 4 5 3m 6m 1 b7 5 2m 1 5 4 2m 3m 2m 1 3m 2m 1 3m 2m 3m 2m 3m 6m 2m 1 2m 1 3m"
+  },
+  "progressions": {
+    "*": "1 3m 2m"
+  }
+}
