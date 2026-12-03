@@ -1,0 +1,20 @@
+{
+  "title": "Beyond the Heavens and the Earth",
+  "file": "songs/B/Beyond the Heavens and the Earth.txt",
+  "key": "C#",
+  "keyNote": "",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (9bVdwiAkXAE), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 4 1",
+      "4 1 4",
+      "4 1 4 1"
+    ],
+    "seq": "1 4 1 4 1 5 2m 4 6m 1 5 1 5 4 1 4 1 5 1 5 4 1 2m 1 6m 1 4 1 4 1 2m 6m 4 1 6m 5 2m 1 5 4 1 4 1 3m 1 2m 1 5 1 2m 1 4"
+  },
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

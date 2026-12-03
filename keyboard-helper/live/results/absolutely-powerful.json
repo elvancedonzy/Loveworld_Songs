@@ -1,0 +1,21 @@
+{
+ "slug": "absolutely-powerful",
+ "title": "Absolutely Powerful",
+ "songFile": "songs/A/Absolutely Powerful.txt",
+ "videoId": "K-_Np1QwrIY",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.85,
+ "windows": [
+  "D# 0.88",
+  "D# 0.71",
+  "D# 0.84",
+  "D# 0.86"
+ ],
+ "loop": "1 5 1 x6; 5 1 5 x5; 5 1 5 1 x5",
+ "seq": "3m 4 1 3m 1 5 4 1 3m 1 5 1 5 1 5 1 6m 4 5 1 5 1 5 1 4 1 4 5 6m 1 5 6m 2m 5 1 5 1 3m 1 2m",
+ "secs": 180,
+ "confidence": "high",
+ "note": "all windows agree on D#"
+}

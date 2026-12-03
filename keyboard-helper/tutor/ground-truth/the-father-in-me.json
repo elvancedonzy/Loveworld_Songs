@@ -1,0 +1,33 @@
+{
+ "slug": "the-father-in-me",
+ "title": "The Father in Me",
+ "videoId": "EE1HksrYH7c",
+ "chapters": [["Introduction and key setup",0],["Introductory progression",20],["Rhythmic patterns",80],["Main song structure",132],["Modulation and conclusion",276]],
+ "tutorKey": "F#",
+ "chordsSaid": [
+  {"t":8,"text":"key of F sharp and then we're going to modulate"},
+  {"t":16,"text":"the intro ... a one and then move to a four but minor and move to one"},
+  {"t":40,"text":"it starts on a two and then to a five"},
+  {"t":55,"text":"and to a four everywhere. And back to one"},
+  {"t":85,"text":"6 7 1 3 4"},
+  {"t":132,"text":"a one to six, but for the six you are playing a major chord"},
+  {"t":144,"text":"then you move to a two ... a five ... four"},
+  {"t":166,"text":"that's four. Then three, two, and then five"},
+  {"t":197,"text":"five into four and then three 6 2 5"},
+  {"t":231,"text":"That's two. Then five 6 7 1"},
+  {"t":286,"text":"modulation: target the fifth chord of the next key, E flat"},
+  {"t":298,"text":"from F sharp to G sharp the chord five is E flat"}
+ ],
+ "sectionChords": {"Intro": "1 4m 1", "Verse": "1 6 2m 5 4 3m 2m 5", "Verse 2": "5 4 3m 6 2m 5 / 2m 5 6 7 1", "Modulation": "5 of new key (Eb = V of Ab/G#) then same progression up a step"},
+ "loopChords": "6 2m 5 4 3m 2m 5",
+ "confidence": "partly",
+ "notes": "Fuzzy match but clearly the right song (title 'Father In Me'). Tutor key F# then modulates up a whole step to G# (Ab) via Eb as V. 'Six major' = 6 (dominant-style major six, written 6). Box samples read in F#: B add9 = 4add9, Eb 7 = D#7 = 6 (7), 'Ab 2' = 2 (G# interval), Gb Perfect 5th/Octave at 5:20 = F# (1) in original key or Gb. Layout of this video differs: chord box sits at the bottom-right of the facecam. Sometimes box blank.",
+ "boxSamples": [
+  {"t":60,"name":"B add9","number":"4add9"},
+  {"t":100,"name":"B add9","number":"4add9"},
+  {"t":170,"name":"Eb 7","number":"6 (D#7)"},
+  {"t":210,"name":"Ab 2","number":"2"},
+  {"t":240,"name":"Gb Perfect 5th","number":"1 (5th)"},
+  {"t":320,"name":"Gb Octave","number":"1 (or b2 if after modulation)"}
+ ]
+}

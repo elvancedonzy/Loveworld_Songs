@@ -1,0 +1,20 @@
+{
+  "title": "More than Life to me",
+  "file": "songs/M/More than Life to me.txt",
+  "key": "G#",
+  "keyNote": "",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (aO-eOEo2Pn8), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 4 5",
+      "4 5 1",
+      "6m 5 3m"
+    ],
+    "seq": "5 6m 5 3m 5 3m 5 6m 3m 5 3m 6m 5 3m 6m 5 3m 5 3m 6m 3m 1 5 1 5 1 5 4 1 4 5 1 5 4 5 1 4 5 2m 6m 2m 1 4 1 4 5 1 4 5 1 3m 1 2m 4 1 2m 1 4"
+  },
+  "progressions": {
+    "*": "1 4 5"
+  }
+}

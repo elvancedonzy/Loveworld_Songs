@@ -1,0 +1,20 @@
+{
+  "title": "I See the Glory",
+  "file": "songs/I/I See the Glory.txt",
+  "key": "D",
+  "keyNote": "",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (6q0ZOrOSMps), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "5 1 4",
+      "4 5 1",
+      "1 4 5"
+    ],
+    "seq": "4 5 1 4 2m 1 4 1 3m 5 6m 5 1 4 6m 2m 5 2m 5 1 4 5 1 5 3m 1 4 5 3m 1 4 3m 5 6m 1 5 4 5 2m 1 5 1 4 5 1 2m 5 4 1 4 2m 5 3m 1 4"
+  },
+  "progressions": {
+    "*": "5 1 4"
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "we-shall-see-him",
+ "title": "We Shall See Him",
+ "songFile": "songs/W/We Shall See Him.txt",
+ "videoId": "k-qYLY5GksM",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.74,
+ "windows": [
+  "D# 0.68",
+  "D# 0.74",
+  "D# 0.67",
+  "D# 0.79"
+ ],
+ "loop": "4 1 4 x12; 1 4 1 x11; 1 4 1 4 x10",
+ "seq": "1 4 1 4 6m 1 3m 4 1 4 1 4 1 4 6m 1 4 1 4 1 4 1 4 1 4 1 4 1 4 1 5 4 1 4 1 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "I-IV vamp, all windows D#"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "your-dominion-is-for-eternity-2",
+ "title": "Your Dominion is for Eternity",
+ "videoId": "eZ1_NRPDL08",
+ "chapters": [["Introduction to key of E",0],["Intro and verse progressions",33],["Playing verse variations",150],["Chorus and bridge chords",260],["Final arrangement and wrap-up",350]],
+ "tutorKey": "E",
+ "chordsSaid": [
+  {"t":9,"text":"doing it in the key of E"},
+  {"t":40,"text":"the intro on a six and then five 4"},
+  {"t":92,"text":"so it's 654 for the first one"},
+  {"t":102,"text":"I'll play four five and the six major"},
+  {"t":177,"text":"... seven. That's one."},
+  {"t":197,"text":"then move to four, from two to four"},
+  {"t":204,"text":"you can play five here and then one, you can do a 65"},
+  {"t":260,"text":"to five and four"},
+  {"t":268,"text":"six, five, and then back to six"},
+  {"t":274,"text":"you do two then one, then five, then flat 7, then 2, five"},
+  {"t":350,"text":"this one is 5 4 3"}
+ ],
+ "sectionChords": {"Intro": "6 5 4", "Chorus/bridge": "6 5 6 / 2 1 5 b7 2 5"},
+ "loopChords": "6 5 4",
+ "confidence": "partly",
+ "notes": "Key E stated at 0:09. Intro 6 5 4 (6 may be played as MAJOR 6 after the 6 5 4: 'four five and the six major' at 1:42, so 6 5 4 | 4 5 6 major). Chorus/bridge (chapter 4): 5 4, then 6 5 6, then 2 1 5 b7 2 5. Ending '5 4 3'. Qualities (6m vs 6 major) are only partly stated; I write no m since unclear. Chapter names are auto-generated. About 1:50 to 2:57 not captured (mostly playing).",
+ "boxSamples": [
+  {"t":60,"name":"A","number":"4"},
+  {"t":285,"name":"D","number":"b7"}
+ ]
+}

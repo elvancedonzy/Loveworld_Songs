@@ -1,0 +1,21 @@
+{
+ "slug": "ultimate-life",
+ "title": "Ultimate Life",
+ "songFile": "songs/U/Ultimate Life.txt",
+ "videoId": "x__HhuOeP9s",
+ "status": "ok",
+ "key": "C#",
+ "minorFrom": null,
+ "corr": 0.76,
+ "windows": [
+  "C# 0.56",
+  "C# 0.84",
+  "G# 0.71",
+  "C# 0.79"
+ ],
+ "loop": "1 5 1 x9; 5 1 5 x5; 5 1 5 1 x5",
+ "seq": "1 2m 5 1 3m 5 3m 1 3m 2m 5 1 5 1 2m 1 5 1 6m 1 2m 1 5 1 2m 1 4 1 5 1 5 1 5 1 5 1 6m 2m 1 6m 1 5 1 5 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "3 of 4 windows C#; I-V vamp so G# possible"
+}

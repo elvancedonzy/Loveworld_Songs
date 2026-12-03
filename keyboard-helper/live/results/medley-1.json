@@ -1,0 +1,21 @@
+{
+ "slug": "medley-1",
+ "title": "Medley 1",
+ "songFile": "songs/M/Medley 1.txt",
+ "videoId": "Mc38Wcya_Zk",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": null,
+ "corr": 0.78,
+ "windows": [
+  "D 0.75",
+  "D 0.74",
+  "D 0.72",
+  "D 0.82"
+ ],
+ "loop": "1 5 1 x7; 5 1 5 x5; 5 1 5 1 x5",
+ "seq": "6m 4 1 5 1 5 1 6m 1 2m 3m 1 6m 1 4 3m 5 1 5 1 5 1 5 1 4 1 5 1 4 1 4 1 4 1 5 4 1 4 5 3m 4 5 1 4 5 1 5 1 4 5",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "medley, key measured over first 3 min only; later songs may modulate"
+}

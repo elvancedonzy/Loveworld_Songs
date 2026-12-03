@@ -1,0 +1,21 @@
+{
+ "slug": "he-is-god",
+ "title": "He is God",
+ "songFile": "songs/H/He is God.txt",
+ "videoId": "m0SwcLrgncI",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.8,
+ "windows": [
+  "D# 0.84",
+  "D# 0.83",
+  "G# 0.65",
+  "G# 0.76"
+ ],
+ "loop": "4 1 4 x9; 1 4 1 x7; 4 1 4 1 x6",
+ "seq": "4 1 5 1 6m 1 5 4 2m 4 1 4 1 6m 4 1 4 1 4 1 4 1 4 1 4 5 1 4 1 2m 4 1 6m 4 1 4 5 1 4 6m 1 4 5 4 1 4 1 6m 4 1 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "1-4 vamp; key split D#/G#"
+}

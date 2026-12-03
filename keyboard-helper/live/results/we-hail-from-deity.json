@@ -1,0 +1,21 @@
+{
+ "slug": "we-hail-from-deity",
+ "title": "We Hail From Deity",
+ "songFile": "songs/W/We Hail From Deity.txt",
+ "videoId": "VQkG8Df8Jd0",
+ "status": "ok",
+ "key": "A",
+ "minorFrom": null,
+ "corr": 0.67,
+ "windows": [
+  "A 0.81",
+  "D 0.70",
+  "A 0.58",
+  "A 0.58"
+ ],
+ "loop": "4 1 2m x4; 1 5 1 x4; 1 2m 5 x3",
+ "seq": "1 4 1 2m 5 1 6m 4 2m 1 3m 1 4 5 4 1 3m 1 4 2m 1 4 6m 4 5 2m 4 6m 2m 1 5 1 5 1 5 1 4 5 1 2m 5 4 1 2m 1 5 1 5 4 5 1 4 5 4 1 2m 5 1 4 1 2m 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "3 of 4 windows A; loops weak"
+}

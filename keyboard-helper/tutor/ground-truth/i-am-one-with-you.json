@@ -1,0 +1,29 @@
+{
+ "slug": "i-am-one-with-you",
+ "title": "I am One with You",
+ "videoId": "h5_2tON3CcY",
+ "chapters": [["Introduction and setup",0],["Breaking down the intro",71],["Verse and chorus progression",148],["Full performance and wrap-up",377]],
+ "tutorKey": "Ab",
+ "chordsSaid": [
+  {"t":24,"text":"playing in a key of A flat or G sharp"},
+  {"t":71,"text":"it starts on a one, then to six, then it moves to four"},
+  {"t":79,"text":"then three, then flat 7, 4 again"},
+  {"t":103,"text":"then four 3 flat 7 4"},
+  {"t":148,"text":"it starts on a 1 7 6, 1 7 6"},
+  {"t":158,"text":"you can do a five and then four"},
+  {"t":158,"text":"then you do a two"},
+  {"t":166,"text":"then a five ... remaining the two, back to a one 7 6"},
+  {"t":182,"text":"then you move to four ... then six"},
+  {"t":287,"text":"7 3 6 2 5 1 4"},
+  {"t":314,"text":"then you do four then two"},
+  {"t":326,"text":"then six then five and four"},
+  {"t":356,"text":"after the first stanza into the second there's still the intro"}
+ ],
+ "sectionChords": {"Intro": "1 6m 4 3 b7 4 / 4 3 b7 4", "Verse": "1 7 6m 1 7 6m 5 4 2 5 2 1 7 6m 4 6m", "Ending/turnaround": "7 3 6m 2 5 1 4"},
+ "loopChords": "1 6m 4 3 b7 4",
+ "confidence": "partly",
+ "notes": "Key Ab (tutor says 'A flat or G sharp'). Intro progression is clear: 1 6 4 3 b7 4. The spoken '1 7 6' in the verse is ambiguous (7 may be a b7 or 7/ bass; not defined). Section names are the tutor's chapters (auto-generated), not stated by him; Verse here means the part after the intro ('then the song starts'). Qualities mostly not spoken. 'This flat unconditional' at about 4:19 is lyric, ignore. Mid-song: four then two, six, five, four.",
+ "boxSamples": [
+  {"t":80,"name":"F min 7","number":"6m7"}
+ ]
+}

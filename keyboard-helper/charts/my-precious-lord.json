@@ -1,0 +1,18 @@
+{
+  "title": "My Precious Lord",
+  "file": "songs/M/My Precious Lord.txt",
+  "key": "C",
+  "keyNote": "The tutor plays this in B; the recording key shown may differ. Pick the key the singer is using. The song rises a minor third each time (B, D, F, Ab in his version) with the same pattern; he goes to the 4 of the next key, or b6 b7 then 1, to change key.",
+  "confidence": "medium",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "-h6GpOz-0BY",
+    "key": "B",
+    "stated": true
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video -h6GpOz-0BY), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "*": "4 6m 5"
+  }
+}

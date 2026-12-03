@@ -1,0 +1,21 @@
+{
+ "slug": "creator-of-the-universe",
+ "title": "Creator Of The Universe",
+ "songFile": "songs/C/Creator Of The Universe.txt",
+ "videoId": "8-ZY6Wwl8ww",
+ "status": "ok",
+ "key": "F",
+ "minorFrom": null,
+ "corr": 0.6,
+ "windows": [
+  "F 0.72",
+  "F 0.76",
+  "F 0.62",
+  "C# 0.61"
+ ],
+ "loop": "1 4 5 x4; 4 5 3m x3; 5 1 4 x3",
+ "seq": "3m 1 6m 5 2m 1 4 5 3m 1 4 2m 4 2m 1 2m 5 3m 1 2m 5 1 4 5 3m 5 1 4 5 3m 2m 1 4 2m 5 1 4 6m 4 1 5 3m 6m 4 1 2m 4 1 4 1 6m 4 1 4 5 4 1 2m 6m",
+ "secs": 180,
+ "confidence": "low",
+ "note": "3 of 4 windows F, moderate key uncertain"
+}

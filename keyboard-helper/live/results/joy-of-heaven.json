@@ -1,0 +1,21 @@
+{
+ "slug": "joy-of-heaven",
+ "title": "Joy of Heaven",
+ "songFile": "songs/J/Joy of Heaven.txt",
+ "videoId": "7MOJryAkmnA",
+ "status": "ok",
+ "key": "G#",
+ "minorFrom": null,
+ "corr": 0.59,
+ "windows": [
+  "G# 0.58",
+  "D# 0.45",
+  "G# 0.65",
+  "D# 0.64"
+ ],
+ "loop": "4 5 4 x7; 5 4 5 x7; 4 5 4 5 x6",
+ "seq": "1 4 1 4 3m 4 5 4 5 4 5 4 5 1 4 5 1 4 5 3m 4 1 5 1 5 3m 4 5 4 5 4 5 1 5 1 4 1 4 5 4 5 4 1 5 4 5 1 4 1 5 1 5 1 5 1 2m 1 6m 5 4 1 5 3m 5",
+ "secs": 180,
+ "confidence": "low",
+ "note": "key split G#/D#; 4-5 alternation key uncertain"
+}

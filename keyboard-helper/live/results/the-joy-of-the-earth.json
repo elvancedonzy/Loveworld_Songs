@@ -1,0 +1,21 @@
+{
+ "slug": "the-joy-of-the-earth",
+ "title": "The Joy of the Earth",
+ "songFile": "songs/T/The Joy of the Earth.txt",
+ "videoId": "qzpU49lg0f8",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": null,
+ "corr": 0.84,
+ "windows": [
+  "D 0.89",
+  "G 0.82",
+  "D 0.84",
+  "G 0.77"
+ ],
+ "loop": "4 1 4 x12; 1 4 1 x10; 1 4 1 4 x8",
+ "seq": "1 4 1 4 5 1 4 1 6m 4 1 4 1 4 1 4 2m 1 4 1 4 2m 4 1 4 1 4 5 4 1 4 1 2m 5 6m 2m 1 4 6m 4 6m 2m 1 4 1 4 1 4 1 4 3m 4 1 2m 4 1 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "windows disagree on key; key may be uncertain; heavy 1-4 vamp; D vs G ambiguous (windows split)"
+}

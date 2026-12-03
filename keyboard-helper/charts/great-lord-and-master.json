@@ -1,0 +1,20 @@
+{
+  "title": "Great Lord and Master",
+  "file": "songs/G/Great Lord and Master.txt",
+  "key": "G",
+  "keyNote": "all windows agree on G but fit is weak (0.61) key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (IyGl9oLPtQY), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "4 1 4",
+      "1 4 1",
+      "4 1 4 1"
+    ],
+    "seq": "1 4 2m 4 1 4 1 4 2m 4 1 6m 5 1 4 1 4 2m 1 2m 3m 6m 4 1 4 1 6m 4 1 5 1 5 1 4 1 4 1 4 1 2m 1 2m 1 6m 4 3m 5 1 4 3m 2m"
+  },
+  "progressions": {
+    "*": "4 1 4"
+  }
+}

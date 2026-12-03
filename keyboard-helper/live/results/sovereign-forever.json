@@ -1,0 +1,21 @@
+{
+ "slug": "sovereign-forever",
+ "title": "Sovereign Forever",
+ "songFile": "songs/S/Sovereign Forever.txt",
+ "videoId": "9V1YGU9fdBo",
+ "status": "ok",
+ "key": "C#",
+ "minorFrom": null,
+ "corr": 0.84,
+ "windows": [
+  "C# 0.83",
+  "C# 0.68",
+  "C# 0.86",
+  "C# 0.79"
+ ],
+ "loop": "1 5 1 x5; 4 1 5 x5; 5 1 4 x4",
+ "seq": "5 1 6m 1 5 1 4 1 5 1 2m 3m 1 5 1 5 6m 1 2m 5 1 4 1 5 1 6m 4 6m 3m 5 4 5 1 4 1 3m 1 5 4 1 5 1 4 1 5 4 2m 3m 4 1 5 4 6m 2m",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

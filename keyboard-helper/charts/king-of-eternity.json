@@ -1,0 +1,11 @@
+{
+  "title": "King of Eternity",
+  "file": "songs/K/King of Eternity.txt",
+  "key": "C#",
+  "keyNote": "Recording is in C# (the C# button). The key held for the first 1.5 minutes measured; the chord loop was not clear, so the progression is the most common chords in a sensible order.",
+  "confidence": "low",
+  "source": "Measured from Loveworld Lyrics + (KING OF ETERNITY BY SYLVIA AND LOVEWORLD SINGERS - PRAISE NIGHT 27) on YouTube (eklKLzIlCpU), 0:20 to 1:52, 2026-12",
+  "progressions": {
+    "*": "1 2m 4 5"
+  }
+}

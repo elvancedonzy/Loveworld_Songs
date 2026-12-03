@@ -1,0 +1,21 @@
+{
+ "slug": "the-meaning-of-christmas",
+ "title": "The Meaning of Christmas",
+ "songFile": "songs/T/The Meaning of Christmas.txt",
+ "videoId": "5XWfe5ElXjc",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.81,
+ "windows": [
+  "D# 0.80",
+  "G# 0.72",
+  "D# 0.84",
+  "G# 0.79"
+ ],
+ "loop": "1 4 1 x10; 4 1 4 x9; 4 1 4 1 x6",
+ "seq": "1 2m 1 4 1 4 1 2m 1 4 2m 1 4 1 6m 5 4 1 4 2m 1 4 1 4 6m 1 2m 4 1 4 1 4 1 4 1 6m 1 2m 1 4 1 4 6m 5 4 1 4 1 6m 4 1 4 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "1-4 vamp; key split D#/G#"
+}

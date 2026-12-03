@@ -1,0 +1,30 @@
+{
+  "song": "In Your Image",
+  "videoId": "Cv1fbloz5wk",
+  "channel": "LOVEWORLD MUSIC TUTORIAL CENTER (@PIANOTUTORIALS-GH)",
+  "length": "7:11",
+  "method": "silent audio listener (same as the live recordings), whole video at 2x, chords from six diatonic triad templates in 3-second blocks, grouped by the video's own chapters",
+  "key": "G",
+  "corr": 0.94,
+  "chaptersFromVideo": [
+    ["Introduction and key setup", 0],
+    ["Chord progression basics", 74],
+    ["Song verses and structure", 124],
+    ["Chorus and refrain chords", 188],
+    ["Advanced chord variations", 253],
+    ["Final arrangement and wrap-up", 378]
+  ],
+  "measuredByChapter": {
+    "Introduction and key setup": "5 2m 1 3m 1 6m 1 5 4 1 4 2m 1 4 1 6m 1",
+    "Chord progression basics": "1 2m 6m 1 2m 6m 1 6m 4 6m 5",
+    "Song verses and structure": "1 4 6m 1 6m 4 5 1 4 6m 1 5 6m 4",
+    "Chorus and refrain chords": "1 5 1 4 5 1 5 1 5 1 2m 1",
+    "Advanced chord variations": "1 2m 4 1 4 1 2m 1 3m 4 1 6m 1 4 6m 5 6m 1 6m 1 4 1",
+    "Final arrangement and wrap-up": "1 5 1 5 1 5 1 4 5 3m 4 5 1"
+  },
+  "caveats": [
+    "Chapter names look auto-generated; the real section boundaries may differ.",
+    "Not yet checked against what the tutor plays or says. The earlier measurement from the choir live recording gave key D with a 4 1 4 loop, so the tutorial (G) and the recording (D) disagree, or the tutorial is in a different key.",
+    "Chords are a draft until compared with the tutor's own playing."
+  ]
+}

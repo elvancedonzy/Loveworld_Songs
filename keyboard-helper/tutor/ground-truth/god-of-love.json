@@ -1,0 +1,34 @@
+{
+ "slug": "god-of-love",
+ "title": "God Of Love",
+ "videoId": "SbU6jyBveN8",
+ "chapters": [],
+ "tutorKey": "D",
+ "chordsSaid": [
+  {"t":9,"text":"we're going to be doing it in the key of D"},
+  {"t":104,"text":"so it's from one then to chord four"},
+  {"t":114,"text":"then you do six two ... five"},
+  {"t":144,"text":"four six"},
+  {"t":190,"text":"you can do one over four"},
+  {"t":209,"text":"five ... you do seven ... six seven one two six seven"},
+  {"t":240,"text":"our soul in this chord for four and then six"},
+  {"t":276,"text":"one ... five then ... and then four six five"},
+  {"t":293,"text":"three four"},
+  {"t":324,"text":"one five plus seven ... four and one"}
+ ],
+ "sectionChords": {
+  "Intro": "1 4 6m 2m 5 4 6m",
+  "Verse tag": "1/4 ... 5 (7) 6m 7 1 2m 6m 7",
+  "Last part": "1 5(+7) 4 1"
+ },
+ "loopChords": "1 4 6m 2m 5 4 6m",
+ "confidence": "partly",
+ "notes": "No chapters. Key D stated at 0:09. Numbers are terse and he often talks over playing, so some bar groupings are guesses ('6 7 1 2 6 7' at 214 may be a melodic/bass line, not chords). 'five plus seven' at 324 s likely 5 with a 7th (5 7) or 5 over 7; left as stated. Box: 'G Perfect 5th' = 4 + its 5th (G+D interval, 4 without third); 'A / Db' = 5/3 (A over C#) at 215 and 287; 'A' = 5 at 328. Blank box at 128 and 146 s. Box sits right of the webcam, left of a 'Key: C Maj' score box to ignore. Wait ~1 s after seeking.",
+ "boxSamples": [
+  {"t":100,"name":"G Perfect 5th","number":"interval (4+6th? G+D = 4 and 1)"},
+  {"t":116,"name":"G Perfect 5th","number":"interval (G-D)"},
+  {"t":215,"name":"A / Db","number":"5/3"},
+  {"t":287,"name":"A / Db","number":"5/3"},
+  {"t":328,"name":"A","number":"5"}
+ ]
+}

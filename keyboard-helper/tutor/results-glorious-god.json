@@ -1,0 +1,164 @@
+{
+ "slug": "glorious-god",
+ "title": "Glorious God",
+ "videoId": "tg4Z2Y2eGkI",
+ "set": "train",
+ "reader": "tutor/reader.js v2",
+ "tutorKey": "F",
+ "tutorKeyNote": "stated by the tutor",
+ "readerKeyEstimate": "F",
+ "readerKeyEstimateNote": "estimated from chord fit; runner-up C (margin 0.039, margins under 0.05 deserve an ear check); profile method says C",
+ "chaptersFromVideo": [
+  [
+   "Introduction and welcome",
+   0
+  ],
+  [
+   "Key of F chord progression",
+   97
+  ],
+  [
+   "Detailed song breakdown",
+   183
+  ],
+  [
+   "Conclusion and recap",
+   305
+  ]
+ ],
+ "tutorSaidBySection": {
+  "Whole song": "6 7 1 / 1 4 / 5/4 3 / 6 2 / 5 1 / b7 or 5"
+ },
+ "tutorSaidNote": "what he said aloud (transcript), not necessarily what he played; numbers as spoken",
+ "readerSections": [
+  {
+   "name": "Introduction and welcome",
+   "start": 0,
+   "end": 97,
+   "readerChords": "6m 4 1 5 1 4 1 5 4 5 1 4 5 2m 5 2m 5 3m 1 4 5 3m 1 4 6m 2m 1 4 3m 6m 4 6m 1 6m 3m 2m 5 4",
+   "readerLoops": [
+    "5 3m 1 4 (x2)",
+    "5 2m 5 (x2)",
+    "5 3m 1 (x2)",
+    "3m 1 4 (x2)"
+   ],
+   "meanConfidence": 0.53
+  },
+  {
+   "name": "Key of F chord progression",
+   "start": 97,
+   "end": 183,
+   "readerChords": "4 6m 3m 2m 6m 4 5 1 4 5 1 6m 4 1 4 5 1 5 4 1 4 5 3m 4 5 6m 4 6m 2m 6m",
+   "readerLoops": [
+    "4 5 1 (x3)",
+    "1 4 5 (x3)",
+    "1 4 5 1 (x2)",
+    "4 1 4 5 (x2)"
+   ],
+   "meanConfidence": 0.73
+  },
+  {
+   "name": "Detailed song breakdown",
+   "start": 183,
+   "end": 305,
+   "readerChords": "2m 3m 4 5 4 3m 4 5 6m 4 2m 5 3m 1 5 1 4 5 6m 2m 4 1 4 1 4 5 4 5 1 4 1 5 3m 4 5 3m 6m 2m 5 1 5 4 5 3m 6m 2m 5 1",
+   "readerLoops": [
+    "3m 4 5 (x3)",
+    "5 3m 6m 2m (x2)",
+    "3m 6m 2m 5 (x2)",
+    "4 5 3m 6m (x2)"
+   ],
+   "meanConfidence": 0.82
+  },
+  {
+   "name": "Conclusion and recap",
+   "start": 305,
+   "end": 338,
+   "readerChords": "1 3m 4 6m 1 5 2m 1 2m 6m 5 4 2m 5 4 5",
+   "readerLoops": [],
+   "meanConfidence": 0.58
+  }
+ ],
+ "readerChordShareWindows": {
+  "1": 43,
+  "4": 59,
+  "5": 61,
+  "2m": 24,
+  "3m": 15,
+  "6m": 23
+ },
+ "referencePoints": [
+  {
+   "t": 116,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 144,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  },
+  {
+   "t": 158,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 165,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 172,
+   "tutor": "6m",
+   "reader": "6m",
+   "match": true
+  },
+  {
+   "t": 186,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 200,
+   "tutor": "3m",
+   "reader": "3m",
+   "match": true
+  },
+  {
+   "t": 214,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  },
+  {
+   "t": 228,
+   "tutor": "2m",
+   "reader": "2m",
+   "match": true
+  },
+  {
+   "t": 256,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 298,
+   "tutor": "2m",
+   "reader": "2m",
+   "match": true
+  }
+ ],
+ "referenceAgreement": "11/11",
+ "caveats": [
+  "reader chords are plain number chords: 7ths, add9 and slash voicings are folded to the plain chord, chromatic chords (b7, 5m, 2) are not named",
+  "one label per 1.5 s window, good to about +/- 1 s; overall the reader agrees with the tutor chord box on about 77% of reference points (79% train, 73.5% held-out), so the sequences are drafts with flicker (single odd chords)",
+  "the tutor sequences compare section by section, not chord by chord (he speaks a loop once, the reader hears every repeat)"
+ ]
+}

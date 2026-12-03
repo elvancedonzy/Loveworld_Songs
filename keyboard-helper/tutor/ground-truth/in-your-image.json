@@ -1,0 +1,99 @@
+{
+ "slug": "in-your-image",
+ "title": "In Your Image",
+ "videoId": "Cv1fbloz5wk",
+ "chapters": [
+  [
+   "Introduction and key setup",
+   0
+  ],
+  [
+   "Chord progression basics",
+   74
+  ],
+  [
+   "Song verses and structure",
+   124
+  ],
+  [
+   "Chorus and refrain chords",
+   188
+  ],
+  [
+   "Advanced chord variations",
+   253
+  ],
+  [
+   "Final arrangement and wrap-up",
+   378
+  ]
+ ],
+ "tutorKey": "G",
+ "chordsSaid": [
+  {
+   "t": 8,
+   "text": "playing in a key of G"
+  },
+  {
+   "t": 14,
+   "text": "G one 2 3 4 5 6 7"
+  },
+  {
+   "t": 77,
+   "text": "one ... two and then six"
+  },
+  {
+   "t": 103,
+   "text": "then you do F4 [four] but ... I still maintain the six ... to play a seventh chord, then five"
+  },
+  {
+   "t": 130,
+   "text": "play your two ... a minor 7 then six"
+  },
+  {
+   "t": 180,
+   "text": "first one is a 1 2 6 then 4 5 and back to one"
+  },
+  {
+   "t": 202,
+   "text": "[chorus] five four and then one"
+  },
+  {
+   "t": 227,
+   "text": "portion you play a six to five ... five 4 1"
+  },
+  {
+   "t": 246,
+   "text": "last part it is a five six and then back to five"
+  },
+  {
+   "t": 263,
+   "text": "one 2 3, then four"
+  },
+  {
+   "t": 276,
+   "text": "1 over 3 ... and then four"
+  },
+  {
+   "t": 317,
+   "text": "1 2 3 4 then you do a six seven ... 6 7 1"
+  },
+  {
+   "t": 343,
+   "text": "four ... actually a major nine"
+  },
+  {
+   "t": 401,
+   "text": "5 6 7 1 / 4 5 6 7 1 / 4"
+  }
+ ],
+ "sectionChords": {
+  "Intro": "1 2m 6m 4 5",
+  "Verse": "1 2m 6m 4 5 1",
+  "Chorus": "5 4 1 / 6m 2m 5 / 5 4 1 / 5 6m 5",
+  "Bridge-like part": "1 2m 1/3 4 / 6m / 1 2m 3m 4 6m 7 1 4(maj9)",
+  "Ending": "5 6m 7 1 / 4 5 6m 7 1 4"
+ },
+ "confidence": "stated",
+ "notes": "Chapters are auto-generated (transcript shows 'Chapter N:' headings with generic titles) but timings roughly track the talk. Transcript is mostly spoken instruction with numbers; sung-lyric fragments were skipped. Tutor says 'minor 7' for two once; other minor qualities (2m, 6m) are my diatonic assumption. Frame at 2:11: overlay 'E min' = 6m in G, matching his spoken 'six'. Our earlier audio measurement of this tutor video gave key G (corr 0.94), consistent. The Loveworld recording (live/results) measured key D with loop 4 1 4; in D terms 4 = G, so the recording may really be in G and the key picker chose the dominant. On-screen overlay: every video shows a MIDI display (chord-name box, lit keys, a key-signature box stuck on 'C Maj' that must be ignored) above a second keyboard with the tutor's hands from above. The chord-name box is a machine-readable per-moment chord label (OCR-able). It is sometimes blank between chords and sometimes names only an interval or single note."
+}

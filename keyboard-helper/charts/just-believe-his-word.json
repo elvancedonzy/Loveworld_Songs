@@ -1,0 +1,20 @@
+{
+  "title": "Just Believe His Word",
+  "file": "songs/J/Just Believe His Word.txt",
+  "key": "D#",
+  "keyNote": "",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (dwOcseUSAFE), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 5 1",
+      "4 1 5",
+      "1 4 1"
+    ],
+    "seq": "1 5 1 4 5 1 4 5 1 2m 3m 4 1 5 1 5 1 4 1 5 2m 4 1 5 1 5 1 2m 1 6m 5 4 1 4 1 5 2m 4 1 4 1 5 1 2m 1 2m 6m 4 1 4 1 4 1 2m 5 1 5"
+  },
+  "progressions": {
+    "*": "1 5 1"
+  }
+}

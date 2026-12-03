@@ -1,0 +1,21 @@
+{
+ "slug": "they-that-wait-on-you",
+ "title": "They That Wait on You",
+ "songFile": "songs/T/They That Wait on You.txt",
+ "videoId": "yoaCBZhFixA",
+ "status": "ok",
+ "key": "C",
+ "minorFrom": "Am",
+ "corr": 0.64,
+ "windows": [
+  "B 0.88",
+  "F 0.68",
+  "F 0.79",
+  "F 0.87"
+ ],
+ "loop": "4 1 4 x6; 1 4 1 x5; 1 4 1 4 x4",
+ "seq": "3m 2m 3m 4 6m 3m 5 3m 6m 3m 6m 5 3m 6m 3m 2m 3m 6m 3m 5 6m 3m 4 1 4 1 5 2m 1 4 1 4 2m 1 4 2m 4 1 2m 1 4 1 4 1 4 5 1 4 1 4 3m 1 2m 4 2m 3m 6m 5 4 1 4 2m 6m 1",
+ "secs": 180,
+ "confidence": "low",
+ "note": "intro reads minor-ish; 3 of 4 windows say F, so F major is likely (2nd half 1-4 vamp) key uncertain"
+}

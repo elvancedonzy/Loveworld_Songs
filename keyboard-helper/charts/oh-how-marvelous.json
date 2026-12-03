@@ -1,0 +1,18 @@
+{
+  "title": "Oh How Marvelous",
+  "file": "songs/O/Oh How Marvelous.txt",
+  "key": "D",
+  "keyNote": "The tutor plays this in G; the recording key shown may differ. Pick the key the singer is using. He repeats 6m 5 often, but the later parts are not tied to sections.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "aBroma4TjmQ",
+    "key": "G",
+    "stated": false
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video aBroma4TjmQ), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "VERSE": "1 3m 4 6m 5 6m 5 3m 6m 5"
+  }
+}

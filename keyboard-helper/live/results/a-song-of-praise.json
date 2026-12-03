@@ -1,0 +1,21 @@
+{
+ "slug": "a-song-of-praise",
+ "title": "A Song Of Praise",
+ "songFile": "songs/A/A Song Of Praise.txt",
+ "videoId": "uZR49YKjnao",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": null,
+ "corr": 0.86,
+ "windows": [
+  "D 0.85",
+  "D 0.86",
+  "D 0.84",
+  "D 0.86"
+ ],
+ "loop": "1 4 1 x10; 4 1 4 x6; 1 4 1 4 x5",
+ "seq": "1 4 1 4 1 5 2m 1 5 1 4 1 5 1 4 1 5 1 5 1 4 1 4 1 4 1 5 4 1 4 1 4 1 3m 6m 3m 1 4 1 4 6m 1 6m 4 5 4 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

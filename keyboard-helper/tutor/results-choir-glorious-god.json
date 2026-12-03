@@ -1,0 +1,165 @@
+{
+ "slug": "glorious-god",
+ "reader": "choir reader v3 (tools/analyze.js)",
+ "window": {
+  "fromSecond": 30,
+  "toSecond": 210
+ },
+ "key": "A",
+ "keyCandidates": [
+  "A",
+  "E",
+  "D"
+ ],
+ "keyMargin": 0.0142,
+ "oracleKey": null,
+ "oracleStrength": null,
+ "oracleMembersAgree": null,
+ "keyAgreesWithOracle": null,
+ "tutorKey": "F",
+ "oldKey": "A",
+ "modulating": false,
+ "segmentKeys": [
+  {
+   "from": 30,
+   "to": 75,
+   "key": "A",
+   "margin": 0.024
+  },
+  {
+   "from": 75,
+   "to": 120,
+   "key": "A",
+   "margin": 0.01
+  },
+  {
+   "from": 120,
+   "to": 165,
+   "key": "A",
+   "margin": 0.011
+  },
+  {
+   "from": 165,
+   "to": 210,
+   "key": "A",
+   "margin": 0.008
+  }
+ ],
+ "sequenceAtReaderKey": [
+  "5",
+  "1",
+  "2m",
+  "1",
+  "4",
+  "5",
+  "6m",
+  "1",
+  "4",
+  "2m",
+  "5",
+  "6m",
+  "4",
+  "1",
+  "3m",
+  "1",
+  "4",
+  "2m",
+  "1",
+  "6m",
+  "2m",
+  "5",
+  "1",
+  "4",
+  "2m",
+  "1",
+  "6m",
+  "5",
+  "1",
+  "4",
+  "2m",
+  "5",
+  "1",
+  "3m",
+  "6m",
+  "1",
+  "4",
+  "2m",
+  "1",
+  "5",
+  "3m",
+  "6m",
+  "1",
+  "4",
+  "2m",
+  "5",
+  "4",
+  "6m",
+  "1",
+  "2m",
+  "1",
+  "5",
+  "4",
+  "2m",
+  "5",
+  "1",
+  "2m",
+  "b7",
+  "1",
+  "5",
+  "6m",
+  "1",
+  "4",
+  "5",
+  "1",
+  "5"
+ ],
+ "loopsAtReaderKey": [
+  {
+   "loop": "1 4 2m",
+   "count": 6
+  },
+  {
+   "loop": "6m 1 4",
+   "count": 4
+  },
+  {
+   "loop": "4 2m 5",
+   "count": 4
+  },
+  {
+   "loop": "6m 1 4 2m",
+   "count": 3
+  }
+ ],
+ "sequenceAtOracleKey": null,
+ "tutor": {
+  "loop": null,
+  "loopChords": null,
+  "confidence": "stated"
+ },
+ "chordShare": {
+  "1": 0.35,
+  "4": 0.17,
+  "5": 0.19,
+  "2m": 0.12,
+  "6m": 0.12,
+  "3m": 0.03,
+  "b7": 0.01
+ },
+ "meanConf": 0.72,
+ "repeatPeriodSeconds": 19,
+ "confidence": {
+  "key": "low",
+  "chords": "draft",
+  "loops": "draft+"
+ },
+ "silentSeconds": 17,
+ "silentSecondsFirst": [
+  30,
+  31,
+  32,
+  33,
+  37
+ ],
+ "note": "key is a candidate only (about 45% exact vs the tutor-number oracle, 58% in the top two; mostly off by a fifth/fourth when wrong). Loops are drafts: numbers are relative to the reader key, so a wrong key shifts them."
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "holy-spirit-you-shine-through-me",
+ "title": "Holy Spirit, You Shine Through Me",
+ "songFile": "songs/H/Holy Spirit, You Shine Through Me.txt",
+ "videoId": "0HDLKR4KwkY",
+ "status": "ok",
+ "key": "F#",
+ "minorFrom": "D#m",
+ "corr": 0.52,
+ "windows": [
+  "D 0.56",
+  "D 0.54",
+  "A# 0.54",
+  "F# 0.53"
+ ],
+ "loop": "1 4 5 x3; 4 1 4 x3; 6m 4 1 x3",
+ "seq": "4 3m 1 4 5 4 5 6m 3m 4 1 4 1 4 2m 5 4 1 4 5 1 4 5 4 6m 2m 6m 4 1 5 3m 5 6m 4 1 2m 3m 6m 3m 4 5 6m 4 1 5 3m 6m 5 6m 5 6m 5 6m 2m 6m 5 2m 6m 3m 2m",
+ "secs": 180,
+ "confidence": "low",
+ "note": "weak reading; video 259s too short for retry window; windows disagree"
+}

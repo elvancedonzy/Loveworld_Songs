@@ -1,0 +1,21 @@
+{
+ "slug": "the-majestic-lord-of-all",
+ "title": "The Majestic Lord of all",
+ "songFile": "songs/T/The Majestic Lord of all.txt",
+ "videoId": "YvByJqTpmSs",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": null,
+ "corr": 0.69,
+ "windows": [
+  "D 0.74",
+  "D 0.65",
+  "D 0.56",
+  "D 0.58"
+ ],
+ "loop": "1 4 1 x5; 5 4 5 x3; 6m 1 4 x3",
+ "seq": "1 4 1 5 4 5 3m 6m 5 1 6m 5 4 1 2m 1 4 3m 6m 5 6m 4 1 5 3m 4 1 4 1 3m 2m 6m 1 4 1 6m 4 1 6m 1 5 4 5 1 4 5 4 5 1 4 5 4 1 4 6m 4 5 4 6m 1 4 1 3m 6m 1 4 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "fuzzy title match; verify page title 'Majestic Lord of All' matches"
+}

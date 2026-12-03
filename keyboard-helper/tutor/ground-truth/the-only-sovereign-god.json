@@ -1,0 +1,35 @@
+{
+ "slug": "the-only-sovereign-god",
+ "title": "The Only Sovereign God",
+ "videoId": "4Veh8ozhk_0",
+ "chapters": [["Introduction and key",0],["Intro performance",36],["Chord progression basics",118],["Verse chord walkthrough",194],["Chorus and variations",295],["Full song and conclusion",376]],
+ "tutorKey": "C",
+ "chordsSaid": [
+  {"t":1,"text":"I'm going to be playing in a key of C"},
+  {"t":124,"text":"two and then you move to a ... five then you do two we are moving to three"},
+  {"t":155,"text":"then he starts on a one"},
+  {"t":202,"text":"it's a passing chord and you move to two"},
+  {"t":224,"text":"then move to five, this is two, this called five, we move to one but I play the suspended"},
+  {"t":243,"text":"this is seven then six then move to two"},
+  {"t":251,"text":"then we play a three by a major"},
+  {"t":295,"text":"76 so that's the progression"},
+  {"t":344,"text":"two then five 1 3 4 then you move to a two"},
+  {"t":364,"text":"3 to six, the three in this context we play a major chord instead of a minor"},
+  {"t":475,"text":"still the same ... 1 3 4 2 3 ... 6"}
+ ],
+ "sectionChords": {
+  "Verse": "1 2m 5 1sus4 / b7? 6m 2m 3 (major)",
+  "Chorus-ish": "2m 5 1 3 4 2m 3 6m",
+  "Ending": "1 3 4 2m 3 6m"
+ },
+ "loopChords": "2m 5 1 3(major) ... 6m",
+ "confidence": "partly",
+ "notes": "Chapters auto-generated. Tutor states key C clearly at 0:10. Says the 3 chord is MAJOR here (E major = 3, box at 100 s read 'E'). 'This is seven then six' at 243 s: likely a 7 / 6m move, unclear whether 7 is a chord (b7?) or a bass note; left uncertain. Box also shows 'C Perfect 5th' (interval 1+5) and 'G add9' (5add9). Tutor plays 'suspended' on the 1 once ('1sus4' assumed). Passing chord before 2 at 202 s unnamed. Sung lyrics skipped. Chord-name box is top right of the video; wait ~1 s after seeking.",
+ "boxSamples": [
+  {"t":100,"name":"E","number":"3 (major)"},
+  {"t":125,"name":"E","number":"3 (major)"},
+  {"t":136,"name":"C Perfect 5th","number":"interval (1+5)"},
+  {"t":232,"name":"G add9","number":"5add9"},
+  {"t":347,"name":"G add9","number":"5add9"}
+ ]
+}

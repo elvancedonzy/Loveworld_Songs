@@ -1,0 +1,11 @@
+{
+  "title": "Divinity",
+  "file": "songs/D/Divinity.txt",
+  "key": "D",
+  "keyNote": "Recording is in D (the D button). The key is D for most of the first 3 minutes, but one stretch around 1:50 reads as G, which may be the same chord vamp heard from the 4 chord; the chords mostly rock between 1 and 4.",
+  "confidence": "low",
+  "source": "Measured from Loveworld Singers (HEALING STREAMS JULY 2025 - LOVEWORLD SINGERS - DIVINITY) on YouTube (28QiWowwZJc), 0:20 to 3:20, 2026-12",
+  "progressions": {
+    "*": "1 4 1 4"
+  }
+}

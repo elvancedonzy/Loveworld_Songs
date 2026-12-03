@@ -1,0 +1,21 @@
+{
+ "slug": "the-living-word",
+ "title": "The Living Word",
+ "songFile": "songs/T/The Living Word.txt",
+ "videoId": "DLByp0yXzGs",
+ "status": "ok",
+ "key": "E",
+ "minorFrom": null,
+ "corr": 0.78,
+ "windows": [
+  "E 0.90",
+  "B 0.85",
+  "E 0.78",
+  "F 0.67"
+ ],
+ "loop": "4 1 5 x4; 1 5 1 x4; 5 1 4 x4",
+ "seq": "3m 4 5 4 1 5 4 1 5 1 5 2m 5 1 6m 5 1 4 5 6m 5 1 3m 5 4 2m 5 1 4 5 2m 1 5 1 5 1 4 3m 2m 1 5 1 4 1 5 6m 4 2m 4 1 4 1 5 4 6m 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": ""
+}

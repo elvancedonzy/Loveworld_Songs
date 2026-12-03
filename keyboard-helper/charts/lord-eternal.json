@@ -1,0 +1,18 @@
+{
+  "title": "Lord Eternal",
+  "file": "songs/L/Lord Eternal.txt",
+  "key": "F",
+  "keyNote": "The tutor plays this in a key he does not state; no recording key was measured, so check by ear and pick the key the singer is using. He never says the key; F is read from the chord names on his screen. His intro is 6m 5 4, and a later part goes 6m 5 b7 1/3 4, but he does not tie them to sections.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "efFkejewxic",
+    "key": null,
+    "stated": false
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video efFkejewxic), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "VERSE": "4 1 5 2m 4 1"
+  }
+}

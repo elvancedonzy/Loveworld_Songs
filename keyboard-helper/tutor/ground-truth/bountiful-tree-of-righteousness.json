@@ -1,0 +1,25 @@
+{
+ "slug": "bountiful-tree-of-righteousness",
+ "title": "Bountiful Tree Of Righteousness",
+ "videoId": "wohQkpYEVrg",
+ "chapters": [],
+ "tutorKey": "A",
+ "chordsSaid": [
+  {"t":8,"text":"playing it in a key of A"},
+  {"t":50,"text":"it's one you maintain the one, 2 3 then four"},
+  {"t":58,"text":"5 6 you can come back to one ... or four then five"},
+  {"t":112,"text":"and six five"},
+  {"t":125,"text":"six 4"},
+  {"t":129,"text":"1 5 4 and 5"},
+  {"t":137,"text":"1 5 6 4 1 5 and 4"},
+  {"t":170,"text":"2 5 1 then they move to ..."},
+  {"t":180,"text":"a flat 6 ... then a flat 7 to one"}
+ ],
+ "sectionChords": {},
+ "loopChords": "1 5 6m 4 1 5 4",
+ "confidence": "partly",
+ "notes": "Short video (about 5 min), no YouTube chapters. Mostly playing with sparse speech; the transcript has no section names. Spoken sequences are not tied to named sections. Ending/turnaround: 2 5 1 then b6 then b7 to 1 (b6 and b7 spoken as 'a flat 6', 'a flat 7'). Chord qualities not spoken. Box is hard to catch: blank in a second sample at 70 s; renderer got slow so only one sample taken.",
+ "boxSamples": [
+  {"t":125,"name":"Gb min (F# min)","number":"6m"}
+ ]
+}

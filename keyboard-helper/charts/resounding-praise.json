@@ -1,0 +1,18 @@
+{
+  "title": "Resounding Praise",
+  "file": "songs/R/Resounding Praise.txt",
+  "key": "A",
+  "keyNote": "The tutor plays this in F; the recording key shown may differ. Pick the key the singer is using. He plays F, then F#, then G with the same pattern, so the song rises a semitone twice. His 6m 2m 5 1 4 loop is the clearest; 1 2 3 6 4 5 also appears.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "UH1JR1Wvhzs",
+    "key": "F",
+    "stated": false
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video UH1JR1Wvhzs), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "*": "6m 2m 5 1 4"
+  }
+}

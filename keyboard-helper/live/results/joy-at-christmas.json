@@ -1,0 +1,21 @@
+{
+ "slug": "joy-at-christmas",
+ "title": "Joy at Christmas",
+ "songFile": "songs/J/Joy at Christmas.txt",
+ "videoId": "bB1hmVmlUuE",
+ "status": "ok",
+ "key": "F",
+ "minorFrom": null,
+ "corr": 0.7,
+ "windows": [
+  "F 0.75",
+  "F 0.78",
+  "F 0.58",
+  "F 0.55"
+ ],
+ "loop": "1 4 1 x7; 4 1 4 x5; 4 1 4 1 x5",
+ "seq": "1 4 5 1 5 4 1 4 1 4 1 3m 1 4 1 4 1 4 1 4 1 6m 4 5 3m 1 5 1 6m 1 4 1 6m 1 5 1 4 5 3m 1 4 6m 5 1 5 1 5 1 4 5 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "1-4 vamp"
+}

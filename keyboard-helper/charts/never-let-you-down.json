@@ -1,0 +1,20 @@
+{
+  "title": "Never Let You Down",
+  "file": "songs/N/Never Let You Down.txt",
+  "key": "D#",
+  "keyNote": "Reader v3 (choir), 180 s listened (30-210 s). Key is an estimate, low confidence; top candidates D#, A#. Loops are a draft.",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (TlG-D3gQNLA), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 3m 1",
+      "1 4 2m",
+      "3m 1 6m 2m"
+    ],
+    "seq": "4 1 3m 1 5 1 5 2m 1 3m 1 2m 5 2m 5 1 3m 4 1 4 2m 6m 1 5 1 2m b7 3m 5 1 2m 4 2m 1 4 2m 3m 2m 3m 1 6m 2m 5 3m 1 6m 2m 4 3m 6m 4 3m 1 3m 1 3m 1 4 2m 1 3m 4 1"
+  },
+  "progressions": {
+    "*": "1 3m 1"
+  }
+}

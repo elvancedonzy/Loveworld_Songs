@@ -1,0 +1,20 @@
+{
+  "title": "You Are The One",
+  "file": "songs/Y/You Are The One.txt",
+  "key": "D",
+  "keyNote": "Reader v3 (choir), 180 s listened (30-210 s). Key is an estimate, low confidence; top candidates D, A. Loops are a draft (draft+: repeat period found).",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (qGleR-5VPhM), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 6m 4",
+      "6m 4 1",
+      "6m 4 6m 4"
+    ],
+    "seq": "1 6m 4 1 4 1 3m 2m 1 4 1 3m 1 2m 1 3m 1 5 2m 1 3m 6m 5 2m 5 1 6m 4 2m 1 2m 5 1 6m 4 1 2m 4 1 6m 4 1 4 5 6m 1 4 5 6m 1 4 1 4 2m 6m 4 6m 4 6m 4 6m 4 1"
+  },
+  "progressions": {
+    "*": "1 6m 4"
+  }
+}

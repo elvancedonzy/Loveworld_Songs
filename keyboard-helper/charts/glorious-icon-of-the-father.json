@@ -1,0 +1,20 @@
+{
+  "title": "Glorious Icon Of The Father",
+  "file": "songs/G/Glorious Icon Of The Father.txt",
+  "key": "A#",
+  "keyNote": "The tutor plays this in Bb; the recording key shown may differ. Pick the key the singer is using. The 6 is played major. He gives the second pattern for pre-chorus and chorus together. His later part is terse and not charted.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "gkRV7dwJ520",
+    "key": "Bb",
+    "stated": false
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video gkRV7dwJ520), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "VERSE": "2m 5 3m 6 5 3m 6 5 1",
+    "PRE-CHORUS": "b7/5 1 3m 4 5/4 3m 6 5",
+    "CHORUS": "b7/5 1 3m 4 5/4 3m 6 5"
+  }
+}

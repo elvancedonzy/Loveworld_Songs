@@ -1,0 +1,21 @@
+{
+ "slug": "you-are-eternity",
+ "title": "You Are Eternity",
+ "songFile": "songs/Y/You Are Eternity.txt",
+ "videoId": "kc96oHBcPA4",
+ "status": "ok",
+ "key": "A#",
+ "minorFrom": null,
+ "corr": 0.88,
+ "windows": [
+  "A# 0.90",
+  "A# 0.88",
+  "A# 0.81",
+  "A# 0.79"
+ ],
+ "loop": "4 1 4 x4; 1 4 6m x3; 6m 1 4 x3",
+ "seq": "1 4 1 4 6m 5 6m 1 4 1 4 5 1 6m 1 6m 1 4 6m 4 6m 1 4 3m 4 5 1 3m 4 1 4 6m 4 1 3m 1 5 4 5 4 1 4 2m 1 2m",
+ "secs": 180,
+ "confidence": "high",
+ "note": "all windows agree on A#"
+}

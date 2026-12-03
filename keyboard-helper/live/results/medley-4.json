@@ -1,0 +1,21 @@
+{
+ "slug": "medley-4",
+ "title": "Medley 4",
+ "songFile": "songs/M/Medley 4.txt",
+ "videoId": "xXHQ5OVNlNc",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": null,
+ "corr": 0.89,
+ "windows": [
+  "D 0.92",
+  "D 0.84",
+  "D 0.87",
+  "D 0.86"
+ ],
+ "loop": "1 4 1 x18; 4 1 4 x17; 1 4 1 4 x15",
+ "seq": "1 4 1 4 1 4 1 4 1 4 1 4 5 4 1 4 1 4 2m 4 1 5 4 1 4 1 4 1 4 1 4 1 4 1 2m 1 4 1 4 1 2m 1 4 1 4 1 4 1 4 1 4 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": "used alternate video xXHQ5OVNlNc (primary stuck on ad)"
+}

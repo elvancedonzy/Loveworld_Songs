@@ -1,0 +1,20 @@
+{
+  "title": "By Your Word",
+  "file": "songs/B/By Your Word.txt",
+  "key": "F#",
+  "keyNote": "",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (3PAh_TMYAhw), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "5 1 3m",
+      "1 5 1",
+      "1 2m 1"
+    ],
+    "seq": "1 2m 1 3m 1 3m 4 1 3m 5 3m 6m 5 3m 1 5 1 3m 5 1 5 4 1 6m 1 2m 5 2m 1 2m 1 2m 5 2m 1 6m 1 5 1 2m 6m 2m 4 5 1 4 5 1 3m 6m 1 5 1 3m 1 2m 3m 1 5 1 3m 5 1 3m 1 2m 1"
+  },
+  "progressions": {
+    "*": "5 1 3m"
+  }
+}

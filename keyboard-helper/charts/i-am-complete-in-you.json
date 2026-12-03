@@ -1,0 +1,20 @@
+{
+  "title": "I am Complete in You",
+  "file": "songs/I/I am Complete in You.txt",
+  "key": "F#",
+  "keyNote": "1-5 vamp",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (R3M094cJeTM), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "5 1 5",
+      "1 5 1",
+      "1 3m 1"
+    ],
+    "seq": "4 5 4 1 3m 5 1 5 1 5 1 5 4 3m 1 5 4 2m 5 1 3m 1 3m 5 1 5 1 3m 1 3m 1 4 1 5 1 2m 4 3m 5 1 3m 2m 1 5 4 1 4 1 3m 4 5 1 4 6m 3m 1 3m 1 5 1 5 1 5"
+  },
+  "progressions": {
+    "*": "5 1 5"
+  }
+}

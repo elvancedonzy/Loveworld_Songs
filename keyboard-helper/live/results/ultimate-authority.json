@@ -1,0 +1,21 @@
+{
+ "slug": "ultimate-authority",
+ "title": "Ultimate Authority",
+ "songFile": "songs/U/Ultimate Authority.txt",
+ "videoId": "R0e1F5Rhk8Y",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.82,
+ "windows": [
+  "D# 0.85",
+  "D# 0.77",
+  "G# 0.67",
+  "D# 0.76"
+ ],
+ "loop": "1 4 1 x13; 4 1 4 x10; 1 4 1 4 x8",
+ "seq": "1 4 1 4 1 6m 1 4 1 6m 1 3m 2m 1 4 1 2m 4 1 4 1 4 1 4 1 4 2m 1 4 1 4 1 6m 1 4 1 4 1 4 5 4 1 4 1 4 1 2m 1 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": "3 of 4 windows D#; capture began after ad"
+}

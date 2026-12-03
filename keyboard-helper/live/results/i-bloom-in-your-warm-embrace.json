@@ -1,0 +1,21 @@
+{
+ "slug": "i-bloom-in-your-warm-embrace",
+ "title": "I Bloom In Your Warm Embrace",
+ "songFile": "songs/I/I Bloom In Your Warm Embrace.txt",
+ "videoId": "SPpk_3yDSTo",
+ "status": "ok",
+ "key": "F#",
+ "minorFrom": null,
+ "corr": 0.74,
+ "windows": [
+  "C# 0.86",
+  "F# 0.75",
+  "F# 0.67",
+  "C# 0.79"
+ ],
+ "loop": "1 5 1 x7; 4 1 5 x5; 5 1 4 x5",
+ "seq": "5 3m 4 1 5 1 4 1 5 4 1 5 1 2m 1 5 1 4 5 1 4 1 5 1 4 5 1 5 4 5 1 3m 1 4 2m 1 3m 1 5 1 4 5 3m 5 1 3m 2m 1 2m 1 5 4 1 5 4 1 2m 1 6m 1 5 1 5 1 5",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "key split F#/C#"
+}

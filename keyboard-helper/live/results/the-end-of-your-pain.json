@@ -1,0 +1,21 @@
+{
+ "slug": "the-end-of-your-pain",
+ "title": "The End of your Pain",
+ "songFile": "songs/T/The End of your Pain.txt",
+ "videoId": "CD8zmYPJDCk",
+ "status": "ok",
+ "key": "E",
+ "minorFrom": null,
+ "corr": 0.7,
+ "windows": [
+  "A 0.70",
+  "E 0.66",
+  "E 0.60",
+  "E 0.77"
+ ],
+ "loop": "1 4 1 x9; 4 1 4 x5; 1 4 1 4 x4",
+ "seq": "4 2m 1 5 3m 4 1 3m 1 4 3m 2m 4 3m 6m 5 4 2m 5 4 5 1 4 1 4 1 5 2m 1 4 1 4 1 4 5 1 4 1 5 4 1 6m 1 4 1 2m 4 1 5 4 3m 1 5 4 1 4 1 4 1 2m 1 4 5 1 5 1 4 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": ""
+}

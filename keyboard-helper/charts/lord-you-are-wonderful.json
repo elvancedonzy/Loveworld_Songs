@@ -1,0 +1,20 @@
+{
+  "title": "Lord, You are Wonderful",
+  "file": "songs/L/Lord, You are Wonderful.txt",
+  "key": "C",
+  "keyNote": "second run (240-373s, corr 0.64) beat first run (30-210s, C 0.50); windows lean F (2 of 3), so F is a likely alternative key; strong 2m use key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (atcFLRPNnck), 133 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "4 5 4",
+      "5 4 2m",
+      "4 2m 4"
+    ],
+    "seq": "4 5 4 2m 4 2m 5 2m 4 2m 3m 6m 2m 1 2m 1 5 2m 5 2m 6m 5 6m 1 4 5 1 4 3m 2m 1 4 2m 5 1 4 2m 1 4 5 4 2m 4 5 2m 4 3m 4 1 4"
+  },
+  "progressions": {
+    "*": "4 5 4"
+  }
+}

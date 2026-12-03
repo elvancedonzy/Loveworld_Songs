@@ -1,0 +1,55 @@
+{
+ "slug": "glorious-god",
+ "title": "Glorious God",
+ "videoId": "tg4Z2Y2eGkI",
+ "chapters": [
+  [
+   "Introduction and welcome",
+   0
+  ],
+  [
+   "Key of F chord progression",
+   97
+  ],
+  [
+   "Detailed song breakdown",
+   183
+  ],
+  [
+   "Conclusion and recap",
+   305
+  ]
+ ],
+ "tutorKey": "F",
+ "chordsSaid": [
+  {
+   "t": 40,
+   "text": "doing it in the key of f"
+  },
+  {
+   "t": 95,
+   "text": "it's a 671 beginning"
+  },
+  {
+   "t": 172,
+   "text": "a four five three but you maintain the four then you move to a five"
+  },
+  {
+   "t": 203,
+   "text": "that's a 36 then you do a two five one"
+  },
+  {
+   "t": 242,
+   "text": "six seven one four"
+  },
+  {
+   "t": 312,
+   "text": "six seven one from one to four, then five over the four, and three, two six, two five one, then a flat seven or five you begin again"
+  }
+ ],
+ "sectionChords": {
+  "Whole song": "6 7 1 / 1 4 / 5/4 3 / 6 2 / 5 1 / b7 or 5"
+ },
+ "confidence": "stated",
+ "notes": "Chapters are auto-generated (generic). First 40 s is intro chat. Recap at 5:05 gives a clean one-line progression. Frame at 1:20: chord box blank (between chords), nothing read. Recording measured A (loop 1 4 5), tutor plays F: mismatch, unexplained. On-screen overlay: every video shows a MIDI display (chord-name box, lit keys, a key-signature box stuck on 'C Maj' that must be ignored) above a second keyboard with the tutor's hands from above. The chord-name box is a machine-readable per-moment chord label (OCR-able). It is sometimes blank between chords and sometimes names only an interval or single note."
+}

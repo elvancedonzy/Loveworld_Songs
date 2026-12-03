@@ -1,0 +1,21 @@
+{
+ "slug": "your-faithfulness-is-for-all-generations",
+ "title": "Your Faithfulness Is for All Generations",
+ "songFile": "songs/Y/Your Faithfulness Is for All Generations.txt",
+ "videoId": "VgKHAHEmIn8",
+ "status": "ok",
+ "key": "F",
+ "minorFrom": null,
+ "corr": 0.63,
+ "windows": [
+  "A# 0.41",
+  "F 0.78",
+  "F 0.57",
+  "A# 0.76"
+ ],
+ "loop": "4 1 4 x9; 1 4 1 x7; 1 4 1 4 x7",
+ "seq": "4 5 1 6m 4 5 1 6m 3m 4 1 3m 4 1 4 2m 6m 1 4 1 4 5 1 2m 1 4 1 4 1 4 1 4 1 4 1 4 5 4 1 4 5 4 1 2m 1 6m 2m 4 2m 4 6m 1 4 1 4",
+ "secs": 180,
+ "confidence": "low",
+ "note": "fuzzy title match; verify windows split F/A#; I-IV vamp so F vs A# is ambiguous key uncertain"
+}

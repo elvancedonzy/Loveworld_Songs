@@ -1,0 +1,18 @@
+{
+  "title": "The Greatest Lord",
+  "file": "songs/T/The Greatest Lord.txt",
+  "key": "D#",
+  "keyNote": "The tutor plays this in Eb; the recording key shown may differ. Pick the key the singer is using. Same key as the recording reading. His intro is 4 1 5. His spoken fragments are not tied to lines, so the verse order is approximate.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "Nibr6pPndM8",
+    "key": "Eb",
+    "stated": false
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video Nibr6pPndM8), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "VERSE": "1 5 4 6m 5 4 2m 1 6m 5 4"
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "perfect-and-complete",
+ "title": "Perfect and Complete",
+ "songFile": "songs/P/Perfect and Complete.txt",
+ "videoId": "SFiHbkFxkiE",
+ "status": "ok",
+ "key": "B",
+ "minorFrom": null,
+ "corr": 0.8,
+ "windows": [
+  "B 0.86",
+  "B 0.78",
+  "E 0.79",
+  "B 0.80"
+ ],
+ "loop": "1 4 1 x4; 4 1 6m x3; 6m 4 1 x3",
+ "seq": "1 5 1 4 1 6m 4 1 4 1 6m 4 1 2m 4 6m 5 1 4 2m 4 1 3m 4 6m 4 6m 4 1 2m 4 6m 5 4 1 4 1 6m 1 4 2m 1 3m 4 3m 4 1 4 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

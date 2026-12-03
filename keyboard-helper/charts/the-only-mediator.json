@@ -1,0 +1,20 @@
+{
+  "title": "The Only Mediator",
+  "file": "songs/T/The Only Mediator.txt",
+  "key": "A#",
+  "keyNote": "windows disagree on key; key may be uncertain; key uncertain; A# vs D# split (corr 0.61)",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (qy9GjhomTuo), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "4 1 4",
+      "1 4 1",
+      "1 4 5"
+    ],
+    "seq": "1 4 5 3m 1 5 1 5 1 4 5 4 1 5 4 1 4 1 4 1 4 6m 1 6m 4 5 1 4 1 4 6m 4 5 1 3m 1 4 6m 1 5 1 4 1 5 2m 4 1 5 2m 4 1 4 5 2m 4 1 4 1 2m 4 1 5 4 1 4 5 4 1 3m"
+  },
+  "progressions": {
+    "*": "4 1 4"
+  }
+}

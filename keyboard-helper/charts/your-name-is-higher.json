@@ -1,0 +1,20 @@
+{
+  "title": "Your Name Is Higher",
+  "file": "songs/Y/Your Name Is Higher.txt",
+  "key": "C#",
+  "keyNote": "Reader v3 (choir), 180 s listened (30-210 s). Key is an estimate, low confidence; top candidates C#, F#. Loops are a draft (draft+: repeat period found).",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (_zSU9Q7z-_I), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 4 1",
+      "4 1 4 1",
+      "1 6m 1"
+    ],
+    "seq": "1 5 1 4 1 2m 4 1 4 1 6m 1 2m 6m 1 6m 1 6m 4 1 4 1 6m 1 6m 4 1 4 1 4 1 5 4 2m 1 5 4 1 5 3m 4 1 5 6m 4 1 6m 4 2m 1 6m 1 4 6m 1 5 1 4 1 2m 5"
+  },
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

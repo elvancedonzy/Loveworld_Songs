@@ -1,0 +1,20 @@
+{
+  "title": "Splendor",
+  "file": "songs/S/Splendor.txt",
+  "key": "A",
+  "keyNote": "Reader v3 (choir), 180 s listened (30-210 s). Key is an estimate, low confidence; top candidates A, E. Loops are a draft (draft+: repeat period found).",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (2AH9my2MVTY), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "4 1 5",
+      "2m 4 1",
+      "2m 4 1 5"
+    ],
+    "seq": "1 5 2m 4 1 5 1 2m 4 1 5 2m 4 1 5 2m 4 1 5 2m 4 1 2m 4 1 5 2m 4 1 5 2m 4 1 5 1 2m 5 4 1 5 1 2m 4 1 5 2m 1 4 1 5 2m 4 1 5 2m 4"
+  },
+  "progressions": {
+    "*": "4 1 5"
+  }
+}

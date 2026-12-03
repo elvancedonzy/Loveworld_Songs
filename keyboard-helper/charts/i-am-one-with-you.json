@@ -1,0 +1,18 @@
+{
+  "title": "I am One with You",
+  "file": "songs/I/I am One with You.txt",
+  "key": "G#",
+  "keyNote": "The tutor plays this in Ab; the recording key shown may differ. Pick the key the singer is using. This is his intro loop, which he says returns after the first stanza. He did not say whether the 3 is major. His verse figure (1 7 6) is ambiguous and not charted.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "h5_2tON3CcY",
+    "key": "Ab",
+    "stated": false
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video h5_2tON3CcY), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "*": "1 6m 4 3m b7 4"
+  }
+}

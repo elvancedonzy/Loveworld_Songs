@@ -1,0 +1,21 @@
+{
+ "slug": "healer-divine",
+ "title": "Healer Divine",
+ "songFile": "songs/H/Healer Divine.txt",
+ "videoId": "R3Ji_oQIfpo",
+ "status": "ok",
+ "key": "B",
+ "minorFrom": null,
+ "corr": 0.9,
+ "windows": [
+  "B 0.93",
+  "E 0.74",
+  "B 0.81",
+  "B 0.87"
+ ],
+ "loop": "1 4 1 x5; 4 1 4 x5; 5 4 1 x3",
+ "seq": "1 4 1 5 3m 4 1 3m 4 5 4 5 1 4 6m 5 4 1 4 1 4 5 4 1 2m 1 2m 5 1 3m 1 6m 1 6m 3m 4 1 4 1 4 1 5 4 1 2m 5 6m 1 5 1 5 1 4 1 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

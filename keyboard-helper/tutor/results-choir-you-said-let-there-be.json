@@ -1,0 +1,266 @@
+{
+ "slug": "you-said-let-there-be",
+ "reader": "choir reader v3 (tools/analyze.js)",
+ "window": {
+  "fromSecond": 30,
+  "toSecond": 210
+ },
+ "key": "F#",
+ "keyCandidates": [
+  "F#",
+  "B",
+  "C#"
+ ],
+ "keyMargin": 0.0092,
+ "oracleKey": "F#",
+ "oracleStrength": "weak",
+ "oracleMembersAgree": false,
+ "keyAgreesWithOracle": true,
+ "tutorKey": "F#",
+ "oldKey": "F#",
+ "modulating": false,
+ "segmentKeys": [
+  {
+   "from": 30,
+   "to": 75,
+   "key": "F#",
+   "margin": 0.001
+  },
+  {
+   "from": 75,
+   "to": 120,
+   "key": "F#",
+   "margin": 0.011
+  },
+  {
+   "from": 120,
+   "to": 165,
+   "key": "F#",
+   "margin": 0.02
+  },
+  {
+   "from": 165,
+   "to": 210,
+   "key": "F#",
+   "margin": 0.003
+  }
+ ],
+ "sequenceAtReaderKey": [
+  "6m",
+  "2m",
+  "6m",
+  "3m",
+  "2m",
+  "6m",
+  "2m",
+  "6m",
+  "2m",
+  "6m",
+  "2m",
+  "4",
+  "6m",
+  "5",
+  "2m",
+  "6m",
+  "2m",
+  "6m",
+  "3m",
+  "2m",
+  "6m",
+  "4",
+  "2m",
+  "6m",
+  "3m",
+  "6m",
+  "4",
+  "2m",
+  "6m",
+  "4",
+  "3m",
+  "6m",
+  "2m",
+  "6m",
+  "4",
+  "2m",
+  "4",
+  "3m",
+  "2m",
+  "4",
+  "1",
+  "6m",
+  "2m",
+  "1",
+  "5",
+  "2m",
+  "3m",
+  "6m",
+  "4",
+  "2m",
+  "4",
+  "3m",
+  "2m",
+  "4",
+  "1",
+  "2m",
+  "1",
+  "2m",
+  "6m",
+  "2m",
+  "1",
+  "3m",
+  "2m",
+  "4",
+  "1",
+  "2m",
+  "6m",
+  "2m",
+  "3m",
+  "6m",
+  "4",
+  "2m"
+ ],
+ "loopsAtReaderKey": [
+  {
+   "loop": "2m 6m 2m",
+   "count": 6
+  },
+  {
+   "loop": "6m 2m 6m",
+   "count": 5
+  },
+  {
+   "loop": "6m 4 2m",
+   "count": 5
+  },
+  {
+   "loop": "2m 6m 2m 6m",
+   "count": 3
+  }
+ ],
+ "sequenceAtOracleKey": {
+  "key": "F#",
+  "sequence": [
+   "6m",
+   "2m",
+   "6m",
+   "3m",
+   "2m",
+   "6m",
+   "2m",
+   "6m",
+   "2m",
+   "6m",
+   "2m",
+   "4",
+   "6m",
+   "5",
+   "2m",
+   "6m",
+   "2m",
+   "6m",
+   "3m",
+   "2m",
+   "6m",
+   "4",
+   "2m",
+   "6m",
+   "3m",
+   "6m",
+   "4",
+   "2m",
+   "6m",
+   "4",
+   "3m",
+   "6m",
+   "2m",
+   "6m",
+   "4",
+   "2m",
+   "4",
+   "3m",
+   "2m",
+   "4",
+   "1",
+   "6m",
+   "2m",
+   "1",
+   "5",
+   "2m",
+   "3m",
+   "6m",
+   "4",
+   "2m",
+   "4",
+   "3m",
+   "2m",
+   "4",
+   "1",
+   "2m",
+   "1",
+   "2m",
+   "6m",
+   "2m",
+   "1",
+   "3m",
+   "2m",
+   "4",
+   "1",
+   "2m",
+   "6m",
+   "2m",
+   "3m",
+   "6m",
+   "4",
+   "2m"
+  ],
+  "loops": [
+   {
+    "loop": "2m 6m 2m",
+    "count": 6
+   },
+   {
+    "loop": "6m 2m 6m",
+    "count": 5
+   },
+   {
+    "loop": "6m 4 2m",
+    "count": 5
+   },
+   {
+    "loop": "2m 6m 2m 6m",
+    "count": 3
+   }
+  ]
+ },
+ "tutor": {
+  "loop": [
+   "6m",
+   "5",
+   "4",
+   "2m",
+   "3m"
+  ],
+  "loopChords": "6m 5 4 2m 3",
+  "confidence": "partly"
+ },
+ "chordShare": {
+  "1": 0.07,
+  "4": 0.11,
+  "5": 0.02,
+  "6m": 0.3,
+  "2m": 0.4,
+  "3m": 0.1
+ },
+ "meanConf": 0.67,
+ "repeatPeriodSeconds": 28,
+ "confidence": {
+  "key": "low",
+  "chords": "draft",
+  "loops": "draft+"
+ },
+ "silentSeconds": 1,
+ "silentSecondsFirst": [
+  44
+ ],
+ "note": "key is a candidate only (about 45% exact vs the tutor-number oracle, 58% in the top two; mostly off by a fifth/fourth when wrong). Loops are drafts: numbers are relative to the reader key, so a wrong key shifts them."
+}

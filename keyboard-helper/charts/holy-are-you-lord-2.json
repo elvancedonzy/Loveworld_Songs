@@ -1,0 +1,19 @@
+{
+  "title": "Holy are You Lord",
+  "file": "songs/H/Holy are You Lord.txt",
+  "key": "D#",
+  "keyNote": "",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (nHfy3h1iz9Q), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 5 1 (x11)",
+      "5 1 5 (x9)"
+    ],
+    "seq": "1 5 1 5 3m 1 4 5 3m 5 1 5 1 3m 5 1 5 1 4 5 1 5 1 5 1 6m 1 4 2m 1 5 1 5 1 5 1 4 5 1 5 1 5 1 2m 6m 1 5 1 3m"
+  },
+  "progressions": {
+    "*": "1 5 1 (x11)"
+  }
+}

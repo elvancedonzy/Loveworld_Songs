@@ -1,0 +1,21 @@
+{
+ "slug": "the-citadel-of-safety-2",
+ "title": "The Citadel of Safety",
+ "songFile": "songs/T/The Citadel of Safety.txt",
+ "videoId": "HqjIxABfwtY",
+ "status": "ok",
+ "key": "F",
+ "minorFrom": null,
+ "corr": 0.61,
+ "windows": [
+  "F 0.53",
+  "C 0.61",
+  "F 0.74",
+  "F 0.45"
+ ],
+ "loop": "1 5 1 x7; 4 1 5 x4; 1 2m 1 x4",
+ "seq": "1 5 1 2m 4 1 6m 4 1 5 1 3m 1 4 1 5 1 5 1 4 1 2m 1 5 2m 1 5 1 6m 5 4 6m 4 5 1 5 2m 4 1 5 3m 4 1 5 1 2m 1 2m 1 2m 1 4 1 2m 5 1 2m 3m 2m 1 5 1 5",
+ "secs": 180,
+ "confidence": "low",
+ "note": ""
+}

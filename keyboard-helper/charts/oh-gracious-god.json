@@ -1,0 +1,20 @@
+{
+  "title": "Oh, Gracious God",
+  "file": "songs/O/Oh, Gracious God.txt",
+  "key": "G#",
+  "keyNote": "",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (HqHQdBDXkpw), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "4 5 1",
+      "1 4 1",
+      "1 4 5"
+    ],
+    "seq": "3m 4 5 1 4 5 4 5 1 6m 4 1 5 6m 1 3m 1 4 5 1 4 1 6m 4 6m 5 3m 2m 4 5 1 3m 1 5 4 1 4 5 2m 1 4 1 4 1 2m 6m 2m 4 1 5 6m 1 5 1 2m 1 6m 4 5 4 5 1 4 1 4 1 4 5"
+  },
+  "progressions": {
+    "*": "4 5 1"
+  }
+}

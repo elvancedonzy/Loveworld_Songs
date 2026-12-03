@@ -1,0 +1,21 @@
+{
+ "slug": "we-are-in-you",
+ "title": "We Are In You",
+ "songFile": "songs/W/We Are In You.txt",
+ "videoId": "zt2gZn5xNak",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.67,
+ "windows": [
+  "G 0.63",
+  "G 0.70",
+  "D 0.79",
+  "G 0.59"
+ ],
+ "loop": "1 5 1 x4; 1 3m 5 x3; 5 1 5 x3",
+ "seq": "5 1 6m 2m 1 5 3m 1 4 1 5 3m 1 6m 1 5 1 3m 1 3m 5 1 5 6m 1 3m 5 4 1 3m 5 1 5 1 5 1 2m 4 1 5 6m 1 6m 1 5 1 4 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": ""
+}

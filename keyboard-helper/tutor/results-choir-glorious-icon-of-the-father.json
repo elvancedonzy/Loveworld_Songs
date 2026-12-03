@@ -1,0 +1,272 @@
+{
+ "slug": "glorious-icon-of-the-father",
+ "reader": "choir reader v3 (tools/analyze.js)",
+ "window": {
+  "fromSecond": 30,
+  "toSecond": 210
+ },
+ "key": "A#",
+ "keyCandidates": [
+  "A#",
+  "F",
+  "D#"
+ ],
+ "keyMargin": 0.0089,
+ "oracleKey": "G#",
+ "oracleStrength": "weak",
+ "oracleMembersAgree": false,
+ "keyAgreesWithOracle": false,
+ "tutorKey": "Bb",
+ "oldKey": "A#",
+ "modulating": false,
+ "segmentKeys": [
+  {
+   "from": 30,
+   "to": 75,
+   "key": "A#",
+   "margin": 0.006
+  },
+  {
+   "from": 75,
+   "to": 120,
+   "key": "F",
+   "margin": 0.004
+  },
+  {
+   "from": 120,
+   "to": 165,
+   "key": "A#",
+   "margin": 0.011
+  },
+  {
+   "from": 165,
+   "to": 210,
+   "key": "A#",
+   "margin": 0.012
+  }
+ ],
+ "sequenceAtReaderKey": [
+  "6m",
+  "4",
+  "5",
+  "4",
+  "1",
+  "5",
+  "4",
+  "2m",
+  "5",
+  "3m",
+  "1",
+  "6m",
+  "4",
+  "2m",
+  "5",
+  "4",
+  "6m",
+  "1",
+  "4",
+  "6m",
+  "2m",
+  "6m",
+  "5",
+  "1",
+  "4",
+  "1",
+  "4",
+  "6m",
+  "5",
+  "1",
+  "4",
+  "1",
+  "2m",
+  "1",
+  "4",
+  "3m",
+  "5",
+  "3m",
+  "1",
+  "6m",
+  "2m",
+  "4",
+  "1",
+  "4",
+  "1",
+  "6m",
+  "2m",
+  "1",
+  "5",
+  "3m",
+  "6m",
+  "b7",
+  "6m",
+  "4",
+  "1",
+  "2m",
+  "4",
+  "1",
+  "6m",
+  "4",
+  "2m",
+  "5",
+  "1",
+  "2m",
+  "b7",
+  "2m",
+  "5",
+  "3m",
+  "4",
+  "6m",
+  "4",
+  "2m",
+  "6m",
+  "1",
+  "4",
+  "6m",
+  "4",
+  "1",
+  "5"
+ ],
+ "loopsAtReaderKey": [
+  {
+   "loop": "6m 4 2m",
+   "count": 3
+  },
+  {
+   "loop": "4 2m 5",
+   "count": 3
+  },
+  {
+   "loop": "1 4 6m",
+   "count": 3
+  },
+  {
+   "loop": "1 4 1",
+   "count": 3
+  }
+ ],
+ "sequenceAtOracleKey": {
+  "key": "G#",
+  "sequence": [
+   "2m",
+   "5",
+   "6m",
+   "5",
+   "2m",
+   "6m",
+   "5",
+   "3m",
+   "2m",
+   "5",
+   "3m",
+   "5",
+   "3m",
+   "6m",
+   "5",
+   "3m",
+   "6m",
+   "2m",
+   "5",
+   "2m",
+   "5",
+   "6m",
+   "2m",
+   "5",
+   "2m",
+   "3m",
+   "2m",
+   "5",
+   "6m",
+   "5",
+   "6m",
+   "2m",
+   "5",
+   "3m",
+   "5",
+   "2m",
+   "5",
+   "3m",
+   "2m",
+   "6m",
+   "2m",
+   "3m",
+   "1",
+   "5",
+   "2m",
+   "3m",
+   "5",
+   "2m",
+   "6m",
+   "5",
+   "3m",
+   "6m",
+   "5",
+   "2m",
+   "3m",
+   "1",
+   "3m",
+   "6m",
+   "2m",
+   "5",
+   "3m",
+   "5",
+   "2m",
+   "5",
+   "2m",
+   "6m"
+  ],
+  "loops": [
+   {
+    "loop": "2m 5 3m",
+    "count": 4
+   },
+   {
+    "loop": "6m 2m 5",
+    "count": 4
+   },
+   {
+    "loop": "2m 5 3m 5",
+    "count": 3
+   },
+   {
+    "loop": "2m 5 6m",
+    "count": 3
+   }
+  ]
+ },
+ "tutor": {
+  "loop": [
+   "2m",
+   "5",
+   "3m",
+   "6m",
+   "5"
+  ],
+  "loopChords": "2m 5 3m 6(major) 5",
+  "confidence": "partly"
+ },
+ "chordShare": {
+  "1": 0.26,
+  "4": 0.22,
+  "5": 0.13,
+  "6m": 0.17,
+  "2m": 0.12,
+  "3m": 0.07,
+  "b7": 0.02
+ },
+ "meanConf": 0.62,
+ "repeatPeriodSeconds": null,
+ "confidence": {
+  "key": "low",
+  "chords": "draft",
+  "loops": "draft"
+ },
+ "silentSeconds": 6,
+ "silentSecondsFirst": [
+  30,
+  35,
+  48,
+  52,
+  53
+ ],
+ "note": "key is a candidate only (about 45% exact vs the tutor-number oracle, 58% in the top two; mostly off by a fifth/fourth when wrong). Loops are drafts: numbers are relative to the reader key, so a wrong key shifts them."
+}

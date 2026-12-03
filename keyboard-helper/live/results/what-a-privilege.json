@@ -1,0 +1,21 @@
+{
+ "slug": "what-a-privilege",
+ "title": "What A Privilege",
+ "songFile": "songs/W/What A Privilege.txt",
+ "videoId": "-POgQNQy1NM",
+ "status": "ok",
+ "key": "F",
+ "minorFrom": null,
+ "corr": 0.68,
+ "windows": [
+  "G 0.54",
+  "F 0.62",
+  "F 0.72",
+  "C 0.74"
+ ],
+ "loop": "1 5 1 x9; 5 1 5 x8; 5 1 5 1 x8",
+ "seq": "5 1 5 1 6m 5 1 5 1 2m 5 1 2m 5 1 5 1 5 1 5 1 2m 5 1 4 1 2m 1 4 1 2m 4 1 5 2m 5 1 2m 1 4 6m 1 5 1 5 1 5 1 2m 5 1 5 1 4 5 3m 4 1 2m 5",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "1-5 vamp; key split F/C/G"
+}

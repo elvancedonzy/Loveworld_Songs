@@ -1,0 +1,21 @@
+{
+ "slug": "your-dominion-is-for-eternity-2",
+ "title": "Your Dominion is for Eternity",
+ "songFile": "songs/Y/Your Dominion is for Eternity.txt",
+ "videoId": "B58y7lcxXHo",
+ "status": "ok",
+ "key": "B",
+ "minorFrom": "G#m",
+ "corr": 0.73,
+ "windows": [
+  "E 0.79",
+  "E 0.76",
+  "B 0.63",
+  "B 0.70"
+ ],
+ "loop": "1 4 1 x5; 4 1 4 x4; 6m 1 4 x3",
+ "seq": "6m 1 4 3m 2m 4 1 2m 1 2m 4 5 1 4 5 2m 1 4 2m 1 4 1 5 1 4 5 4 1 4 6m 1 4 1 4 1 6m 1 2m 4 1 6m 4 5 4 1 4 6m 1 4 1 4 5 4 6m 2m 1 6m 2m 1 4 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "windows split E/B (fourth apart); key uncertain"
+}

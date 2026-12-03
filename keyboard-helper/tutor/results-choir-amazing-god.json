@@ -1,0 +1,155 @@
+{
+ "slug": "amazing-god",
+ "reader": "choir reader v3 (tools/analyze.js)",
+ "window": {
+  "fromSecond": 30,
+  "toSecond": 210
+ },
+ "key": "C",
+ "keyCandidates": [
+  "C",
+  "G",
+  "D"
+ ],
+ "keyMargin": 0,
+ "oracleKey": null,
+ "oracleStrength": null,
+ "oracleMembersAgree": null,
+ "keyAgreesWithOracle": null,
+ "tutorKey": "Db",
+ "oldKey": null,
+ "modulating": false,
+ "segmentKeys": [
+  {
+   "from": 30,
+   "to": 75,
+   "key": "C",
+   "margin": 0
+  },
+  {
+   "from": 75,
+   "to": 120,
+   "key": "C",
+   "margin": 0
+  },
+  {
+   "from": 120,
+   "to": 165,
+   "key": "C",
+   "margin": 0
+  },
+  {
+   "from": 165,
+   "to": 210,
+   "key": "C",
+   "margin": 0
+  }
+ ],
+ "sequenceAtReaderKey": [
+  "6m",
+  "4",
+  "1",
+  "3m",
+  "5",
+  "1",
+  "6m",
+  "1",
+  "3m",
+  "5",
+  "3m",
+  "6m",
+  "1",
+  "5",
+  "6m",
+  "3m",
+  "4",
+  "1",
+  "3m",
+  "5",
+  "6m",
+  "1",
+  "4",
+  "1",
+  "3m",
+  "5",
+  "6m",
+  "1",
+  "6m",
+  "1",
+  "3m",
+  "5",
+  "1",
+  "5",
+  "6m",
+  "4",
+  "3m",
+  "1",
+  "5",
+  "6m",
+  "4",
+  "6m",
+  "3m",
+  "5",
+  "6m",
+  "4",
+  "6m",
+  "3m",
+  "5",
+  "6m",
+  "1",
+  "3m",
+  "5",
+  "6m",
+  "1",
+  "5",
+  "6m",
+  "1",
+  "5",
+  "6m",
+  "1",
+  "5",
+  "6m",
+  "3m"
+ ],
+ "loopsAtReaderKey": [
+  {
+   "loop": "1 3m 5",
+   "count": 6
+  },
+  {
+   "loop": "1 5 6m",
+   "count": 6
+  },
+  {
+   "loop": "5 6m 1",
+   "count": 6
+  },
+  {
+   "loop": "3m 5 6m",
+   "count": 5
+  }
+ ],
+ "sequenceAtOracleKey": null,
+ "tutor": {
+  "loop": null,
+  "loopChords": null,
+  "confidence": "partly"
+ },
+ "chordShare": {
+  "1": 0.33,
+  "4": 0.06,
+  "5": 0.24,
+  "6m": 0.26,
+  "3m": 0.11
+ },
+ "meanConf": 0.69,
+ "repeatPeriodSeconds": 12,
+ "confidence": {
+  "key": "low",
+  "chords": "draft",
+  "loops": "draft+"
+ },
+ "silentSeconds": 0,
+ "silentSecondsFirst": [],
+ "note": "key is a candidate only (about 45% exact vs the tutor-number oracle, 58% in the top two; mostly off by a fifth/fourth when wrong). Loops are drafts: numbers are relative to the reader key, so a wrong key shifts them."
+}

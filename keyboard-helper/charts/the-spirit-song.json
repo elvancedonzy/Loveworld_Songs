@@ -1,0 +1,11 @@
+{
+  "title": "The Spirit Song",
+  "file": "songs/T/The Spirit Song.txt",
+  "key": "A",
+  "keyNote": "Recording is in A. The key stayed the same through the first 3 minutes; the loop is a best guess and the verses may lean on 1 4 5 instead.",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers Praise Night 29 recording on YouTube (Ulvh-P5JWEc), 0:20 to 3:20, 2026-12",
+  "progressions": {
+    "*": "1 6m 5 4"
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "our-sufficiency",
+ "title": "Our Sufficiency",
+ "songFile": "songs/O/Our Sufficiency.txt",
+ "videoId": "c3U-vFf_2Ow",
+ "status": "ok",
+ "key": "F",
+ "minorFrom": null,
+ "corr": 0.81,
+ "windows": [
+  "F 0.80",
+  "F 0.71",
+  "F 0.62",
+  "F 0.82"
+ ],
+ "loop": "1 5 1 x8; 1 3m 1 x6; 5 1 5 x6",
+ "seq": "1 2m 1 3m 1 5 6m 1 6m 1 5 6m 5 1 5 1 5 1 5 1 3m 1 6m 3m 1 5 1 3m 1 2m 3m 1 6m 1 6m 1 6m 1 5 1 5 4 1 5 1 5 1 5 1 3m 1 3m 1 3m 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "oh-how-marvelous",
+ "title": "Oh How Marvelous",
+ "videoId": "aBroma4TjmQ",
+ "chapters": [],
+ "tutorKey": "G",
+ "chordsSaid": [
+  {"t":10,"text":"we're doing it today in the key of G"},
+  {"t":47,"text":"(verse starts) one then you do ..."},
+  {"t":57,"text":"three ... then four"},
+  {"t":69,"text":"six"},
+  {"t":83,"text":"they do the six five"},
+  {"t":103,"text":"that six ... five"},
+  {"t":113,"text":"two sorry three rather"},
+  {"t":120,"text":"then six then five then come back"},
+  {"t":141,"text":"five ... one ... five"},
+  {"t":160,"text":"then the last part ... one"},
+  {"t":178,"text":"five"}
+ ],
+ "sectionChords": {"Verse": "1 3m 4 6m 5 / 6m 5 / 3m 6m 5"},
+ "loopChords": "6m 5",
+ "confidence": "partly",
+ "notes": "Key G stated at 0:10. No chapters. Spoken numbers are interleaved with sung lyric fragments so ordering is approximate; section grouping and minor qualities are my assumptions. 'six five' repeats (1:23, 1:43) and '3, 6, 5' (1:53-2:00) are the clearest. No MIDI chord box in this video (plain video + keyboard), so no boxSamples. Video title is 'How Marvelous' (fuzzy match, same song).",
+ "boxSamples": []
+}

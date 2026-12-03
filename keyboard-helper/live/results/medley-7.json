@@ -1,0 +1,21 @@
+{
+ "slug": "medley-7",
+ "title": "Medley 7",
+ "songFile": "songs/M/Medley 7.txt",
+ "videoId": "ds5g3cmADws",
+ "status": "ok",
+ "key": "C#",
+ "minorFrom": null,
+ "corr": 0.7,
+ "windows": [
+  "C# 0.80",
+  "C# 0.69",
+  "C# 0.58",
+  "G# 0.71"
+ ],
+ "loop": "1 4 1 x9; 4 1 4 x6; 5 1 5 x5",
+ "seq": "1 4 1 2m 4 1 4 1 4 1 6m 2m 1 3m 1 4 1 4 1 6m 1 4 1 4 1 3m 1 6m 1 4 1 4 1 4 5 1 5 1 5 1 5 6m 5 1 6m 5 1 5 1 5 1",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "medley; key measured over first 3 min only; later songs may modulate"
+}

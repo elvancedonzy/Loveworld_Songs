@@ -1,0 +1,21 @@
+{
+ "slug": "precious-word-of-truth",
+ "title": "Precious Word Of Truth",
+ "songFile": "songs/P/Precious Word Of Truth.txt",
+ "videoId": "ibQMWbwNlxo",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.8,
+ "windows": [
+  "G 0.85",
+  "G 0.70",
+  "C 0.81",
+  "G 0.66"
+ ],
+ "loop": "4 1 4 x8; 1 4 6m x7; 4 1 4 6m x6",
+ "seq": "5 4 6m 4 6m 4 1 4 6m 4 1 4 6m 1 2m 4 1 4 6m 1 3m 2m 4 1 6m 1 2m 1 4 6m 1 2m 1 4 1 4 6m 4 5 4 1 4 6m 4 1 4 6m 1 2m 4 1 4 2m 1 2m 1 2m 1 2m 4 1 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": "4-heavy; C possible"
+}

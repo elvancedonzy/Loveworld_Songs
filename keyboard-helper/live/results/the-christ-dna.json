@@ -1,0 +1,21 @@
+{
+ "slug": "the-christ-dna",
+ "title": "The Christ DNA",
+ "songFile": "songs/T/The Christ DNA.txt",
+ "videoId": "PfHf97bzqXU",
+ "status": "ok",
+ "key": "F",
+ "minorFrom": null,
+ "corr": 0.68,
+ "windows": [
+  "F 0.77",
+  "F 0.62",
+  "C 0.56",
+  "F 0.84"
+ ],
+ "loop": "1 4 3m x3; 4 3m 1 x3; 6m 4 1 x2",
+ "seq": "1 5 6m 4 1 6m 4 1 4 1 3m 4 1 2m 1 5 4 1 3m 4 1 4 3m 1 5 1 6m 2m 4 3m 1 4 3m 6m 1 4 3m 1 3m 1 4 2m 6m 1 5 3m 1 3m 2m 1 6m 1 5 1 5 4 5 1 4 5 1",
+ "secs": 180,
+ "confidence": "low",
+ "note": "weak loops key uncertain"
+}

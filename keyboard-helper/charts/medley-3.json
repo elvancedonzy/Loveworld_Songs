@@ -1,0 +1,20 @@
+{
+  "title": "Medley 3",
+  "file": "songs/M/Medley 3.txt",
+  "key": "G",
+  "keyNote": "medley; key measured over first 3 min only; later songs may modulate",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (wZ8NUXfi6lk), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 5 1",
+      "1 4 1",
+      "4 1 5"
+    ],
+    "seq": "1 4 1 5 1 5 1 4 1 5 1 5 4 1 3m 1 5 6m 1 5 1 5 1 5 1 6m 5 1 4 1 5 4 1 5 4 1 4 1 4 1 3m 5 1 6m 5 1 6m"
+  },
+  "progressions": {
+    "*": "1 5 1"
+  }
+}

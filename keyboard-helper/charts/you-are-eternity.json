@@ -1,0 +1,20 @@
+{
+  "title": "You Are Eternity",
+  "file": "songs/Y/You Are Eternity.txt",
+  "key": "A#",
+  "keyNote": "all windows agree on A#",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (kc96oHBcPA4), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "4 1 4",
+      "1 4 6m",
+      "6m 1 4"
+    ],
+    "seq": "1 4 1 4 6m 5 6m 1 4 1 4 5 1 6m 1 6m 1 4 6m 4 6m 1 4 3m 4 5 1 3m 4 1 4 6m 4 1 3m 1 5 4 5 4 1 4 2m 1 2m"
+  },
+  "progressions": {
+    "*": "4 1 4"
+  }
+}

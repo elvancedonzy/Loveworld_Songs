@@ -1,0 +1,19 @@
+{
+  "title": "I Love You, Lord",
+  "file": "songs/I/I Love You, Lord.txt",
+  "key": "A#",
+  "keyNote": "The tutor plays this in F#; the recording key shown may differ. Pick the key the singer is using. He modulates up a semitone later in his version. The 6 in the bridge is played major. He uses a diminished chord before the 6 (not charted) and his chorus description is loose.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "2uv_BaiTd4Y",
+    "key": "F#",
+    "stated": false
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video 2uv_BaiTd4Y), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "*": "1 4 2m 5sus4 6m",
+    "BRIDGE": "6 4 5 3m 4"
+  }
+}

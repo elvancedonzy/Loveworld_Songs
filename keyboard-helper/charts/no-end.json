@@ -1,0 +1,20 @@
+{
+  "title": "No End",
+  "file": "songs/N/No End.txt",
+  "key": "F#",
+  "keyNote": "strong 1-3m-6m-4 loop",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (k1wQ9sNMFl8), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 3m 6m",
+      "3m 6m 4",
+      "6m 4 1"
+    ],
+    "seq": "4 6m 1 3m 6m 1 3m 6m 4 1 3m 6m 4 1 5 3m 4 5 1 3m 1 3m 1 4 1 3m 6m 4 1 3m 5 6m 4 1 3m 6m 4 1 3m 5 6m 4 1 3m 1 4 1 3m 6m 4 6m 3m 1 3m 6m 4 6m 1 3m 6m 4 1 5 6m"
+  },
+  "progressions": {
+    "*": "1 3m 6m"
+  }
+}

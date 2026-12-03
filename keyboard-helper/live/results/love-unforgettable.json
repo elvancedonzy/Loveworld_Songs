@@ -1,0 +1,21 @@
+{
+ "slug": "love-unforgettable",
+ "title": "Love, Unforgettable",
+ "songFile": "songs/L/Love, Unforgettable.txt",
+ "videoId": "jPOlLHNmQx8",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.8,
+ "windows": [
+  "G 0.78",
+  "G 0.88",
+  "G 0.64",
+  "G 0.78"
+ ],
+ "loop": "1 4 1 x4; 1 6m 2m x4; 2m 1 6m x4",
+ "seq": "2m 4 1 3m 2m 3m 2m 1 2m 3m 1 4 1 6m 4 1 4 6m 5 2m 1 4 1 3m 1 4 1 6m 2m 6m 2m 1 6m 2m 1 6m 2m 5 1 3m 2m 1 6m 1 2m 1 6m 2m 5 4 1 4 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": "long ads"
+}

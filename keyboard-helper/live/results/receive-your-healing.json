@@ -1,0 +1,21 @@
+{
+ "slug": "receive-your-healing",
+ "title": "Receive your Healing",
+ "songFile": "songs/R/Receive your Healing.txt",
+ "videoId": "BR1yRhwgFFE",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.44,
+ "windows": [
+  "B 0.57",
+  "C# 0.45",
+  "C# 0.41",
+  "D# 0.52"
+ ],
+ "loop": "4 1 4 x5; 5 1 6m x4; 1 4 1 x3",
+ "seq": "4 1 4 1 4 5 1 4 6m 4 1 4 1 2m 5 1 5 1 6m 5 4 5 4 1 4 1 6m 1 5 1 6m 2m 5 3m 4 5 4 2m 5 6m 2m 5 4 1 2m 5 3m 5 1 6m 2m 5 6m 1 5 1 4 5 1 3m 4 5 4 1 4 5 1 6m 4",
+ "secs": 180,
+ "confidence": "low",
+ "note": "video only 241s so no 240-420 retry key uncertain"
+}

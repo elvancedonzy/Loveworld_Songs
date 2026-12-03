@@ -1,0 +1,20 @@
+{
+  "title": "The Totality of Deity",
+  "file": "songs/T/The Totality of Deity.txt",
+  "key": "D#",
+  "keyNote": "stuck ad flag; fixed by one reload",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (F9Mba0sbyAE), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 5 1",
+      "5 1 5",
+      "5 1 5 1"
+    ],
+    "seq": "4 1 5 4 5 1 5 1 5 1 3m 4 2m 1 4 1 5 1 5 1 6m 1 4 1 5 1 4 5 1 4 1 4 5 1 5 1 5 1 5 3m 1 5 4 1 5 2m 1 3m 5 1 5 1 5 1 4 1 4 2m 1 5 1 4 1 4 1 4"
+  },
+  "progressions": {
+    "*": "1 5 1"
+  }
+}

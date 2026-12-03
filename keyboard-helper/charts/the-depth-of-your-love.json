@@ -1,0 +1,20 @@
+{
+  "title": "The Depth Of Your Love",
+  "file": "songs/T/The Depth Of Your Love.txt",
+  "key": "C",
+  "keyNote": "3 of 4 windows C; Am possible (6m/3m heavy) key uncertain",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (DCN0GjGGros), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "3m 4 6m",
+      "4 5 3m",
+      "5 3m 6m"
+    ],
+    "seq": "3m 4 6m 3m 4 3m 2m 4 5 3m 6m 3m 5 3m 6m 4 1 3m 4 2m 3m 4 6m 4 5 1 4 5 3m 1 3m 5 1 3m 6m 5 4 1 6m 5 6m 1 3m 5 4 3m 5 6m 4 2m 3m 4 5 1 5 4 3m 5 1 5 3m 4 6m"
+  },
+  "progressions": {
+    "*": "3m 4 6m"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Faithful God",
+  "file": "songs/F/Faithful God.txt",
+  "key": "F#",
+  "keyNote": "Reader v3 (choir), 180 s listened (30-210 s). Key is an estimate, low confidence; top candidates F#, C#. Loops are a draft (draft+: repeat period found). Possible key change (consecutive 45 s blocks on another key; informational).",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (IsCUbyhdE28), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "6m 3m 6m",
+      "5 3m 6m",
+      "3m 6m 2m"
+    ],
+    "seq": "5 3m 6m 5 6m 1 3m 6m 2m 5 6m 2m 5 1 6m 5 6m 3m 6m 2m 5 3m 6m 5 1 3m 5 6m 3m 1 5 3m 6m 3m 6m 3m 6m 3m 1 5 1 3m 1 6m 5 2m 5 3m 6m 5 1 3m 6m 3m 6m 2m 5 3m 5 3m 6m 2m 5 6m 3m 6m 5 3m 6m 2m 3m 5 6m 3m 6m 5 3m 1 3m 6m 3m 6m"
+  },
+  "progressions": {
+    "*": "6m 3m 6m"
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "god-of-all-splendor",
+ "title": "God Of All Splendor",
+ "songFile": "songs/G/God Of All Splendor.txt",
+ "videoId": "i41gmtIowP0",
+ "status": "ok",
+ "key": "F",
+ "minorFrom": null,
+ "corr": 0.7,
+ "windows": [
+  "F 0.83",
+  "C 0.67",
+  "F 0.70",
+  "C 0.52"
+ ],
+ "loop": "1 4 5 x6; 4 5 1 x5; 1 4 5 1 x5",
+ "seq": "5 1 4 5 1 6m 1 5 1 2m 1 4 5 1 4 1 3m 4 5 2m 1 4 5 1 3m 1 6m 2m 4 1 4 5 1 5 1 3m 4 2m 1 3m 6m 4 3m 2m 1 5 1 3m 1 4 5 6m 3m 1 4 5 1 5 3m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "windows disagree on key; key may be uncertain"
+}

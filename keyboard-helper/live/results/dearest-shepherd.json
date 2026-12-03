@@ -1,0 +1,21 @@
+{
+ "slug": "dearest-shepherd",
+ "title": "Dearest Shepherd",
+ "songFile": "songs/D/Dearest Shepherd.txt",
+ "videoId": "XiHKJHSBc_c",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.87,
+ "windows": [
+  "G 0.86",
+  "G 0.82",
+  "G 0.84",
+  "G 0.79"
+ ],
+ "loop": "1 4 1 x7; 4 1 4 x7; 1 4 1 4 x6",
+ "seq": "1 4 1 4 1 4 1 4 1 4 2m 4 3m 1 4 1 4 5 4 6m 5 6m 4 5 4 1 6m 5 6m 1 6m 5 4 1 6m 1 2m 5 6m 1 5 1 5 6m 1 4 1 6m 1 4 1 4 5 4 1 4 5 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": "all windows agree on G"
+}

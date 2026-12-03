@@ -1,0 +1,126 @@
+{
+ "slug": "holy-god",
+ "title": "Holy God",
+ "videoId": "NOxfCe9yhc8",
+ "set": "held-out",
+ "reader": "tutor/reader.js v2",
+ "tutorKey": "F",
+ "tutorKeyNote": "inferred from his chord-name box (he does not state it)",
+ "readerKeyEstimate": "F",
+ "readerKeyEstimateNote": "estimated from chord fit; runner-up C (margin 0.014, margins under 0.05 deserve an ear check); profile method says C",
+ "chaptersFromVideo": [],
+ "tutorSaidBySection": {
+  "Verse": "1 2 6 5 / 1 2 6 5 1 6 5",
+  "Chorus": "4 7 1 7 6 6 2 5 6 7 1"
+ },
+ "tutorSaidNote": "what he said aloud (transcript), not necessarily what he played; numbers as spoken",
+ "readerSections": [
+  {
+   "name": "Whole song",
+   "start": 0,
+   "end": 225,
+   "readerChords": "1 4 5 6m 2m 4 2m 1 3m 2m 3m 5 1 2m 6m 3m 4 2m 5 1 3m 1 3m 2m 5 1 2m 1 4 6m 5 2m 1 2m 1 2m 6m 5 4 5 3m 1 2m 6m 4 5 1 2m 5 1 4 5 4 2m 5 3m 6m 1 5 6m 2m 5 2m 6m 5 1 4 1 4 5 1 6m 2m 5 1 4 3m 1 3m 2m 6m 2m 5 1 5 6m 3m 6m 2m 4 2m",
+   "readerLoops": [
+    "2m 5 1 (x5)",
+    "1 3m 2m (x3)",
+    "1 2m 6m (x3)",
+    "6m 2m 5 (x3)"
+   ],
+   "meanConfidence": 0.7
+  }
+ ],
+ "readerChordShareWindows": {
+  "1": 33,
+  "4": 16,
+  "5": 34,
+  "2m": 40,
+  "3m": 12,
+  "6m": 15
+ },
+ "referencePoints": [
+  {
+   "t": 18,
+   "tutor": "2m",
+   "reader": "2m",
+   "match": true
+  },
+  {
+   "t": 28,
+   "tutor": "6m",
+   "reader": "2m",
+   "match": false
+  },
+  {
+   "t": 40,
+   "tutor": "6m",
+   "reader": "1",
+   "match": false
+  },
+  {
+   "t": 76,
+   "tutor": "2m",
+   "reader": "2m",
+   "match": true
+  },
+  {
+   "t": 88,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  },
+  {
+   "t": 100,
+   "tutor": "5",
+   "reader": "3m",
+   "match": false
+  },
+  {
+   "t": 112,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  },
+  {
+   "t": 124,
+   "tutor": "5",
+   "reader": "1",
+   "match": false
+  },
+  {
+   "t": 136,
+   "tutor": "4",
+   "reader": "2m",
+   "match": false
+  },
+  {
+   "t": 148,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  },
+  {
+   "t": 160,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  },
+  {
+   "t": 172,
+   "tutor": "1",
+   "reader": "1",
+   "match": true
+  },
+  {
+   "t": 208,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  }
+ ],
+ "referenceAgreement": "8/13",
+ "caveats": [
+  "reader chords are plain number chords: 7ths, add9 and slash voicings are folded to the plain chord, chromatic chords (b7, 5m, 2) are not named",
+  "one label per 1.5 s window, good to about +/- 1 s; overall the reader agrees with the tutor chord box on about 77% of reference points (79% train, 73.5% held-out), so the sequences are drafts with flicker (single odd chords)",
+  "the tutor sequences compare section by section, not chord by chord (he speaks a loop once, the reader hears every repeat)"
+ ]
+}

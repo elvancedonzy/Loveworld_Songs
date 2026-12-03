@@ -1,0 +1,21 @@
+{
+ "slug": "power-belongs-to-you",
+ "title": "Power Belongs To You",
+ "songFile": "songs/P/Power Belongs To You.txt",
+ "videoId": "zRCMWq6oA5Q",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.82,
+ "windows": [
+  "G 0.81",
+  "G 0.81",
+  "G 0.80",
+  "G 0.78"
+ ],
+ "loop": "1 4 1 x8; 4 1 4 x7; 4 1 6m x6",
+ "seq": "4 1 6m 1 4 2m 1 4 1 4 1 4 1 6m 1 6m 4 1 6m 4 1 4 1 6m 4 1 4 1 4 1 4 6m 4 1 6m 4 6m 1 4 1 6m 5 4 1 4 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": "all windows agree on G"
+}

@@ -1,0 +1,26 @@
+{
+ "slug": "my-precious-lord",
+ "title": "My Precious Lord",
+ "videoId": "-h6GpOz-0BY",
+ "chapters": [["Introduction",0],["Song modulation explained",null]],
+ "tutorKey": "B",
+ "chordsSaid": [
+  {"t":56,"text":"starts from a key B and then to a key D, to a key F and then A flat"},
+  {"t":73,"text":"the progression is the same throughout the keys"},
+  {"t":91,"text":"it starts on a chord four"},
+  {"t":123,"text":"you start to run a chord four ... then you do a six"},
+  {"t":132,"text":"five"},
+  {"t":146,"text":"five then you modulate into the chord four of the next key"},
+  {"t":172,"text":"you can also take it to be a flat six, flat seven"},
+  {"t":193,"text":"flat six flat seven in the key of B ... ending on chord one"},
+  {"t":210,"text":"either moving to chord four of the next key, or flat six, flat seven then one (made minor = six of D)"},
+  {"t":240,"text":"four, there's six"},
+  {"t":340,"text":"you are still on four then you move to five"},
+  {"t":390,"text":"six five then ... move to four"}
+ ],
+ "sectionChords": {"Each key block": "4 6m 5 then 4 of next key (or b6 b7 1)"},
+ "loopChords": "4 6m 5",
+ "confidence": "stated",
+ "notes": "Song modulates B -> D -> F -> Ab (up a minor third each time, 3 modulations). Same progression in every key. Modulation device: go to chord IV of the next key, or play bVI bVII then I of the old key (made minor so it becomes vi of the new key, e.g. Bm = vi of D). Chapter titles seen: 'Introduction' (0:00) and 'Song modulation explained' (~0:22 in transcript headings; exact second not read). Chord-name box was not read legibly (my zooms framed only the instrument-name strip), so no boxSamples. Match is fuzzy but clearly the Loveworld song 'Precious Lord'. Video 12:48.",
+ "boxSamples": []
+}

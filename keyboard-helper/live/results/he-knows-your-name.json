@@ -1,0 +1,22 @@
+{
+ "slug": "he-knows-your-name",
+ "title": "He Knows Your Name",
+ "songFile": "songs/H/He Knows Your Name.txt",
+ "videoId": "xo2Et4fZ9J8",
+ "status": "ok",
+ "key": "B",
+ "minorFrom": "G#m",
+ "corr": 0.59,
+ "windows": [
+  "D# 0.82",
+  "D# 0.71",
+  "B 0.62",
+  "B 0.75",
+  "B 0.78"
+ ],
+ "loop": "1 4 1 x7; 4 1 4 x6; 1 4 1 4 x6",
+ "seq": "3m 6m 3m 6m 3m 6m 3m 6m 5 3m 6m 3m 1 3m 6m 1 3m 6m 5 6m 3m 5 6m 3m 1 3m 5 6m 3m 1 5 1 5 6m 1 4 1 4 1 4 1 4 1 4 1 4 1 4 5 4 1 6m 1 4 1 6m 1",
+ "secs": 183,
+ "confidence": "low",
+ "note": "short 186 s video, 183 s captured; first windows D# then B (minor intro 3m/6m, G#m start possible); too short to retry key uncertain"
+}

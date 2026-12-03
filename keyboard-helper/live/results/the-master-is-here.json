@@ -1,0 +1,21 @@
+{
+ "slug": "the-master-is-here",
+ "title": "The Master Is Here",
+ "songFile": "songs/T/The Master Is Here.txt",
+ "videoId": "7-AAYTyFCDo",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.82,
+ "windows": [
+  "G 0.88",
+  "D 0.80",
+  "G 0.81",
+  "G 0.70"
+ ],
+ "loop": "1 4 1 x4; 4 1 6m x4; 5 1 4 x4",
+ "seq": "1 4 1 6m 3m 5 4 2m 1 6m 1 4 1 6m 3m 5 1 4 5 1 4 5 1 3m 1 5 1 4 5 4 1 6m 2m 1 6m 2m 1 3m 1 4 1 6m 5 1 4 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

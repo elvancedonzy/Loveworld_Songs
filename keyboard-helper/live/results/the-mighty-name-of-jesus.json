@@ -1,0 +1,21 @@
+{
+ "slug": "the-mighty-name-of-jesus",
+ "title": "The Mighty Name of Jesus",
+ "songFile": "songs/T/The Mighty Name of Jesus.txt",
+ "videoId": "gakQiBBWw3Q",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.82,
+ "windows": [
+  "G 0.82",
+  "G 0.73",
+  "G 0.85",
+  "G 0.75"
+ ],
+ "loop": "1 4 1 x10; 4 1 4 x6; 1 6m 1 x5",
+ "seq": "1 4 1 4 1 5 1 4 1 6m 4 5 4 5 1 5 3m 1 6m 1 4 1 4 1 6m 1 4 1 4 5 1 2m 1 2m 1 4 1 5 6m 4 1 4 1 4 1 3m 4 1 4 5 4 1 5 1 6m 1 6m 1 4 1 6m 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

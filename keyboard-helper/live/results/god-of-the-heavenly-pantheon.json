@@ -1,0 +1,21 @@
+{
+ "slug": "god-of-the-heavenly-pantheon",
+ "title": "God of the Heavenly Pantheon",
+ "songFile": "songs/G/God of the Heavenly Pantheon.txt",
+ "videoId": "UpZ7HGDeIRw",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.68,
+ "windows": [
+  "D# 0.71",
+  "B 0.61",
+  "D# 0.69",
+  "D# 0.56"
+ ],
+ "loop": "1 4 1 x11; 4 1 4 x8; 1 4 1 4 x7",
+ "seq": "5 4 2m 1 4 5 1 4 1 4 1 4 1 4 3m 1 4 5 4 1 4 5 1 5 1 5 4 2m 1 4 1 4 1 4 1 2m 6m 2m 1 4 1 4 1 6m 4 2m 1 4 1 6m 4 1 2m 1 4 1 4 1 2m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": ""
+}

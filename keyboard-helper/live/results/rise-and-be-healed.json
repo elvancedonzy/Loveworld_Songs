@@ -1,0 +1,21 @@
+{
+ "slug": "rise-and-be-healed",
+ "title": "Rise And Be Healed",
+ "songFile": "songs/R/Rise And Be Healed.txt",
+ "videoId": "vtAe2D7Uz3w",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.77,
+ "windows": [
+  "G 0.79",
+  "D 0.75",
+  "G 0.78",
+  "G 0.79"
+ ],
+ "loop": "1 5 1 x5; 6m 1 5 x4; 1 5 6m x3",
+ "seq": "3m 1 2m 6m 5 1 5 1 6m 2m 1 6m 1 5 6m 1 5 1 2m 5 6m 5 1 5 6m 1 5 1 4 1 5 6m 1 2m 1 4 1 5 1 4 1 6m 1 5 1 3m 1 6m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": ""
+}

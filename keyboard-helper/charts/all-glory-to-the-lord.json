@@ -1,0 +1,20 @@
+{
+  "title": "All Glory to the Lord",
+  "file": "songs/A/All Glory to the Lord.txt",
+  "key": "B",
+  "keyNote": "",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (9_yb2R5tMwo), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 4 1",
+      "4 1 4",
+      "1 4 1 4"
+    ],
+    "seq": "2m 1 4 1 2m 1 4 2m 1 4 1 3m 4 1 4 1 4 3m 4 1 4 1 4 1 4 1 4 6m 1 2m 1 6m 1 4 1 2m 1 4 1 4 1 4 1 4 3m 1 3m 2m"
+  },
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

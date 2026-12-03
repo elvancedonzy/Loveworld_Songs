@@ -1,0 +1,21 @@
+{
+ "slug": "glory-in-the-highest",
+ "title": "Glory in the Highest",
+ "songFile": "songs/G/Glory in the Highest.txt",
+ "videoId": "04QNc3R0LuM",
+ "status": "ok",
+ "key": "A#",
+ "minorFrom": null,
+ "corr": 0.74,
+ "windows": [
+  "D# 0.68",
+  "A# 0.75",
+  "A# 0.73",
+  "A# 0.64"
+ ],
+ "loop": "4 1 4 x16; 1 4 1 x15; 4 1 4 1 x13",
+ "seq": "4 1 4 1 4 6m 4 1 4 1 4 1 4 1 4 1 4 1 4 1 4 1 4 1 2m 1 4 1 4 1 4 1 4 1 4 5 1 4 1 4 1 6m 4 1 4 5 1 4 5 1 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "windows disagree on key; key may be uncertain; heavy 1-4 vamp; A# vs D# ambiguous"
+}

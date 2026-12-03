@@ -1,0 +1,11 @@
+{
+  "title": "You're The Father of Light",
+  "file": "songs/Y/You're The Father of Light.txt",
+  "key": "A",
+  "keyNote": "Recording is in A (it can lean toward F#m, its relative minor). The key stayed the same through the first 3 minutes.",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers Praise Night 29 recording on YouTube (rOe_S4TZyeI), 0:20 to 3:20, 2026-12",
+  "progressions": {
+    "*": "1 6m 2m 5"
+  }
+}

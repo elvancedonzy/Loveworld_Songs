@@ -1,0 +1,20 @@
+{
+  "title": "You Are So Great",
+  "file": "songs/Y/You Are So Great.txt",
+  "key": "A#",
+  "keyNote": "Reader v3 (choir), 180 s listened (30-210 s). Key is an estimate, low confidence; top candidates A#, D#. Loops are a draft (draft+: repeat period found). Possible key change (consecutive 45 s blocks on another key; informational).",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (6rqJctpgQ0M), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "6m 4 6m",
+      "6m 4 6m 1",
+      "4 6m 1"
+    ],
+    "seq": "3m 1 2m 6m 2m 4 1 5 2m 4 2m 6m 2m 6m 1 3m 1 5 6m 4 6m 1 5 b7 2m 4 6m 5 3m 2m 6m 3m 6m 4 6m 1 5 6m 4 6m 1 2m 1 6m 4 6m 1 4 1 6m 4 6m 1 2m 1 6m 4 6m 1 3m 6m 1 6m 4 6m"
+  },
+  "progressions": {
+    "*": "6m 4 6m"
+  }
+}

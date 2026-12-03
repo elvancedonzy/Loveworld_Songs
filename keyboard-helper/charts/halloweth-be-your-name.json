@@ -1,0 +1,20 @@
+{
+  "title": "Halloweth Be Your Name",
+  "file": "songs/H/Halloweth Be Your Name.txt",
+  "key": "G",
+  "keyNote": "1-4 vamp",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (k5e9byfcbzo), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 4 1",
+      "4 1 4",
+      "1 4 1 4"
+    ],
+    "seq": "1 4 1 2m 1 4 1 4 2m 1 4 1 4 6m 1 4 2m 4 1 4 1 4 6m 1 4 1 4 1 4 1 4 1 6m 2m 1 2m 5 4 1 4 1 4 1 2m 1 4 1 4 1 4 2m 1 4 1 4 6m 2m"
+  },
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

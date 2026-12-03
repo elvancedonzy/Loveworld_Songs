@@ -1,0 +1,21 @@
+{
+ "slug": "the-totality-of-deity",
+ "title": "The Totality of Deity",
+ "songFile": "songs/T/The Totality of Deity.txt",
+ "videoId": "F9Mba0sbyAE",
+ "status": "ok",
+ "key": "D#",
+ "minorFrom": null,
+ "corr": 0.77,
+ "windows": [
+  "D# 0.79",
+  "A# 0.70",
+  "D# 0.65",
+  "D# 0.71"
+ ],
+ "loop": "1 5 1 x10; 5 1 5 x8; 5 1 5 1 x7",
+ "seq": "4 1 5 4 5 1 5 1 5 1 3m 4 2m 1 4 1 5 1 5 1 6m 1 4 1 5 1 4 5 1 4 1 4 5 1 5 1 5 1 5 3m 1 5 4 1 5 2m 1 3m 5 1 5 1 5 1 4 1 4 2m 1 5 1 4 1 4 1 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "stuck ad flag; fixed by one reload"
+}

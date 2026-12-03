@@ -1,0 +1,20 @@
+{
+  "title": "Glory in the Highest",
+  "file": "songs/G/Glory in the Highest.txt",
+  "key": "A#",
+  "keyNote": "windows disagree on key; key may be uncertain; heavy 1-4 vamp; A# vs D# ambiguous",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (04QNc3R0LuM), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "4 1 4",
+      "1 4 1",
+      "4 1 4 1"
+    ],
+    "seq": "4 1 4 1 4 6m 4 1 4 1 4 1 4 1 4 1 4 1 4 1 4 1 4 1 2m 1 4 1 4 1 4 1 4 1 4 5 1 4 1 4 1 6m 4 1 4 5 1 4 5 1 4"
+  },
+  "progressions": {
+    "*": "4 1 4"
+  }
+}

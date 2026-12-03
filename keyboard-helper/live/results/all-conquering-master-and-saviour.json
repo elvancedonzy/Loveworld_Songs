@@ -1,0 +1,21 @@
+{
+ "slug": "all-conquering-master-and-saviour",
+ "title": "All-Conquering Master and Saviour",
+ "songFile": "songs/A/All-Conquering Master and Saviour.txt",
+ "videoId": "LoV4ve9x2L4",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.49,
+ "windows": [
+  "G 0.77",
+  "D 0.63",
+  "G 0.42",
+  "D# 0.60"
+ ],
+ "loop": "1 6m 1 x4; 5 1 5 x3; 1 5 1 x3",
+ "seq": "1 4 2m 5 1 5 4 6m 5 6m 4 6m 5 3m 4 3m 5 1 6m 1 5 6m 1 5 3m 1 5 1 5 1 6m 5 1 5 1 3m 5 4 1 6m 4 1 4 1 4 1 4 1 6m 1 6m 4 1 6m 1 6m 1 2m 1",
+ "secs": 180,
+ "confidence": "low",
+ "note": "corr low; video too short to retry key uncertain"
+}

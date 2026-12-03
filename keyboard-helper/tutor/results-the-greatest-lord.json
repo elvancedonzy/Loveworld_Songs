@@ -1,0 +1,108 @@
+{
+ "slug": "the-greatest-lord",
+ "title": "The Greatest Lord",
+ "videoId": "Nibr6pPndM8",
+ "set": "held-out",
+ "reader": "tutor/reader.js v2",
+ "tutorKey": "Eb",
+ "tutorKeyNote": "stated by the tutor",
+ "readerKeyEstimate": "D# (= Eb)",
+ "readerKeyEstimateNote": "estimated from chord fit; runner-up G# (margin 0.063, margins under 0.05 deserve an ear check); profile method says D#",
+ "chaptersFromVideo": [],
+ "tutorSaidBySection": {
+  "Intro": "4 1 5",
+  "Verse": "1 5 4 6m 5 4 2m 1 6m 5 4"
+ },
+ "tutorSaidNote": "what he said aloud (transcript), not necessarily what he played; numbers as spoken",
+ "readerSections": [
+  {
+   "name": "Whole song",
+   "start": 0,
+   "end": 267,
+   "readerChords": "4 2m 6m 1 4 5 1 2m 3m 4 6m 1 5 4 6m 2m 3m 1 4 1 5 3m 2m 3m 1 2m 5 2m 3m 1 5 6m 4 2m 1 5 4 1 6m 5 4 6m 5 4 1 6m 5 4 6m 5 4 6m 4 6m 4 2m 5 4 5 4 1 6m 5 4 6m 5 4 1 6m 5 4 6m 5 4 6m 5 1 4 6m 5 4 1 6m 3m 4 5 1 5 2m 5 1 5 1 6m",
+   "readerLoops": [
+    "6m 5 4 (x9)",
+    "5 4 6m (x7)",
+    "6m 5 4 6m (x6)",
+    "4 6m 5 (x6)"
+   ],
+   "meanConfidence": 0.77
+  }
+ ],
+ "readerChordShareWindows": {
+  "1": 28,
+  "4": 53,
+  "5": 50,
+  "2m": 12,
+  "3m": 11,
+  "6m": 24
+ },
+ "referencePoints": [
+  {
+   "t": 105,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 112,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  },
+  {
+   "t": 120,
+   "tutor": "1",
+   "reader": "1",
+   "match": true
+  },
+  {
+   "t": 135,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  },
+  {
+   "t": 150,
+   "tutor": "4",
+   "reader": "2m",
+   "match": false
+  },
+  {
+   "t": 165,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  },
+  {
+   "t": 180,
+   "tutor": "2m",
+   "reader": "4",
+   "match": false
+  },
+  {
+   "t": 195,
+   "tutor": "6m",
+   "reader": "6m",
+   "match": true
+  },
+  {
+   "t": 225,
+   "tutor": "6m",
+   "reader": "1",
+   "match": false
+  },
+  {
+   "t": 240,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  }
+ ],
+ "referenceAgreement": "7/10",
+ "caveats": [
+  "reader chords are plain number chords: 7ths, add9 and slash voicings are folded to the plain chord, chromatic chords (b7, 5m, 2) are not named",
+  "one label per 1.5 s window, good to about +/- 1 s; overall the reader agrees with the tutor chord box on about 77% of reference points (79% train, 73.5% held-out), so the sequences are drafts with flicker (single odd chords)",
+  "the tutor sequences compare section by section, not chord by chord (he speaks a loop once, the reader hears every repeat)"
+ ]
+}

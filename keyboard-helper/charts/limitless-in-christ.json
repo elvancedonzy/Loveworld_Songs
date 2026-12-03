@@ -1,0 +1,20 @@
+{
+  "title": "Limitless In Christ",
+  "file": "songs/L/Limitless In Christ.txt",
+  "key": "G#",
+  "keyNote": "",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (iXRyK2dxW-I), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "4 5 4",
+      "5 4 1",
+      "1 4 5"
+    ],
+    "seq": "1 4 6m 5 1 4 5 4 6m 1 5 1 4 5 2m 4 1 5 4 5 4 5 4 1 5 4 1 4 5 4 1 3m 1 4 2m 5 6m 5 3m 4 5 2m 4 5 1 5 4 1 4 5 4 1 5 1 5 1"
+  },
+  "progressions": {
+    "*": "4 5 4"
+  }
+}

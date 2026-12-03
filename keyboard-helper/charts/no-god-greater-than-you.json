@@ -1,0 +1,18 @@
+{
+  "title": "No God Greater Than You",
+  "file": "songs/N/No God Greater Than You.txt",
+  "key": "G",
+  "keyNote": "The tutor plays this in G; the recording key shown may differ. Pick the key the singer is using. His intro is 1 5 4 3m 2m 1 5 and a chorus-like part is 4 6m 5 then 4 5 6m, but the section names are not clear in the video.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "1c1vPvvenKU",
+    "key": "G",
+    "stated": false
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video 1c1vPvvenKU), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "*": "2m 6m 1 5"
+  }
+}

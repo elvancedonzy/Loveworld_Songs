@@ -1,0 +1,18 @@
+{
+  "title": "Lord Over All",
+  "file": "songs/L/Lord Over All.txt",
+  "key": "D",
+  "keyNote": "The tutor plays this in G; the recording key shown may differ. Pick the key the singer is using. He plays in G, then again in C. His intro is 6m 5 4; a later part is 6m 4 2m 1. The 3 is sometimes played major, and the 4 can take an add9.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "eTHIk1gJTHE",
+    "key": "G",
+    "stated": false
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video eTHIk1gJTHE), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "*": "6m 4 1"
+  }
+}

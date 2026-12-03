@@ -1,0 +1,21 @@
+{
+ "slug": "lord-jesus-you-are-god",
+ "title": "Lord Jesus You are God",
+ "songFile": "songs/L/Lord Jesus You are God.txt",
+ "videoId": "ibEMxFMBmwY",
+ "status": "ok",
+ "key": "B",
+ "minorFrom": null,
+ "corr": 0.89,
+ "windows": [
+  "B 0.89",
+  "B 0.75",
+  "B 0.68",
+  "B 0.93"
+ ],
+ "loop": "1 4 1 x8; 4 1 4 x5; 5 1 4 x4",
+ "seq": "5 4 1 4 1 4 5 1 4 1 4 1 5 1 6m 1 4 6m 3m 5 1 4 1 5 1 5 1 5 1 2m 5 1 4 1 3m 1 4 1 4 1 4 5 1 4 1 5",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

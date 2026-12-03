@@ -1,0 +1,21 @@
+{
+ "slug": "god-is-able",
+ "title": "God Is Able",
+ "songFile": "songs/G/God Is Able.txt",
+ "videoId": "Tl2zoabx-Tw",
+ "status": "ok",
+ "key": "A",
+ "minorFrom": null,
+ "corr": 0.75,
+ "windows": [
+  "A 0.74",
+  "A 0.80",
+  "A 0.68",
+  "A 0.71"
+ ],
+ "loop": "1 4 1 x6; 5 1 4 x5; 4 1 4 x5",
+ "seq": "1 5 1 4 2m 4 2m 1 4 2m 4 5 1 4 1 2m 5 1 4 1 5 1 5 4 5 1 4 1 5 6m 4 1 5 6m 4 1 4 1 4 1 4 2m 6m 5 1 5 4 1 4 5 2m 4 1 5 1 4 1 4 5 2m 1 2m 5 1 5 4 5 1 2m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "all windows agree on A"
+}

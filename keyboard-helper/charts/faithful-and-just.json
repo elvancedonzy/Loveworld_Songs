@@ -1,0 +1,11 @@
+{
+  "title": "Faithful And Just",
+  "file": "songs/F/Faithful And Just.txt",
+  "key": "A#",
+  "keyNote": "Recording is in Bb (the A#/Bb button). The key stayed the same through the first 3 minutes of the live recording.",
+  "confidence": "low",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (gB0pH9z_YRA), 0:20 to 3:20, 2026-12",
+  "progressions": {
+    "*": "1 4 6m 5"
+  }
+}

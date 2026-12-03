@@ -1,0 +1,28 @@
+{
+ "slug": "no-god-greater-than-you",
+ "title": "No God Greater Than You",
+ "videoId": "1c1vPvvenKU",
+ "chapters": [["Introduction to the song",0]],
+ "tutorKey": "G",
+ "chordsSaid": [
+  {"t":8,"text":"playing it in the key of G"},
+  {"t":102,"text":"it's a one five four, three two and then one"},
+  {"t":117,"text":"back to five"},
+  {"t":127,"text":"first verse is a two six one five"},
+  {"t":136,"text":"two we move to six we'll come back to one and then five"},
+  {"t":143,"text":"moving to six I'm playing a five one"},
+  {"t":150,"text":"five into one I play F6 on my left (i.e. 5/... bass)"},
+  {"t":164,"text":"then I do a seven one"},
+  {"t":173,"text":"so I can do a six five"},
+  {"t":214,"text":"six"},
+  {"t":223,"text":"four six five"},
+  {"t":270,"text":"this is a four five six"}
+ ],
+ "sectionChords": {"Intro": "1 5 4 3m 2m 1 5", "Verse": "2m 6m 1 5 / 2m 6m 1 5", "Chorus/other": "4 6m 5 / 4 5 6m"},
+ "loopChords": "2m 6m 1 5",
+ "confidence": "partly",
+ "notes": "Key G stated at 0:08. Only chapter present is the auto 'Introduction to the song'. Transcript is noisy (lots of 'foreign' and lyric fragments); section labels are my reading. '2 6 1 5' stated as the first verse at 2:07. 'F6 on my left' at 2:30 is a garbled reference to a bass note under the 5 chord. Chord box showed 'G / D' (G over D = 1/5) in every frame sampled (0:00, 1:02, 1:43, 2:10, 2:45, 3:45, 4:32), which looks stale after seeking, so not reliable as boxSamples beyond the first.",
+ "boxSamples": [
+  {"t":0,"name":"G / D","number":"1/5"}
+ ]
+}

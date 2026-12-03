@@ -1,0 +1,35 @@
+{
+ "slug": "i-love-you-lord-3",
+ "title": "I Love You, Lord",
+ "videoId": "2uv_BaiTd4Y",
+ "chapters": [["Introduction",0],["Key and beginner resources",34],["First verse chord progression",107],["Detailed chord analysis",175],["Chord variations and inversions",269],["Chorus progression",417],["Verse and chorus practice",517],["Bridge and arrangement",641],["Modulation to G major",740]],
+ "tutorKey": "F#",
+ "chordsSaid": [
+  {"t":30,"text":"we're going to be doing it in the key of f sharp"},
+  {"t":38,"text":"from the f sharp we're going to modulate into g"},
+  {"t":111,"text":"it starts on the one"},
+  {"t":194,"text":"from chord one to chord four then you come and play chord two"},
+  {"t":202,"text":"you play a sus four ... before you move to the fifth chord, suspend it"},
+  {"t":248,"text":"before the six you can do a diminished"},
+  {"t":311,"text":"this your seven and then one"},
+  {"t":417,"text":"chord one with the b flat (bass)"},
+  {"t":440,"text":"you play five and a seven on the left"},
+  {"t":465,"text":"you play a minor"},
+  {"t":472,"text":"you can just play your chord one over the five (suspended)"},
+  {"t":490,"text":"2 over six over the seven"},
+  {"t":499,"text":"a three, then to six"},
+  {"t":514,"text":"from the five you can just come to six"},
+  {"t":590,"text":"a one seven ... six then five"},
+  {"t":641,"text":"instead of the six minor I played a major"},
+  {"t":678,"text":"from a four to a five then a three to a four"},
+  {"t":773,"text":"note 1 add note 4 and note 5 then the octave of the one (modulation)"}
+ ],
+ "sectionChords": {"Verse": "1 4 2m(sus4) 5sus 6m(dim before) 7 1", "Chorus": "1 5/b? 7 ... 2/6 / 3 6 / 5 6", "Bridge": "6 (major) / 4 5 3 4"},
+ "loopChords": "1 4 2m 5 6m",
+ "confidence": "partly",
+ "notes": "Key F#, modulates up a semitone to G (about 12:22+). Long video (about 14 min). Tutorial order: 1 4 2 (sus4) then 5 (suspended) then 6 with a diminished approach, then 7 1. Chorus chapter: 1 with a b-flat-ish bass, 5 over 7 on left, a minor, one over five (sus), 2 over 6 over 7, 3 then 6, from 5 to 6. Bridge: 6 played MAJOR instead of minor, 4 5 then 3 4. sectionChords are loose because spoken fragments are not tied precisely; use loopChords/chordsSaid with care. My keyword-filtered read skipped unspoken playing stretches; timestamps +/- 10 s.",
+ "boxSamples": [
+  {"t":130,"name":"Eb min","number":"6m (D#m in F#)"},
+  {"t":200,"name":"Ab min","number":"2m (G#m in F#)"}
+ ]
+}

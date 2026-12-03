@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14111c" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Chords You Don't Know Yet</title>
+<style>
+  :root { color-scheme:light dark; --black-line:#2a2636; --bg:#f6f3ee; --card:#fff; --ink:#1c1a24; --muted:#6a6676; --line:#e3dfd8; --accent:#5b3fd1; --accent-ink:#fff; --accent-soft:#ece8fb; --warn:#a45a00; --warn-soft:#fff1da; --good:#1e7a4c; --good-soft:#e0f3e8; --bad:#b3261e; --bad-soft:#fde4e1; --key:#fff; --key-line:#b9b3c4; --black:#2a2636; --radius:16px; --shadow:0 1px 2px rgba(30,20,60,.06),0 6px 20px rgba(30,20,60,.06); }
+  @media (prefers-color-scheme: dark) { :root { --black-line:#7a7494; --bg:#14111c; --card:#1e1a2b; --ink:#f2f0f8; --muted:#a29db3; --line:#332e45; --accent:#a592ff; --accent-ink:#14111c; --accent-soft:#2b2547; --warn:#ffbf69; --warn-soft:#3a2c14; --good:#6fd9a0; --good-soft:#173626; --bad:#ff9a92; --bad-soft:#3d1c1a; --key:#e9e6f2; --key-line:#4a4560; --black:#0c0a12; --shadow:none; } }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  a:focus-visible, input:focus-visible, button:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  .wrap { max-width:720px; margin:0 auto; padding:16px 16px 56px; }
+  .nav { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 10px; }
+  .nav a { display:inline-flex; align-items:center; min-height:44px; padding:0 16px; border-radius:99px; border:2px solid var(--line); background:var(--card); color:var(--ink); font-weight:600; font-size:.95rem; text-decoration:none; }
+  .nav a[aria-current=page] { background:var(--accent); border-color:var(--accent); color:var(--accent-ink); }
+  .chord { scroll-margin-top:84px; }
+  .chord.flash { box-shadow:0 0 0 3px var(--accent); }
+  .sound { margin:6px 0 0; font-size:.85rem; color:var(--muted); }
+  h1 { font-size:1.5rem; margin:4px 0 6px; letter-spacing:-.01em; }
+  h2 { font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:30px 2px 8px; }
+  a { color:var(--accent); }
+  .muted { color:var(--muted); font-size:.95rem; margin:6px 0 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:16px; margin:10px 0; }
+  .bar { position:sticky; top:0; z-index:5; background:var(--bg); padding:8px 0; border-bottom:1px solid var(--line); margin-top:6px; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .lbl { font-weight:700; margin-right:4px; }
+  button { font:inherit; cursor:pointer; color:var(--ink); }
+  .pill { min-height:44px; padding:8px 18px; border-radius:99px; border:2px solid var(--line); background:var(--card); font-weight:700; }
+  .pill[aria-pressed=true] { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; padding:8px 0 2px; }
+  .chips .pill { min-height:44px; padding:6px 14px; font-weight:600; font-size:.95rem; }
+  input[type=search] { width:100%; font:inherit; font-size:1.05rem; padding:12px 16px; min-height:52px; border:2px solid var(--line); border-radius:var(--radius); background:var(--card); color:var(--ink); margin-top:8px; }
+  input[type=search]:focus { border-color:var(--accent); outline:none; }
+  .chord { display:grid; gap:6px; }
+  .chead { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+  .name { font-size:2rem; font-weight:800; letter-spacing:-.01em; line-height:1.1; }
+  .play { min-width:104px; min-height:52px; border-radius:14px; border:0; background:var(--accent); color:var(--accent-ink); font-weight:700; font-size:1rem; padding:8px 16px; }
+  .play:active { transform:scale(.97); }
+  .plain { margin:0; }
+  .notes { display:flex; flex-wrap:wrap; gap:4px 18px; font-size:1.05rem; }
+  .notes b { font-size:1.2rem; letter-spacing:.04em; }
+  .notes span.off { color:var(--muted); }
+  .notes span.off b { font-weight:600; font-size:1.05rem; }
+  .hear { margin:0; font-size:.95rem; color:var(--muted); }
+  svg.kb { width:100%; max-width:420px; height:auto; display:block; margin:4px auto 2px; }
+  .kb .w { fill:var(--key); stroke:var(--key-line); stroke-width:1; }
+  .kb .b { fill:var(--black); stroke:var(--black-line); }
+  .kb .w.on, .kb .b.on { fill:var(--accent); }
+  .kb .w.bs, .kb .b.bs { fill:var(--warn); }
+  .kb .cl { fill:var(--muted); font:600 9px system-ui,sans-serif; text-anchor:middle; }
+  table { border-collapse:collapse; width:100%; font-size:1rem; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; font-size:.85rem; }
+  .prog { display:flex; justify-content:space-between; gap:12px; align-items:center; }
+  .prog .nums { font-size:1.35rem; font-weight:800; }
+  .prog .lets { font-size:.95rem; color:var(--muted); }
+  .opt { display:block; width:100%; text-align:left; min-height:56px; margin:8px 0; padding:10px 16px; border-radius:14px; border:2px solid var(--line); background:var(--card); font-size:1.15rem; font-weight:700; letter-spacing:.04em; }
+  .opt.right { background:var(--good-soft); border-color:var(--good); color:var(--good); }
+  .opt.wrong { background:var(--bad-soft); border-color:var(--bad); color:var(--bad); }
+  .quizname { font-size:2.4rem; font-weight:800; }
+  .empty { text-align:center; padding:24px 0; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav" aria-label="Pages">
+    <a href="index.html">Helper</a>
+    <a href="learn.html">Learn the chords</a>
+    <a href="chords.html" aria-current="page">Chord cheat sheet</a>
+  </nav>
+  <main>
+  <h1>Chords you don't know yet</h1>
+  <p class="muted">You already know the six plain chords (1, 2m, 3m, 4, 5, 6m). These are the extra ones that show up in songs. Each card shows the notes, where they sit on the keys, and lets you hear it. Orange key = the lowest (bass) note of a slash chord. Hear it plays a soft sound; on an iPhone, flip the ring/silent switch to ring or you won't hear it.</p>
+
+  <div class="bar">
+    <div class="row"><span class="lbl">Play in</span>
+      <button class="pill" id="kC" aria-pressed="true">C</button>
+      <button class="pill" id="kCs" aria-pressed="false">C#</button>
+    </div>  </div>
+  <input id="q" type="search" placeholder="Search: b7, sus, slash, 1/3…" aria-label="Search chords" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <div class="chips" id="chips" role="group" aria-label="Filter by group"></div>
+
+  <div id="learnMore">
+    <h2>How a number becomes a note</h2>
+    <div class="card">
+      <p class="muted" style="margin-top:0">The number is the step of the scale. 1 is home. Say you play in C: 1 is C, 4 is F, 5 is G. In C# everything moves up one key to the right, so 1 is C#, 4 is F#, 5 is G#. A <b>b</b> in front means one key lower (b7 is the key just below 7). A <b>#</b> means one key higher.</p>
+      <table id="scaleTbl"></table>
+      <p class="muted"><b>Transpose</b> slides every note up or down by the same number of keys, so the shape you finger never changes. Learn each shape once, in C or C#, and the transpose button does the rest.</p>
+    </div>
+  </div>
+
+  <div id="chordList"></div>
+  <div class="card empty" id="none" hidden>No chords match. Try a shorter search.</div>
+
+  <div id="progWrap">
+    <h2>Progressions you will meet</h2>
+    <p class="muted">A progression is a few chords in a row that repeat. Tap Play to hear it in your key.</p>
+    <div id="progs"></div>
+  </div>
+
+  <h2>Quiz me</h2>
+  <div class="card" id="quiz">
+    <p class="muted" style="margin-top:0">Which notes make this chord? (in the key picked at the top)</p>
+    <div class="quizname" id="qName"></div>
+    <div id="qOpts"></div>
+    <p class="muted" id="qMsg" aria-live="polite"></p>
+    <div class="row"><button class="pill" id="qNext">Next chord</button><button class="pill" id="qHear">Hear it</button><span class="muted" id="qScore"></span></div>
+  </div>
+  </main>
+</div>
+
+<script src="chords-engine.js"></script>
+<script>
+(function () {
+  var CH = window.KHChords;
+  var home = 'C';
+  function $(i) { return document.getElementById(i); }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+  var G = { sus: 'Open (sus)', add: 'Added colour', sev: 'Sevenths', slash: 'Slash chords', bor: 'Borrowed', maj: 'Bright major chords', out: 'Outside the key' };
+  // name, group, plain words, when you'll hear it
+  var CHORDS = [
+    ['1sus2', 'sus', 'Chord 1 with the 2nd note instead of the 3rd. Open and floating, not happy or sad.', 'Held quietly under a prayer or the start of a song.'],
+    ['1sus4', 'sus', 'Chord 1 with the 4th note instead of the 3rd. It leans like it wants to settle.', 'Just before it settles back to plain 1.'],
+    ['4sus2', 'sus', 'Chord 4 with its 2nd note instead of its 3rd. Soft and airy.', 'Gentle verses and pads.'],
+    ['5sus4', 'sus', 'Chord 5 with its 4th note instead of its 3rd. A "wait for it" feeling.', 'The held breath right before the chorus lands on 1.'],
+    ['1add9', 'add', 'Plain 1 plus one shimmering high note (the 9th, which is the 2nd note an octave up).', 'Warm, wide endings and worship pads.'],
+    ['4add9', 'add', 'Plain 4 plus the shimmering high note. Sweeter than plain 4.', 'Lifting verses, the "big and bright" 4.'],
+    ['1add6', 'add', 'Plain 1 plus the 6th note. Called a "6 chord". Cosy and finished.', 'The last chord of a song.'],
+    ['1maj7', 'sev', 'Plain 1 plus the 7th note of the scale. Dreamy and soft.', 'Quiet, thoughtful moments.'],
+    ['4maj7', 'sev', 'Plain 4 plus its 7th note. Gentle and hopeful.', 'Soft verses and worship flow.'],
+    ['2m7', 'sev', 'Chord 2m plus one more note on top (the 7th). Smoother than 2m.', 'Sets up a 5 right after it (2m7 to 5).'],
+    ['3m7', 'sev', 'Chord 3m plus one more note on top. Mellow.', 'Quiet verses between 1 and 4.'],
+    ['6m7', 'sev', 'Chord 6m plus one more note on top. A warmer, rounder 6m.', 'Anywhere you see 6m, this can sit in its place.'],
+    ['57', 'sev', 'Chord 5 plus a flat 7th note (written 57, a "dominant 7"). Bluesy and pushy, it wants to go home to 1.', 'The pull back to 1 at a turnaround.'],
+    ['1/3', 'slash', 'Chord 1, but the 3rd note of the scale is played lowest in the left hand. A slash means "over".', 'Walking upward: 1, then 1/3, then 4.'],
+    ['1/5', 'slash', 'Chord 1 with the 5th note lowest. Sits steady and grounded.', 'Quiet moments that build.'],
+    ['4/1', 'slash', 'Chord 4 played over the home note 1. The floor stays still while the top moves.', 'Staying calm on 1 while the chord above changes.'],
+    ['4/6', 'slash', 'Chord 4 with the 6th note lowest. The bass stays on 6 while the chord above changes from 6m to 4.', 'Right after 6m, in a walk down like 1, 5/7, 6m, 4/6: the bass stays on 6 and only the top moves.'],
+    ['4/5', 'slash', 'Chord 4 over the 5th note. Hanging, like a question.', 'Sets up a 5 or lifts into the chorus.'],
+    ['5/4', 'slash', 'Chord 5 with note 4 lowest. A tense, lifting sound.', 'The lift before the chorus.'],
+    ['5/7', 'slash', 'Chord 5 with the 7th note lowest. A smooth step up into 1.', 'A walk up into home: 5/7 then 1.'],
+    ['b7', 'bor', 'A major chord built on the note one whole step below 1 (written b7). Not one of the six plain chords.', 'A gospel lift. Often 1, then b7, then 4.'],
+    ['b3', 'bor', 'A major chord on the flat 3rd note.', 'A strong, rising move before the chorus.'],
+    ['b6', 'bor', 'A major chord on the flat 6th note. Big and cinematic.', 'Big, emotional peaks.'],
+    ['4m', 'bor', 'Chord 4 turned sad (minor). A bittersweet twist on the plain 4.', 'After 4, in a song that then lands softly on 1.'],
+    ['2', 'maj', 'Chord 2 as a bright major chord instead of the usual 2m. It pulls strongly towards the next chord.', 'Pushing hard into 5 (2 then 5).'],
+    ['3', 'maj', 'Chord 3 as a major chord instead of 3m. Strong and bright.', 'A big lift towards 6m (3 then 6m).'],
+    ['6', 'maj', 'Chord 6 as a major chord instead of 6m.', 'Pushing into 2m (6 then 2m).'],
+    ['1aug', 'out', 'Chord 1 with the 5th note raised one key (augmented). Tense and stretching.', 'A passing tension, rarely held long.'],
+    ['#4dim', 'out', 'Three notes stacked in tight small steps (diminished). Like climbing in the dark, then arriving on 5.', 'A short passing chord between 4 and 5.'],
+    ['7dim', 'out', 'A diminished chord on the 7th. A tense stretch that wants to resolve to 1.', 'A short passing chord just before 1.'],
+    ['b2', 'out', 'A major chord one key above 1. Strange and dramatic.', 'Rare. A surprise turn near the end.']
+  ].map(function (r) { return { name: r[0], group: r[1], plain: r[2], hear: r[3] }; });
+
+  var PROGS = [
+    ['1 5 6m 4', 'The most common worship loop. Four chords round and round.'],
+    ['1 4 5', 'Simple and strong. Many old hymns use it.'],
+    ['6m 4 1 5', 'The same four chords, but starting on the sadder 6m.'],
+    ['2m 5 1', 'The "ending" move: 2m leads to 5, and 5 settles home to 1.'],
+    ['1 b7 4', 'The gospel lift: 1 steps down to b7, then up to 4.'],
+    ['4 1/3 2m 5', 'The 1/3 gives a gentle step in the bass before 2m.'],
+    ['1 1/3 4 5', 'Walks up the left hand: C, E, F, G in C.'],
+    ['1 5/7 6m 4', 'Walks down in the bass with 5/7 as a stepping stone.'],
+    ['1 4/1 1 5sus4 5', 'Sits on 1, then sus4 builds the lift into 5.']
+  ];
+
+  // Keyboard: 2 octaves (24 keys). One generator for every chord.
+  var WHITE_PC = [0, 2, 4, 5, 7, 9, 11], BLACK_LEFT = { 1: 0, 3: 1, 6: 3, 8: 4, 10: 5 };
+  function keyboardSvg(n) {
+    var W = 20, H = 64, BH = 40, BW = 12, on = {};
+    n.pos.forEach(function (p) { on[p] = true; });
+    var whites = '', blacks = '', labels = '';
+    for (var p = 0; p < 24; p++) {
+      var oct = Math.floor(p / 12), pc = p % 12, wi = WHITE_PC.indexOf(pc);
+      var cls = on[p] ? (n.bass === p ? 'bs' : 'on') : '';
+      if (wi >= 0) {
+        var x = (oct * 7 + wi) * W;
+        whites += '<rect class="w ' + cls + '" x="' + x + '" y="0" width="' + W + '" height="' + H + '" rx="3"/>';
+        if (pc === 0) labels += '<text class="cl" x="' + (x + W / 2) + '" y="' + (H + 11) + '">C</text>';
+      } else {
+        var bx = (oct * 7 + BLACK_LEFT[pc] + 1) * W - BW / 2;
+        blacks += '<rect class="b ' + cls + '" x="' + bx + '" y="0" width="' + BW + '" height="' + BH + '" rx="2"/>';
+      }
+    }
+    return '<svg class="kb" viewBox="0 0 280 ' + (H + 14) + '" role="img" aria-label="Keyboard showing keys: ' + n.names.join(' ') + '">' + whites + blacks + labels + '</svg>';
+  }
+
+  // Soft sound. Only ever started from a tap.
+  var ctx = null;
+  function audio() {
+    if (!ctx) { var A = window.AudioContext || window.webkitAudioContext; if (!A) return null; ctx = new A(); }
+    if (ctx.state === 'suspended') ctx.resume();
+    return ctx;
+  }
+  var live = [];
+  function stopAll() {
+    live.forEach(function (o) { try { o.stop(0); } catch (e) {} });
+    live = [];
+  }
+  function playMidi(list, when, dur) {
+    var c = audio(); if (!c || !list) return;
+    var t0 = c.currentTime + (when || 0), d = dur || 1.4;
+    var master = c.createGain();
+    master.gain.value = 0.5 / Math.max(3, list.length);
+    master.connect(c.destination);
+    list.forEach(function (m, i) {
+      var o = c.createOscillator(), g = c.createGain();
+      o.type = i % 2 ? 'sine' : 'triangle';
+      o.frequency.value = 440 * Math.pow(2, (m - 69) / 12);
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.linearRampToValueAtTime(1, t0 + 0.03);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + d);
+      o.connect(g); g.connect(master);
+      o.start(t0); o.stop(t0 + d + 0.05); live.push(o);
+    });
+  }
+  // Button says "Playing…" while the sound lasts.
+  function hear(token, btn) {
+    playMidi(CH.chordMidi(token, home));
+    if (!btn) return;
+    var label = btn.getAttribute('data-label') || btn.textContent;
+    btn.setAttribute('data-label', label);
+    btn.textContent = 'Playing…';
+    clearTimeout(btn._t);
+    btn._t = setTimeout(function () { btn.textContent = label; }, 1500);
+  }
+
+  function notesBlock(token) {
+    var d = el('div', 'notes');
+    ['C', 'C#'].forEach(function (k) {
+      var sp = el('span', k === home ? '' : 'off');
+      sp.appendChild(document.createTextNode('In ' + k + ': '));
+      sp.appendChild(el('b', '', CH.chordNotes(token, k).names.join(' ')));
+      d.appendChild(sp);
+    });
+    return d;
+  }
+
+  var filterGroup = 'all', cards = [];
+  function build() {
+    var host = $('chordList'); host.textContent = ''; cards = [];
+    Object.keys(G).forEach(function (g) {
+      var sec = el('section');
+      sec.appendChild(el('h2', '', G[g]));
+      CHORDS.filter(function (c) { return c.group === g; }).forEach(function (c) {
+        var card = el('div', 'card chord'), head = el('div', 'chead'); card.id = CH.slug(c.name);
+        head.appendChild(el('div', 'name', c.name));
+        var b = el('button', 'play', 'Hear it'); b.type = 'button'; b.setAttribute('aria-label', 'Hear chord ' + c.name);
+        b.onclick = function () { hear(c.name, b); };
+        head.appendChild(b);
+        card.appendChild(head);
+        card.appendChild(el('p', 'plain', c.plain));
+        var slot = el('div'); card.appendChild(slot);
+        if (c.group === 'slash') card.appendChild(el('p', 'sound', 'Orange key = the bass note (lowest).'));
+        card.appendChild(el('p', 'hear', 'You’ll hear it: ' + c.hear));
+        sec.appendChild(card);
+        cards.push({ c: c, card: card, slot: slot, sec: sec });
+      });
+      host.appendChild(sec);
+    });
+    refreshCards(); applyFilter();
+  }
+  function refreshCards() {
+    cards.forEach(function (x) {
+      x.slot.textContent = '';
+      x.slot.appendChild(notesBlock(x.c.name));
+      var w = el('div'); w.innerHTML = keyboardSvg(CH.chordNotes(x.c.name, home));
+      x.slot.appendChild(w);
+    });
+  }
+  function applyFilter() {
+    var q = $('q').value.trim().toLowerCase(), shown = 0;
+    cards.forEach(function (x) {
+      var hay = (x.c.name + ' ' + x.c.plain + ' ' + G[x.c.group] + ' ' + CH.chordNotes(x.c.name, 'C').names.join(' ') + ' ' + CH.chordNotes(x.c.name, 'C#').names.join(' ')).toLowerCase();
+      var ok = (filterGroup === 'all' || x.c.group === filterGroup) && (!q || hay.indexOf(q) >= 0);
+      x.card.hidden = !ok; if (ok) shown++;
+    });
+    cards.forEach(function (x) { x.sec.hidden = !x.sec.querySelector('.card:not([hidden])'); });
+    $('none').hidden = shown > 0;
+    $('learnMore').hidden = $('progWrap').hidden = !!(filterGroup !== 'all' || q);
+  }
+  function buildChips() {
+    var box = $('chips');
+    [['all', 'All']].concat(Object.keys(G).map(function (g) { return [g, G[g]]; })).forEach(function (a) {
+      var b = el('button', 'pill', a[1]); b.type = 'button'; b.setAttribute('aria-pressed', a[0] === 'all' ? 'true' : 'false');
+      b.onclick = function () {
+        filterGroup = a[0];
+        Array.prototype.forEach.call(box.children, function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        applyFilter();
+      };
+      box.appendChild(b);
+    });
+  }
+
+  function buildScale() {
+    var t = $('scaleTbl'); t.textContent = '';
+    var hr = el('tr'); ['Number', 'In C', 'In C#'].forEach(function (h) { hr.appendChild(el('th', '', h)); }); t.appendChild(hr);
+    [1, 2, 3, 4, 5, 6, 7].forEach(function (d) {
+      var r = el('tr'); r.appendChild(el('td', '', String(d)));
+      r.appendChild(el('td', '', CH.scaleNote(d, 'C'))); r.appendChild(el('td', '', CH.scaleNote(d, 'C#')));
+      t.appendChild(r);
+    });
+  }
+
+  var activeProg = null;
+  function buildProgs() {
+    activeProg = null;
+    var box = $('progs'); box.textContent = '';
+    PROGS.forEach(function (p) {
+      var toks = p[0].split(' '), card = el('div', 'card'), row = el('div', 'prog'), left = el('div');
+      left.appendChild(el('div', 'nums', p[0]));
+      left.appendChild(el('div', 'lets', 'In ' + home + ': ' + toks.map(function (t) { return CH.chordNotes(t, home).names.join(''); }).join('  →  ')));
+      var b = el('button', 'play', 'Play'); b.type = 'button'; b.setAttribute('aria-label', 'Play progression ' + p[0]);
+      b.onclick = function () {
+        stopAll();
+        if (activeProg && activeProg !== b) { clearTimeout(activeProg._t); activeProg.textContent = 'Play'; }
+        activeProg = b;
+        toks.forEach(function (t, i) { playMidi(CH.chordMidi(t, home), i * 1.1, 1.3); });
+        b.textContent = 'Playing…'; clearTimeout(b._t);
+        b._t = setTimeout(function () { b.textContent = 'Play'; }, toks.length * 1100 + 300);
+      };
+      row.appendChild(left); row.appendChild(b); card.appendChild(row);
+      card.appendChild(el('p', 'muted', p[1]));
+      box.appendChild(card);
+    });
+  }
+
+  // Quiz
+  var qAns = '', qTok = '', qRight = 0, qTotal = 0, qDone = false;
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function nextQ() {
+    var list = CHORDS.map(function (c) { return c.name; });
+    qTok = list[Math.floor(Math.random() * list.length)];
+    var right = CH.chordNotes(qTok, home).names.join(' '), wrong = [];
+    // Distractors must not sound the same notes as the answer (1add6 and 6m7 do), or each other.
+    var seen = [CH.pitchSet(qTok, home)];
+    shuffle(list.slice()).forEach(function (t) {
+      var s = CH.chordNotes(t, home).names.join(' '), set = CH.pitchSet(t, home);
+      if (wrong.length < 2 && seen.indexOf(set) < 0) { wrong.push(s); seen.push(set); }
+    });
+    qAns = right; qDone = false;
+    $('qName').textContent = qTok; $('qMsg').textContent = '';
+    var box = $('qOpts'); box.textContent = '';
+    shuffle([right].concat(wrong)).forEach(function (s) {
+      var b = el('button', 'opt', s); b.type = 'button';
+      b.onclick = function () {
+        if (qDone) return;
+        qDone = true; qTotal++;
+        if (s === qAns) { b.classList.add('right'); qRight++; $('qMsg').textContent = 'Yes! Tap "Hear it" to check it by ear.'; }
+        else {
+          b.classList.add('wrong');
+          Array.prototype.forEach.call(box.children, function (x) { if (x.textContent === qAns) x.classList.add('right'); });
+          $('qMsg').textContent = 'Not quite. The green one is right.';
+        }
+        $('qScore').textContent = qRight + ' of ' + qTotal;
+      };
+      box.appendChild(b);
+    });
+  }
+
+  function paintKeyButtons() { $('kC').setAttribute('aria-pressed', String(home === 'C')); $('kCs').setAttribute('aria-pressed', String(home === 'C#')); }
+  function setHome(h) {
+    home = h; paintKeyButtons();
+    try { localStorage.setItem('khChordsHome', h); } catch (e) {}
+    stopAll(); qRight = 0; qTotal = 0; $('qScore').textContent = '';
+    refreshCards(); buildProgs(); nextQ();
+  }
+
+  $('kC').onclick = function () { setHome('C'); };
+  $('kCs').onclick = function () { setHome('C#'); };
+  $('q').oninput = applyFilter;
+  $('qNext').onclick = nextQ;
+  $('qHear').onclick = function () { hear(qTok, $('qHear')); };
+  try { if (localStorage.getItem('khChordsHome') === 'C#') home = 'C#'; } catch (e) {}
+  paintKeyButtons();
+  buildChips(); buildScale(); build(); buildProgs(); nextQ();
+
+  // chords.html#b7 (or #1-3, #s4dim) opens with that chord in view.
+  function showHash() {
+    var id = decodeURIComponent(location.hash.replace(/^#/, '')), card = id && $(id);
+    if (!card || card.className.indexOf('chord') < 0) return;
+    filterGroup = 'all'; $('q').value = '';
+    Array.prototype.forEach.call($('chips').children, function (x, i) { x.setAttribute('aria-pressed', String(i === 0)); });
+    applyFilter();
+    card.scrollIntoView();
+    card.classList.add('flash');
+    setTimeout(function () { card.classList.remove('flash'); }, 2500);
+  }
+  window.addEventListener('hashchange', showHash);
+  try { showHash(); } catch (e) {}
+})();
+</script>
+</body>
+</html>

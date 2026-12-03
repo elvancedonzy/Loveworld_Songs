@@ -1,0 +1,20 @@
+{
+  "title": "We Give You Thanks",
+  "file": "songs/W/We Give You Thanks.txt",
+  "key": "E",
+  "keyNote": "",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (4zszdYOD1Xs), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 5 1 (x6)",
+      "5 1 5 (x5)",
+      "1 4 1 (x4)"
+    ],
+    "seq": "5 1 5 1 4 1 5 1 5 1 5 1 5 1 5 3m 1 6m 2m 3m 1 5 4 2m 1 4 1 5 1 4 1 4 1 4"
+  },
+  "progressions": {
+    "*": "1 5 1 (x6)"
+  }
+}

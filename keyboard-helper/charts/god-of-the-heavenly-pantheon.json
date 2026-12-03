@@ -1,0 +1,20 @@
+{
+  "title": "God of the Heavenly Pantheon",
+  "file": "songs/G/God of the Heavenly Pantheon.txt",
+  "key": "D#",
+  "keyNote": "",
+  "confidence": "medium",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (UpZ7HGDeIRw), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 4 1",
+      "4 1 4",
+      "1 4 1 4"
+    ],
+    "seq": "5 4 2m 1 4 5 1 4 1 4 1 4 1 4 3m 1 4 5 4 1 4 5 1 5 1 5 4 2m 1 4 1 4 1 4 1 2m 6m 2m 1 4 1 4 1 6m 4 2m 1 4 1 6m 4 1 2m 1 4 1 4 1 2m"
+  },
+  "progressions": {
+    "*": "1 4 1"
+  }
+}

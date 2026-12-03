@@ -1,0 +1,18 @@
+{
+  "title": "Glorious God",
+  "file": "songs/G/Glorious God.txt",
+  "key": "A",
+  "keyNote": "The tutor plays this in F; the recording key shown may differ. Pick the key the singer is using. The recording measured A and he plays F, so the difference is unexplained. He plays a passing 7 between the 6 and the 1 at the start, left out here. The last chord can be b7 or 5 before it starts again.",
+  "confidence": "medium",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "tg4Z2Y2eGkI",
+    "key": "F",
+    "stated": true
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video tg4Z2Y2eGkI), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "*": "6m 1 4 5/4 3m 6m 2m 5 1 b7"
+  }
+}

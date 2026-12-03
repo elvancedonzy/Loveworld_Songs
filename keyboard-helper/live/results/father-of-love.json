@@ -1,0 +1,21 @@
+{
+ "slug": "father-of-love",
+ "title": "Father Of Love",
+ "songFile": "songs/F/Father Of Love.txt",
+ "videoId": "VDuA36cbD-w",
+ "status": "ok",
+ "key": "F",
+ "minorFrom": null,
+ "corr": 0.55,
+ "windows": [
+  "F 0.62",
+  "C 0.51",
+  "F 0.55",
+  "F 0.48"
+ ],
+ "loop": "5 1 5 x4; 6m 1 4 x3; 1 4 1 x3",
+ "seq": "6m 1 4 5 1 6m 1 6m 3m 6m 1 4 5 1 5 3m 5 1 5 4 1 2m 5 3m 1 4 6m 2m 5 6m 1 4 1 2m 1 4 1 6m 2m 5 4 6m 1 6m 1 2m 4 6m 1 3m 4 6m 1 5 1 5 1 5 1 2m 5 1 4 1",
+ "secs": 180,
+ "confidence": "low",
+ "note": "fuzzy title match; verify corr exactly 0.55 so no retry; weak, 6m heavy so Dm possible key uncertain"
+}

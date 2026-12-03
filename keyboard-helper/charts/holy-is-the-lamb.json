@@ -1,0 +1,21 @@
+{
+  "title": "Holy Is The Lamb",
+  "file": "songs/H/Holy Is The Lamb.txt",
+  "key": "B",
+  "keyNote": "The tutor plays this in E; the recording key shown may differ. Pick the key the singer is using. He first said A, then corrected to E. The refrain is his hallelujah section.",
+  "confidence": "medium",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "Vt-vs-7PbTw",
+    "key": "E",
+    "stated": true
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video Vt-vs-7PbTw), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "*": "6m 4 2m 5",
+    "VERSE": "6m 4 3m 2m 5",
+    "PRE-CHORUS": "1 4 5",
+    "REFRAIN": "6m 4 2m 5 6m 4 2m 5 1 4 5 1 4 2m 5 6m 4 5"
+  }
+}

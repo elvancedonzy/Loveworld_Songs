@@ -1,0 +1,21 @@
+{
+ "slug": "the-glory-of-the-unseen-god",
+ "title": "The Glory of the Unseen God",
+ "songFile": "songs/T/The Glory of the Unseen God.txt",
+ "videoId": "3p86sXcBQCk",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": "Bm",
+ "corr": 0.81,
+ "windows": [
+  "D 0.80",
+  "D 0.77",
+  "D 0.57",
+  "D 0.86"
+ ],
+ "loop": "4 1 4 x6; 1 4 1 x4; 4 2m 4 x3",
+ "seq": "1 5 4 6m 4 1 4 3m 4 2m 1 6m 4 1 4 2m 5 2m 4 2m 4 2m 4 1 6m 2m 6m 1 4 1 5 2m 1 4 1 4 5 4 3m 5 4 6m 1 4 1 5 2m 4 1 4 5 4 1 4 2m 4 1 4 1 6m 1 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

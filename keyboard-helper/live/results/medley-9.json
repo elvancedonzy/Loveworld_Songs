@@ -1,0 +1,21 @@
+{
+ "slug": "medley-9",
+ "title": "Medley 9",
+ "songFile": "songs/M/Medley 9.txt",
+ "videoId": "XQktciu4XL4",
+ "status": "ok",
+ "key": "C#",
+ "minorFrom": "A#m",
+ "corr": 0.73,
+ "windows": [
+  "C# 0.93",
+  "C# 0.89",
+  "A# 0.74",
+  "A# 0.73"
+ ],
+ "loop": "2m 5 6m x4; 5 6m 2m x4; 1 5 1 x3",
+ "seq": "1 4 1 5 1 5 1 4 1 5 1 6m 5 1 4 5 1 5 2m 5 6m 2m 5 6m 2m 5 6m 5 2m 6m 3m 6m 4 6m 5 6m 2m 6m 3m 6m 2m 3m 6m 2m 6m 2m 5 6m 5 6m 2m 6m",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "medley; starts major, later A#m (relative minor)"
+}

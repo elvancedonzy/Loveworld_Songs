@@ -1,0 +1,20 @@
+{
+ "slug": "lord-you-are-wonderful",
+ "title": "Lord, You are Wonderful",
+ "songFile": "songs/L/Lord, You are Wonderful.txt",
+ "videoId": "atcFLRPNnck",
+ "status": "ok",
+ "key": "C",
+ "minorFrom": "Am",
+ "corr": 0.64,
+ "windows": [
+  "F 0.80",
+  "C 0.64",
+  "F 0.69"
+ ],
+ "loop": "4 5 4 x2; 5 4 2m x2; 4 2m 4 x2",
+ "seq": "4 5 4 2m 4 2m 5 2m 4 2m 3m 6m 2m 1 2m 1 5 2m 5 2m 6m 5 6m 1 4 5 1 4 3m 2m 1 4 2m 5 1 4 2m 1 4 5 4 2m 4 5 2m 4 3m 4 1 4",
+ "secs": 133,
+ "confidence": "low",
+ "note": "second run (240-373s, corr 0.64) beat first run (30-210s, C 0.50); windows lean F (2 of 3), so F is a likely alternative key; strong 2m use key uncertain"
+}

@@ -1,0 +1,18 @@
+{
+  "title": "You Are The Christ",
+  "file": "songs/Y/You Are The Christ.txt",
+  "key": "B",
+  "keyNote": "The tutor plays this in B; the recording key shown may differ. Pick the key the singer is using. This is his intro; the 3 is played major. Later he moves around 4 1 6 and 6 5 4 1 without clear sections, and plays a major 6 in one part.",
+  "confidence": "low",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "5STnMBgzBeI",
+    "key": "B",
+    "stated": false
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video 5STnMBgzBeI), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "*": "6m 2m 5 4 3"
+  }
+}

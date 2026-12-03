@@ -1,0 +1,21 @@
+{
+ "slug": "beyond-the-heavens-and-the-earth",
+ "title": "Beyond the Heavens and the Earth",
+ "songFile": "songs/B/Beyond the Heavens and the Earth.txt",
+ "videoId": "9bVdwiAkXAE",
+ "status": "ok",
+ "key": "C#",
+ "minorFrom": null,
+ "corr": 0.93,
+ "windows": [
+  "C# 0.93",
+  "C# 0.86",
+  "C# 0.84",
+  "C# 0.89"
+ ],
+ "loop": "1 4 1 x6; 4 1 4 x4; 4 1 4 1 x4",
+ "seq": "1 4 1 4 1 5 2m 4 6m 1 5 1 5 4 1 4 1 5 1 5 4 1 2m 1 6m 1 4 1 4 1 2m 6m 4 1 6m 5 2m 1 5 4 1 4 1 3m 1 2m 1 5 1 2m 1 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

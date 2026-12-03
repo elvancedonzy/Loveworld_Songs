@@ -1,0 +1,21 @@
+{
+ "slug": "lord-you-are-beautiful-2",
+ "title": "Lord You are Beautiful",
+ "songFile": "songs/L/Lord You are Beautiful.txt",
+ "videoId": "tYYyl-Bagy4",
+ "status": "ok",
+ "key": "A#",
+ "minorFrom": null,
+ "corr": 0.81,
+ "windows": [
+  "A# 0.82",
+  "A# 0.57",
+  "A# 0.49",
+  "D# 0.54"
+ ],
+ "loop": "1 4 1 x9; 4 1 4 x6; 5 1 4 x6",
+ "seq": "1 4 1 4 5 1 4 1 4 1 4 5 1 4 1 4 5 1 4 5 1 4 1 6m 1 4 1 4 1 4 1 5 1 5 3m 1 5 1 4 1 2m 1 5 1 5 1 4 2m 1 2m 1 5 4 1 5 1 2m 1 5 1 5 2m 1 5",
+ "secs": 180,
+ "confidence": "high",
+ "note": "windows weak late; D# possible; ad wait"
+}

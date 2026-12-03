@@ -1,0 +1,21 @@
+{
+ "slug": "the-king-with-eternal-dominion",
+ "title": "The King with Eternal Dominion",
+ "songFile": "songs/T/The King with Eternal Dominion.txt",
+ "videoId": "iyOTz1FeUr0",
+ "status": "ok",
+ "key": "B",
+ "minorFrom": null,
+ "corr": 0.79,
+ "windows": [
+  "F# 0.65",
+  "F# 0.79",
+  "B 0.81",
+  "B 0.74"
+ ],
+ "loop": "1 5 1 x6; 5 1 4 x6; 1 4 1 x5",
+ "seq": "5 1 5 1 4 3m 1 4 3m 5 3m 5 4 5 4 1 5 1 5 1 4 1 4 1 2m 4 3m 5 1 4 2m 4 5 1 4 1 6m 5 1 5 1 4 1 4 1 5 1 6m 5 1 6m 2m 1 4 3m 5 6m 4 1 5 1 4",
+ "secs": 180,
+ "confidence": "medium",
+ "note": "windows split F# vs B (a fourth apart); key uncertain"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "In Your Kingdom",
+  "file": "songs/I/In Your Kingdom.txt",
+  "key": "F#",
+  "keyNote": "windows disagree on key; key may be uncertain",
+  "confidence": "high",
+  "source": "Measured from the Loveworld Singers live recording on YouTube (Bg0r_I9KZEg), 180 seconds listened to, 2026-12",
+  "generated": true,
+  "heard": {
+    "loops": [
+      "1 5 1",
+      "4 1 5",
+      "5 1 5"
+    ],
+    "seq": "4 1 5 1 4 5 1 3m 4 1 5 6m 4 1 6m 5 1 5 1 5 4 1 5 1 5 1 4 5 3m 4 5 1 5 1 2m 1 4 1 5 6m 1 5 1 4 1 5 1"
+  },
+  "progressions": {
+    "*": "1 5 1"
+  }
+}

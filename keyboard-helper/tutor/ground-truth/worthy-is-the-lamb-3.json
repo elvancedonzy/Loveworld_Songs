@@ -1,0 +1,32 @@
+{
+ "slug": "worthy-is-the-lamb-3",
+ "title": "Worthy Is the Lamb",
+ "videoId": "Or8EJ9N_hlk",
+ "chapters": [],
+ "tutorKey": "C#",
+ "chordsSaid": [
+  {"t":91,"text":"I'm going to be doing it in the key of C sharp"},
+  {"t":131,"text":"that was the intro the intro is just like the chorus"},
+  {"t":166,"text":"F 4"},
+  {"t":224,"text":"five one you repeat it again"},
+  {"t":242,"text":"two five one"},
+  {"t":291,"text":"a one over five"},
+  {"t":327,"text":"from a one two three"},
+  {"t":350,"text":"this is five"},
+  {"t":407,"text":"then you can play a flat seven and a five like this"}
+ ],
+ "sectionChords": {
+  "Intro (= chorus)": "1 / 1/5 ... 2m 5 1 (loose)"
+ },
+ "loopChords": "1 1/5 2m 5 1",
+ "confidence": "partly",
+ "notes": "No chapters. Long intro chatter (channel promo) until 1:05; key C# stated at 1:31 (box spells it Db). Speech is very sparse: the tutor mostly plays with little commentary, so spoken numbers are fragments. Box: 'Db sus2' (1sus2) at 160 s, 'Db Perfect 5th' at 185, 'F min' (3m) at 215, 'Ab 7 sus2' (5 with 7+sus2) at 245 and 'Ab 7 sus2 sus4' at 345, 'Db' (1) at 410, blank at 300. Chord-name box sits in the middle of a DAW layout, left of a 'Key: C Maj' score box that must be ignored. Wait ~1 s after seeking.",
+ "boxSamples": [
+  {"t":160,"name":"Db sus2","number":"1sus2"},
+  {"t":185,"name":"Db Perfect 5th","number":"interval (1+5)"},
+  {"t":215,"name":"F min","number":"3m"},
+  {"t":245,"name":"Ab 7 sus2","number":"5 (7sus2)"},
+  {"t":345,"name":"Ab 7 sus2 sus4","number":"5 (7sus4)"},
+  {"t":410,"name":"Db","number":"1"}
+ ]
+}

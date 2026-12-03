@@ -1,0 +1,21 @@
+{
+ "slug": "the-love-of-my-life",
+ "title": "The Love of my Life",
+ "songFile": "songs/T/The Love of my Life.txt",
+ "videoId": "eUMeg0wcnMk",
+ "status": "ok",
+ "key": "G#",
+ "minorFrom": "Fm",
+ "corr": 0.7,
+ "windows": [
+  "G# 0.57",
+  "G# 0.65",
+  "G# 0.76",
+  "G# 0.71"
+ ],
+ "loop": "5 1 4 x3; 1 4 3m x3; 6m 5 1 x3",
+ "seq": "6m 2m 4 3m 5 6m 5 6m 3m 4 2m 4 5 1 4 3m 2m 4 6m 2m 6m 5 1 4 3m 2m 3m 1 6m 4 6m 1 6m 5 1 5 3m 4 3m 6m 5 1 3m 4 2m 3m 6m 3m 4 1 5 1 4 3m 4 6m 1 4 5",
+ "secs": 180,
+ "confidence": "low",
+ "note": ""
+}

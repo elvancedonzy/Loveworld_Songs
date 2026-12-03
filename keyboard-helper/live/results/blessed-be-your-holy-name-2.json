@@ -1,0 +1,21 @@
+{
+ "slug": "blessed-be-your-holy-name-2",
+ "title": "Blessed be Your Holy Name",
+ "songFile": "songs/B/Blessed be Your Holy Name.txt",
+ "videoId": "c-UcWK-R7Og",
+ "status": "ok",
+ "key": "G",
+ "minorFrom": null,
+ "corr": 0.71,
+ "windows": [
+  "G 0.67",
+  "G 0.57",
+  "G 0.65",
+  "G 0.72"
+ ],
+ "loop": "6m 5 1 x3; 5 1 4 x3; 4 1 6m x3",
+ "seq": "1 5 1 5 4 6m 5 1 4 1 6m 4 5 3m 6m 1 6m 1 6m 2m 1 4 6m 2m 1 2m 1 4 5 2m 1 6m 5 4 2m 4 1 2m 5 1 4 2m 1 2m 5 4 1 6m 1 6m 1 5 1 6m 5 1 4 6m 4 1 6m 5 1 6m",
+ "secs": 180,
+ "confidence": "low",
+ "note": "all windows agree on G; loops weak key uncertain"
+}

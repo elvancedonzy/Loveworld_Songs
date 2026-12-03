@@ -1,0 +1,256 @@
+{
+ "slug": "in-your-image",
+ "title": "In Your Image",
+ "videoId": "Cv1fbloz5wk",
+ "set": "train",
+ "reader": "tutor/reader.js v2",
+ "tutorKey": "G",
+ "tutorKeyNote": "stated by the tutor",
+ "readerKeyEstimate": "G",
+ "readerKeyEstimateNote": "estimated from chord fit; runner-up C (margin 0.025, margins under 0.05 deserve an ear check); profile method says G",
+ "chaptersFromVideo": [
+  [
+   "Introduction and key setup",
+   0
+  ],
+  [
+   "Chord progression basics",
+   74
+  ],
+  [
+   "Song verses and structure",
+   124
+  ],
+  [
+   "Chorus and refrain chords",
+   188
+  ],
+  [
+   "Advanced chord variations",
+   253
+  ],
+  [
+   "Final arrangement and wrap-up",
+   378
+  ]
+ ],
+ "tutorSaidBySection": {
+  "Intro": "1 2m 6m 4 5",
+  "Verse": "1 2m 6m 4 5 1",
+  "Chorus": "5 4 1 / 6m 2m 5 / 5 4 1 / 5 6m 5",
+  "Bridge-like part": "1 2m 1/3 4 / 6m / 1 2m 3m 4 6m 7 1 4(maj9)",
+  "Ending": "5 6m 7 1 / 4 5 6m 7 1 4"
+ },
+ "tutorSaidNote": "what he said aloud (transcript), not necessarily what he played; numbers as spoken",
+ "readerSections": [
+  {
+   "name": "Introduction and key setup",
+   "start": 0,
+   "end": 74,
+   "readerChords": "3m 2m 5 2m 1 6m 1 2m 3m 1 6m 2m 1 5 2m 5 1 5 1 4 2m 5 2m 1 4 3m 5 1 2m 6m 4 1",
+   "readerLoops": [
+    "2m 5 2m 1 (x2)",
+    "2m 5 2m (x2)",
+    "5 2m 1 (x2)"
+   ],
+   "meanConfidence": 0.6
+  },
+  {
+   "name": "Chord progression basics",
+   "start": 74,
+   "end": 124,
+   "readerChords": "1 6m 1 6m 1 2m 6m 1 2m 6m 5 1 6m 4 6m 1 5 1",
+   "readerLoops": [
+    "6m 1 2m 6m (x2)",
+    "6m 1 2m (x2)",
+    "1 2m 6m (x2)",
+    "1 6m 1 (x2)"
+   ],
+   "meanConfidence": 0.8
+  },
+  {
+   "name": "Song verses and structure",
+   "start": 124,
+   "end": 188,
+   "readerChords": "1 4 2m 6m 4 6m 4 5 1 2m 4 6m 4 1 5 1 6m 2m 6m 4 5",
+   "readerLoops": [
+    "2m 6m 4 (x2)",
+    "4 6m 4 (x2)",
+    "6m 4 5 (x2)"
+   ],
+   "meanConfidence": 0.8
+  },
+  {
+   "name": "Chorus and refrain chords",
+   "start": 188,
+   "end": 253,
+   "readerChords": "1 4 5 1 4 1 5 4 1 6m 5 4 1 5 1 6m 5 1 6m 5 1 6m 5 1 4 1 2m 3m 1 6m 5",
+   "readerLoops": [
+    "1 6m 5 (x5)",
+    "5 1 6m 5 (x3)",
+    "1 6m 5 1 (x3)",
+    "5 1 6m (x3)"
+   ],
+   "meanConfidence": 0.77
+  },
+  {
+   "name": "Advanced chord variations",
+   "start": 253,
+   "end": 378,
+   "readerChords": "3m 1 2m 1 4 1 6m 2m 1 4 2m 1 2m 1 3m 1 3m 4 2m 6m 3m 1 4 6m 5 6m 3m 1 4 6m 1 4 1 4 1 4 1 4 6m 4 1",
+   "readerLoops": [
+    "1 4 1 (x4)",
+    "1 4 1 4 (x3)",
+    "1 4 6m (x3)",
+    "4 1 4 (x3)"
+   ],
+   "meanConfidence": 0.76
+  },
+  {
+   "name": "Final arrangement and wrap-up",
+   "start": 378,
+   "end": 431,
+   "readerChords": "1 4 5 1 4 1 6m 5 1 6m 3m 1 4 5 6m 1 4 5 3m 6m 3m 4 2m 3m 2m 1 5",
+   "readerLoops": [
+    "1 4 5 (x3)"
+   ],
+   "meanConfidence": 0.72
+  }
+ ],
+ "readerChordShareWindows": {
+  "1": 104,
+  "4": 54,
+  "5": 34,
+  "2m": 28,
+  "3m": 16,
+  "6m": 51
+ },
+ "referencePoints": [
+  {
+   "t": 94,
+   "tutor": "6m",
+   "reader": "6m",
+   "match": true
+  },
+  {
+   "t": 122,
+   "tutor": "1",
+   "reader": "1",
+   "match": true
+  },
+  {
+   "t": 131,
+   "tutor": "6m",
+   "reader": "4",
+   "match": false
+  },
+  {
+   "t": 150,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 164,
+   "tutor": "6m",
+   "reader": "6m",
+   "match": true
+  },
+  {
+   "t": 178,
+   "tutor": "5",
+   "reader": "6m",
+   "match": false
+  },
+  {
+   "t": 190,
+   "tutor": "1",
+   "reader": "1",
+   "match": true
+  },
+  {
+   "t": 202,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  },
+  {
+   "t": 214,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 226,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  },
+  {
+   "t": 250,
+   "tutor": "6m",
+   "reader": "6m",
+   "match": true
+  },
+  {
+   "t": 274,
+   "tutor": "1",
+   "reader": "1",
+   "match": true
+  },
+  {
+   "t": 298,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 310,
+   "tutor": "1",
+   "reader": "1",
+   "match": true
+  },
+  {
+   "t": 322,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 334,
+   "tutor": "5",
+   "reader": "4",
+   "match": false
+  },
+  {
+   "t": 358,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 370,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 385,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 412,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  }
+ ],
+ "referenceAgreement": "17/20",
+ "caveats": [
+  "reader chords are plain number chords: 7ths, add9 and slash voicings are folded to the plain chord, chromatic chords (b7, 5m, 2) are not named",
+  "one label per 1.5 s window, good to about +/- 1 s; overall the reader agrees with the tutor chord box on about 77% of reference points (79% train, 73.5% held-out), so the sequences are drafts with flicker (single odd chords)",
+  "the tutor sequences compare section by section, not chord by chord (he speaks a loop once, the reader hears every repeat)"
+ ]
+}

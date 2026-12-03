@@ -1,0 +1,21 @@
+{
+ "slug": "great-god-over-all",
+ "title": "Great God Over All",
+ "songFile": "songs/G/Great God Over All.txt",
+ "videoId": "p9FU0ZAFSA8",
+ "status": "ok",
+ "key": "F",
+ "minorFrom": null,
+ "corr": 0.82,
+ "windows": [
+  "F 0.72",
+  "F 0.79",
+  "F 0.86",
+  "F 0.83"
+ ],
+ "loop": "1 4 1 x4; 4 1 5 x3; 5 4 1 x3",
+ "seq": "1 4 1 5 4 1 6m 1 4 1 4 1 5 1 3m 1 6m 5 4 1 4 1 5 4 1 3m 5 1 6m 4 5 1",
+ "secs": 180,
+ "confidence": "high",
+ "note": "1-heavy, few chord changes"
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "the-pearl-of-great-price",
+ "title": "The Pearl of Great Price",
+ "songFile": "songs/T/The Pearl of Great Price.txt",
+ "videoId": "SgU2hdH3Kjc",
+ "status": "ok",
+ "key": "F",
+ "minorFrom": null,
+ "corr": 0.67,
+ "windows": [
+  "F 0.70",
+  "A# 0.69",
+  "F 0.71",
+  "A# 0.60"
+ ],
+ "loop": "4 5 3m x3; 5 3m 4 x3; 5 1 2m x3",
+ "seq": "1 4 5 1 4 3m 4 5 3m 4 2m 4 2m 5 2m 4 5 4 1 6m 4 6m 4 2m 5 2m 3m 1 3m 5 1 2m 6m 5 6m 4 5 2m 3m 1 4 1 4 3m 2m 1 4 5 3m 4 6m 5 6m 5 1 2m 4 5 3m 4 5 2m 1 4 1 5 1 2m",
+ "secs": 180,
+ "confidence": "low",
+ "note": "windows split F/A#; loose loops key uncertain"
+}

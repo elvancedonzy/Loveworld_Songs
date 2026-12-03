@@ -1,0 +1,18 @@
+{
+  "title": "Beautiful",
+  "file": "songs/B/Beautiful.txt",
+  "key": "C",
+  "keyNote": "The tutor plays this in C; no recording key was measured, so check by ear and pick the key the singer is using. His first progression is 4 1 6m 5. He also plays 2m 6m 5sus4 for a next part and a longer section mixing both, but does not tie them to verse or chorus, so they are not assigned.",
+  "confidence": "medium",
+  "earChecked": false,
+  "tutor": {
+    "channel": "LOVEWORLD MUSIC TUTORIAL CENTER",
+    "videoId": "AxUeRhUmqmI",
+    "key": "C",
+    "stated": true
+  },
+  "source": "Chords from the LOVEWORLD MUSIC TUTORIAL CENTER piano tutorial (video AxUeRhUmqmI), 2026-12; not yet checked against the recording by ear",
+  "progressions": {
+    "*": "4 1 6m 5"
+  }
+}

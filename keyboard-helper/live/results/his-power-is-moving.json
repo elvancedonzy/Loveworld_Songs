@@ -1,0 +1,21 @@
+{
+ "slug": "his-power-is-moving",
+ "title": "His Power is Moving",
+ "songFile": "songs/H/His Power is Moving.txt",
+ "videoId": "rHD90Kdp_Fk",
+ "status": "ok",
+ "key": "D",
+ "minorFrom": "Bm",
+ "corr": 0.56,
+ "windows": [
+  "D 0.56",
+  "D 0.58",
+  "D 0.71",
+  "D 0.54"
+ ],
+ "loop": "5 4 6m x5; 4 6m 4 x5; 4 1 4 x4",
+ "seq": "3m 4 1 6m 4 5 1 4 6m 5 4 6m 4 5 1 4 1 4 1 5 1 5 4 6m 4 1 4 6m 4 5 4 1 4 2m 5 4 6m 4 1 5 4 1 4 6m 5 4 6m 4 2m 5 4 6m 5 4 5 1 4 1 5 1",
+ "secs": 180,
+ "confidence": "low",
+ "note": "may be B minor (reads as relative minor) key uncertain"
+}

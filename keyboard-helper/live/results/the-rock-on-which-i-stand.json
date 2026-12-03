@@ -1,0 +1,21 @@
+{
+ "slug": "the-rock-on-which-i-stand",
+ "title": "The Rock on Which I Stand",
+ "songFile": "songs/T/The Rock on Which I Stand.txt",
+ "videoId": "mX-ftZ_-h9o",
+ "status": "ok",
+ "key": "A#",
+ "minorFrom": null,
+ "corr": 0.84,
+ "windows": [
+  "A# 0.91",
+  "A# 0.76",
+  "A# 0.71",
+  "A# 0.75"
+ ],
+ "loop": "1 5 1 x9; 1 4 1 x7; 5 1 4 x7",
+ "seq": "1 4 1 5 1 4 1 5 1 4 1 5 1 4 1 3m 1 5 3m 4 2m 1 5 1 4 1 5 1 5 1 5 1 4 1 3m 5 1 5 1 4 1 5 1 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

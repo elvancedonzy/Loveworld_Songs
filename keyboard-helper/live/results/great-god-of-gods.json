@@ -1,0 +1,21 @@
+{
+ "slug": "great-god-of-gods",
+ "title": "Great God of Gods",
+ "songFile": "songs/G/Great God of Gods.txt",
+ "videoId": "Ll69vtHFMlw",
+ "status": "ok",
+ "key": "A#",
+ "minorFrom": null,
+ "corr": 0.84,
+ "windows": [
+  "A# 0.70",
+  "A# 0.82",
+  "A# 0.51",
+  "A# 0.85"
+ ],
+ "loop": "1 4 1 x6; 4 1 4 x6; 4 1 5 x4",
+ "seq": "4 1 6m 4 5 1 4 1 5 1 2m 4 6m 4 5 4 1 4 1 4 2m 1 5 4 2m 4 1 5 6m 4 1 5 6m 1 4 1 5 2m 1 5 3m 4 1 4 1 4 1 4 1 4 2m 4",
+ "secs": 180,
+ "confidence": "high",
+ "note": ""
+}

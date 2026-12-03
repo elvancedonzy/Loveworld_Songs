@@ -1,0 +1,21 @@
+{
+ "slug": "extraordinary-strategist",
+ "title": "Extraordinary Strategist",
+ "songFile": "songs/E/Extraordinary Strategist.txt",
+ "videoId": "InoC6P8XuUM",
+ "status": "ok",
+ "key": "F#",
+ "minorFrom": null,
+ "corr": 0.63,
+ "windows": [
+  "F# 0.83",
+  "F# 0.73",
+  "B 0.54",
+  "B 0.45"
+ ],
+ "loop": "4 1 5 x7; 1 5 4 x5; 5 4 1 x4",
+ "seq": "5 1 2m 1 5 4 1 2m 5 4 5 1 2m 1 4 1 5 1 4 1 5 4 1 5 4 5 2m 4 1 5 2m 5 1 4 1 5 4 5 3m 2m 4 2m 4 1 5 2m 6m 5 1 4 2m 5 1 5 1 5 2m 5 4 1 2m 4 2m 1 5 4 1 5 1 3m",
+ "secs": 180,
+ "confidence": "low",
+ "note": "key split F#/B (modulates?) key uncertain"
+}
