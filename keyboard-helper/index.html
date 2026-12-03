@@ -90,6 +90,7 @@
   .answer .big { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 4px; }
   .answer .big span { display: block; font-size: .9rem; opacity: .9; }
   .answer .big b { display: block; font-size: 3.2rem; line-height: 1.05; letter-spacing: -.02em; }
+  .answer .np12 { margin: 8px 0 0; font-size: .95rem; font-weight: 600; }
   .answer .sounds { margin: 10px 0 0; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.28); font-size: .95rem; }
   @media (prefers-color-scheme: dark) { .answer .sounds { border-top-color: rgba(0,0,0,.25); } }
   .strip { position: fixed; top: 0; left: 0; right: 0; z-index: 10; background: var(--accent); color: var(--accent-ink); box-shadow: 0 2px 10px rgba(0,0,0,.25); }
@@ -392,6 +393,7 @@
     ban.appendChild(big);
     var real = keyLabel(p.sounds).replace('/', ' / ');
     ban.appendChild(el('p', 'sounds', 'It sounds in ' + real + '. Tell the band: ' + real + '.'));
+    ban.appendChild(el('p', 'np12', 'On your NP-12: hold METRONOME and press ' + np12Key(p.transpose) + (p.transpose === 0 ? ' (no transpose).' : ' (transpose ' + signed(p.transpose) + ').')));
 
     var si = $('stripIn'); si.textContent = '';
     si.appendChild(el('span', '', 'Finger in ' + p.play)); si.appendChild(el('span', '', 'Transpose ' + signed(p.transpose)));
@@ -463,6 +465,12 @@
       if (!(state.perLine && lineChips.length)) box.appendChild(el('div', 'lyrics', sec.lines.join('\n')));
       sheet.appendChild(box);
     });
+  }
+
+  // Yamaha NP-12/NP-32 owner's manual p.20: hold [METRONOME] and press F#4-B4 to transpose down, C5 for 0, C#5-F#5 for up (range -6..+6).
+  function np12Key(t) {
+    var names = ['F#4', 'G4', 'G#4', 'A4', 'A#4', 'B4', 'C5', 'C#5', 'D5', 'D#5', 'E5', 'F5', 'F#5'];
+    return names[Math.max(-6, Math.min(6, t)) + 6];
   }
 
   function drawChart() {
