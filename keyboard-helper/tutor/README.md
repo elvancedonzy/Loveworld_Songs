@@ -49,17 +49,41 @@ between chords; pitch classes alone cannot separate them. About one label in fou
 - `learning-log.md` the rounds with scores. `ground-truth/`, `matches.json`, `tools/` are the earlier files and were not touched.
 - Sequences in `results-*.json` are drafts: the reader hears every repeat of a loop and flickers on single chords, the tutor names each loop once.
 
-## Round 2 and choir results
+## Choir reader (version 3) - offline tuning on the 33 choir recordings
 
-- Tutor keys: 7 of 7 found; amazing-god ground-truth key fixed to Db. Fresh held-out and enlarged train were NOT completed (see learning-log.md); scores above are still round 1.
-- Choir (5 live recordings): keys agree with the tutor on 2 of 5 (in-your-image G, most-worthy C); others differ (tutor may transpose, or choir is hard). Loops agree well on 1 of 5.
-- Verdict for ~468 choir recordings: keys YES (with ear check when keyNote margin < 0.05), loops PARTLY/NO (draft only).
+`reader.js` is now the choir reader (the piano reader is kept as `reader.v2.js`; `tools/verify-reader.js` shows `tools/analyze.js` reproduces it exactly).
+`tools/analyze.js` is the same analysis code that is embedded in `reader.js` (`node tools/build-reader.js` rebuilds it). Method, rounds, failures: `tuning-log.md`.
+Per-song outputs: `results-choir-<slug>.json` (33 files: reader key, candidates, oracle key if known, collapsed chord numbers at the reader key and at the oracle key, loops, confidence).
 
-## Procedure for the measuring agent (per song)
+### Accuracy you may claim (vs the tutor-number oracle key; the oracle itself is noisy, see tuning-log.md)
+| | key == oracle | top-2 contains oracle | chord vocabulary Jaccard | tutor 3-grams recalled | tutor loop recovered (3-gram frac, at oracle key) | same, at the reader's own key |
+|---|---|---|---|---|---|---|
+| chance | 8% | 17% | 46% | 12% | 15% | |
+| old live method | 17% (tune), 0/4 test | | 66% | 27% | 39% | |
+| piano reader v2 | 39% tune / 50% test (4/8) | | 71 / 79% | 50 / 58% | 67 / 74% | 45 / 42% |
+| choir reader v3 (final) | 44% tune / 39% nested CV / 50% test (4/8); 45% on all 31 | 58% | 70 / 72% | 43 / 52% | 60 / 67% | 46 / 37% |
+Claim: **keys: about 45% exact, 58% within the top two; a wrong key is almost always a fifth or fourth away. The margin does not predict which. Chord loops: about 60% of the tutor's loop is
+found when the key is right, about 40% end to end. v3 is NOT clearly better than the piano reader on the choir (one song on key, slightly lower raw chord agreement); it is
+better than the old live method (key 17%, loop 39%).**
 
-1. Open the watch page in Chrome (own tab, no ads). On youtube.com paste reader.js through a Trusted Types policy:
+### Procedure for the measuring agent (about 96 unmeasured songs, and re-measuring the 372 measured ones)
+1. Own Chrome tab (not the user's), YouTube watch page, no ads. Paste `reader.js` through a Trusted Types policy:
    `const p=trustedTypes.createPolicy('x',{createScript:s=>s}); (0,eval)(p.createScript(SRC));`
-2. `__khStart(2, 30, 210)` (30-210 s at 2x, silent), poll `__kh2.status` until `'done'` (calls must stay under ~40 s). Fresh page load per song.
-3. `__khAnalyze2({})` with no key. Record: key, keyConfidence, keyNote (runner-up and margin; margin < 0.05 = needs ear check),
-   sections[0].chords, sections[0].loops, meanConf (below ~0.5 = unreliable), chordShare, old key, and whether key == old key.
-4. Report loops as "draft"; do not overwrite an existing measured loop unless meanConf >= 0.7 and the loop repeats >= 3 times.
+2. `__khStart(2, 30, 210)` (30-210 s at 2x, silent). Poll `__kh2.status` until `'done'`; each call must stay under about 40 s. Fresh page load per song.
+3. `const r = __khAnalyze3({})` (no key). Record: `r.key`, `r.keyCandidates` (top 3), `r.collapsedSequence`, `r.loops`, `r.chordShare`, `r.meanConf`, `r.period`, `r.segmentKeys`, `r.confidence`.
+   Optionally `JSON.stringify(__khFrames())` to save frames (same format as `frames/<slug>.json`) so the song can be re-analysed offline without re-listening.
+4. Labels to write on the web page:
+   - key: always "estimate, low confidence" (`very-low` if `confidence.key` says so: thin or silent audio, meanConf < 0.5). Show the top-2 candidates; never present it as measured.
+   - loops: "draft" (`draft+` when a repeat period was found and the top loop repeats >= 3 times). Numbers are relative to the reader key; if the key is wrong the numbers are shifted
+     (a fifth-off key turns 1 4 5 into 4 b7 1-like patterns).
+   - Do not overwrite an existing measured loop or key from an earlier measurement with this output, and do not use it to overrule a tutor video's stated key.
+5. If `segmentKeys` show two or more consecutive 45 s blocks on another key, flag "possible key change" (informational only, blocks are noisy).
+6. Skip recordings with long silence in the 30-210 s window (count seconds with energy < 25% of the median: `silentSeconds` in the results files).
+7. Re-measuring the 372 measured songs: only add the reader output as a second opinion (`readerKey`, `readerCandidates`, `readerLoop`), and mark a song "keys agree" when the stored key equals reader key or a candidate.
+
+### Limits (be explicit with the user)
+- Flat choir chroma + no bass information: a window is a coin weighted by a few percent; the key cannot be confirmed by the audio alone.
+- Fifth/fourth confusion (12 of 31) and relative-minor confusion are not solved by anything tried (11 methods, see log).
+- Tutor and choir are often in different keys; numbers, not letters, are what carry over. The tutor often plays 3 and 6 as major; the reader reports them as 3m / 6m.
+- Modulating songs (resounding-praise, i-love-you-lord-3, the-father-in-me, my-precious-lord) are read as one key; the blocks hint at a change only weakly.
+- No hand-labelled choir seconds exist, so every accuracy above is against a derived oracle. Hand-labelling 10-15 choir songs second by second would be the best next step.

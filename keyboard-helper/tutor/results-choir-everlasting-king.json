@@ -1,0 +1,256 @@
+{
+ "slug": "everlasting-king",
+ "reader": "choir reader v3 (tools/analyze.js)",
+ "window": {
+  "fromSecond": 30,
+  "toSecond": 210
+ },
+ "key": "G#",
+ "keyCandidates": [
+  "G#",
+  "D#",
+  "C#"
+ ],
+ "keyMargin": 0.0092,
+ "oracleKey": "G#",
+ "oracleStrength": "strong",
+ "oracleMembersAgree": true,
+ "keyAgreesWithOracle": true,
+ "tutorKey": null,
+ "oldKey": null,
+ "modulating": false,
+ "segmentKeys": [
+  {
+   "from": 30,
+   "to": 75,
+   "key": "G#",
+   "margin": 0.014
+  },
+  {
+   "from": 75,
+   "to": 120,
+   "key": "G#",
+   "margin": 0.016
+  },
+  {
+   "from": 120,
+   "to": 165,
+   "key": "G#",
+   "margin": 0
+  },
+  {
+   "from": 165,
+   "to": 210,
+   "key": "G#",
+   "margin": 0.006
+  }
+ ],
+ "sequenceAtReaderKey": [
+  "5",
+  "1",
+  "3m",
+  "4",
+  "1",
+  "2m",
+  "1",
+  "5",
+  "4",
+  "1",
+  "3m",
+  "6m",
+  "3m",
+  "4",
+  "5",
+  "1",
+  "4",
+  "2m",
+  "1",
+  "3m",
+  "4",
+  "1",
+  "2m",
+  "4",
+  "1",
+  "5",
+  "1",
+  "6m",
+  "1",
+  "6m",
+  "4",
+  "b7",
+  "4",
+  "5",
+  "1",
+  "4",
+  "1",
+  "4",
+  "6m",
+  "3m",
+  "1",
+  "4",
+  "5",
+  "1",
+  "6m",
+  "4",
+  "1",
+  "3m",
+  "2m",
+  "5",
+  "1",
+  "2m",
+  "3m",
+  "1",
+  "4",
+  "2m",
+  "5",
+  "6m",
+  "5",
+  "3m",
+  "4",
+  "5",
+  "4",
+  "2m",
+  "4",
+  "1",
+  "4",
+  "2m",
+  "1"
+ ],
+ "loopsAtReaderKey": [
+  {
+   "loop": "1 4 2m",
+   "count": 3
+  },
+  {
+   "loop": "4 5 1",
+   "count": 3
+  },
+  {
+   "loop": "3m 4 1 2m",
+   "count": 2
+  },
+  {
+   "loop": "1 3m 4 1",
+   "count": 2
+  }
+ ],
+ "sequenceAtOracleKey": {
+  "key": "G#",
+  "sequence": [
+   "5",
+   "1",
+   "3m",
+   "4",
+   "1",
+   "2m",
+   "1",
+   "5",
+   "4",
+   "1",
+   "3m",
+   "6m",
+   "3m",
+   "4",
+   "5",
+   "1",
+   "4",
+   "2m",
+   "1",
+   "3m",
+   "4",
+   "1",
+   "2m",
+   "4",
+   "1",
+   "5",
+   "1",
+   "6m",
+   "1",
+   "6m",
+   "4",
+   "b7",
+   "4",
+   "5",
+   "1",
+   "4",
+   "1",
+   "4",
+   "6m",
+   "3m",
+   "1",
+   "4",
+   "5",
+   "1",
+   "6m",
+   "4",
+   "1",
+   "3m",
+   "2m",
+   "5",
+   "1",
+   "2m",
+   "3m",
+   "1",
+   "4",
+   "2m",
+   "5",
+   "6m",
+   "5",
+   "3m",
+   "4",
+   "5",
+   "4",
+   "2m",
+   "4",
+   "1",
+   "4",
+   "2m",
+   "1"
+  ],
+  "loops": [
+   {
+    "loop": "1 4 2m",
+    "count": 3
+   },
+   {
+    "loop": "4 5 1",
+    "count": 3
+   },
+   {
+    "loop": "3m 4 1 2m",
+    "count": 2
+   },
+   {
+    "loop": "1 3m 4 1",
+    "count": 2
+   }
+  ]
+ },
+ "tutor": {
+  "loop": [
+   "1",
+   "4"
+  ],
+  "loopChords": "1 4 (opening vamp); 6m 3m 4 (verse)",
+  "confidence": "partly"
+ },
+ "chordShare": {
+  "1": 0.31,
+  "4": 0.26,
+  "5": 0.14,
+  "3m": 0.08,
+  "2m": 0.11,
+  "6m": 0.09,
+  "b7": 0.01
+ },
+ "meanConf": 0.59,
+ "repeatPeriodSeconds": null,
+ "confidence": {
+  "key": "low",
+  "chords": "draft",
+  "loops": "draft"
+ },
+ "silentSeconds": 0,
+ "silentSecondsFirst": [],
+ "note": "key is a candidate only (about 45% exact vs the tutor-number oracle, 58% in the top two; mostly off by a fifth/fourth when wrong). Loops are drafts: numbers are relative to the reader key, so a wrong key shifts them."
+}

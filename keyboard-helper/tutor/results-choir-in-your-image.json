@@ -1,0 +1,226 @@
+{
+ "slug": "in-your-image",
+ "reader": "choir reader v3 (tools/analyze.js)",
+ "window": {
+  "fromSecond": 30,
+  "toSecond": 210
+ },
+ "key": "G",
+ "keyCandidates": [
+  "G",
+  "D",
+  "C"
+ ],
+ "keyMargin": 0.0048,
+ "oracleKey": "D",
+ "oracleStrength": "strong",
+ "oracleMembersAgree": false,
+ "keyAgreesWithOracle": false,
+ "tutorKey": "G",
+ "oldKey": "D",
+ "modulating": false,
+ "segmentKeys": [
+  {
+   "from": 30,
+   "to": 75,
+   "key": "G",
+   "margin": 0.001
+  },
+  {
+   "from": 75,
+   "to": 120,
+   "key": "G",
+   "margin": 0.002
+  },
+  {
+   "from": 120,
+   "to": 165,
+   "key": "G",
+   "margin": 0.006
+  },
+  {
+   "from": 165,
+   "to": 210,
+   "key": "G",
+   "margin": 0.007
+  }
+ ],
+ "sequenceAtReaderKey": [
+  "4",
+  "3m",
+  "1",
+  "3m",
+  "1",
+  "6m",
+  "1",
+  "6m",
+  "1",
+  "6m",
+  "2m",
+  "1",
+  "6m",
+  "3m",
+  "1",
+  "3m",
+  "1",
+  "4",
+  "1",
+  "3m",
+  "1",
+  "3m",
+  "1",
+  "3m",
+  "5",
+  "3m",
+  "1",
+  "3m",
+  "1",
+  "5",
+  "1",
+  "4",
+  "6m",
+  "1",
+  "6m",
+  "2m",
+  "1",
+  "6m",
+  "2m",
+  "3m",
+  "1",
+  "3m",
+  "1",
+  "6m",
+  "3m",
+  "1",
+  "3m",
+  "1",
+  "3m",
+  "5",
+  "1",
+  "4",
+  "1",
+  "6m"
+ ],
+ "loopsAtReaderKey": [
+  {
+   "loop": "3m 1 3m",
+   "count": 8
+  },
+  {
+   "loop": "1 3m 1",
+   "count": 7
+  },
+  {
+   "loop": "3m 1 3m 1",
+   "count": 6
+  },
+  {
+   "loop": "1 3m 1 3m",
+   "count": 3
+  }
+ ],
+ "sequenceAtOracleKey": {
+  "key": "D",
+  "sequence": [
+   "6m",
+   "4",
+   "6m",
+   "4",
+   "2m",
+   "4",
+   "2m",
+   "4",
+   "2m",
+   "5",
+   "4",
+   "2m",
+   "6m",
+   "4",
+   "6m",
+   "4",
+   "5",
+   "4",
+   "6m",
+   "4",
+   "6m",
+   "4",
+   "6m",
+   "1",
+   "6m",
+   "4",
+   "6m",
+   "4",
+   "1",
+   "4",
+   "b7",
+   "2m",
+   "4",
+   "2m",
+   "4",
+   "2m",
+   "4",
+   "6m",
+   "4",
+   "6m",
+   "4",
+   "2m",
+   "6m",
+   "4",
+   "6m",
+   "4",
+   "6m",
+   "1",
+   "4",
+   "2m"
+  ],
+  "loops": [
+   {
+    "loop": "6m 4 6m",
+    "count": 8
+   },
+   {
+    "loop": "4 6m 4",
+    "count": 8
+   },
+   {
+    "loop": "6m 4 6m 4",
+    "count": 6
+   },
+   {
+    "loop": "4 6m 4 6m",
+    "count": 4
+   }
+  ]
+ },
+ "tutor": {
+  "loop": [
+   "1",
+   "2m",
+   "6m",
+   "4",
+   "5"
+  ],
+  "loopChords": null,
+  "confidence": "stated"
+ },
+ "chordShare": {
+  "1": 0.65,
+  "4": 0.04,
+  "5": 0.03,
+  "3m": 0.16,
+  "6m": 0.1,
+  "2m": 0.03
+ },
+ "meanConf": 0.66,
+ "repeatPeriodSeconds": null,
+ "confidence": {
+  "key": "low",
+  "chords": "draft",
+  "loops": "draft"
+ },
+ "silentSeconds": 1,
+ "silentSecondsFirst": [
+  30
+ ],
+ "note": "key is a candidate only (about 45% exact vs the tutor-number oracle, 58% in the top two; mostly off by a fifth/fourth when wrong). Loops are drafts: numbers are relative to the reader key, so a wrong key shifts them."
+}
