@@ -1,0 +1,18 @@
+{"slug":"beautiful","videoId":"AxUeRhUmqmI","key":"C","refs":[
+{"t":24,"name":"A min","number":"6m","plain":"6m"},
+{"t":40,"name":"C","number":"1","plain":"1"},
+{"t":56,"name":"F add9","number":"4add9","plain":"4"},
+{"t":72,"name":"C","number":"1","plain":"1"},
+{"t":88,"name":"C","number":"1","plain":"1"},
+{"t":104,"name":"D min /A","number":"2m/6","plain":"2m"},
+{"t":136,"name":"G sus4","number":"5sus4","plain":"5"},
+{"t":186,"name":"F add9","number":"4add9","plain":"4"},
+{"t":202,"name":"A min","number":"6m","plain":"6m"},
+{"t":222,"name":"C","number":"1","plain":"1"},
+{"t":254,"name":"C","number":"1","plain":"1"},
+{"t":270,"name":"D min 7","number":"2m7","plain":"2m"},
+{"t":286,"name":"D min 7","number":"2m7","plain":"2m"},
+{"t":302,"name":"D min 7 /A","number":"2m7/6","plain":"2m"},
+{"t":318,"name":"D min 7","number":"2m7","plain":"2m"},
+{"t":334,"name":"A min","number":"6m","plain":"6m"}],
+"skipped":[{"t":120,"name":"D 7 /A","note":"lit notes A C D only, ambiguous"}]}

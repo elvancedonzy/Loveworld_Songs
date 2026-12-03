@@ -1,0 +1,179 @@
+{
+ "slug": "beautiful",
+ "title": "Beautiful",
+ "videoId": "AxUeRhUmqmI",
+ "set": "train",
+ "reader": "tutor/reader.js v2",
+ "tutorKey": "C",
+ "tutorKeyNote": "stated by the tutor",
+ "readerKeyEstimate": "C",
+ "readerKeyEstimateNote": "estimated from chord fit; runner-up G (margin 0.025, margins under 0.05 deserve an ear check); profile method says G",
+ "chaptersFromVideo": [
+  [
+   "Welcome",
+   0
+  ],
+  [
+   "Chords",
+   12
+  ],
+  [
+   "Sovereign God",
+   215
+  ]
+ ],
+ "tutorSaidBySection": {
+  "Part 1": "4 1 6m 5",
+  "Part 2": "2m 6m 5(sus)",
+  "Sovereign God section": "4 1 6m 5 / 1 4 1 6m 5 4 1 5 / 2m 6m 5 2m 6m 5"
+ },
+ "tutorSaidNote": "what he said aloud (transcript), not necessarily what he played; numbers as spoken",
+ "readerSections": [
+  {
+   "name": "Welcome",
+   "start": 0,
+   "end": 12,
+   "readerChords": "5 3m 5 2m 4 3m 6m",
+   "readerLoops": [],
+   "meanConfidence": 0.37
+  },
+  {
+   "name": "Chords",
+   "start": 12,
+   "end": 215,
+   "readerChords": "3m 1 5 4 6m 1 6m 5 4 1 5 6m 1 4 6m 5 3m 2m 3m 6m 5 6m 5 6m 3m 5 6m 4 1 6m 5 4 1 5 6m 5 6m 5 6m 3m 5 2m 4 1 2m 5 2m 6m 2m 1 5 3m 4 1 4 1 5 2m 5 3m 4 1 2m 4 6m 1 5 6m 3m 5 2m 4 1 5 1 4 1 5 1 4 5 6m 5 4 1 5 2m 4 1 5 3m 4 1 5 4 6m 1 3m 5",
+   "readerLoops": [
+    "4 1 5 (x8)",
+    "6m 5 6m (x4)",
+    "5 6m 5 (x4)",
+    "5 6m 5 6m (x3)"
+   ],
+   "meanConfidence": 0.63
+  },
+  {
+   "name": "Sovereign God",
+   "start": 215,
+   "end": 362,
+   "readerChords": "5 2m 5 1 3m 5 6m 5 1 5 1 6m 5 1 5 6m 1 6m 5 4 3m 5 3m 2m 5 4 3m 5 3m 2m 3m 4 6m 3m 5 4 2m 4 5 3m 6m 5 2m 6m 1 5 2m 6m 5 2m 6m 1 2m 6m 3m 5 2m 4 1 2m 4 3m 2m 6m 3m 4 1 5 1 2m 3m 4",
+   "readerLoops": [
+    "5 2m 6m (x3)",
+    "3m 5 3m 2m (x2)",
+    "6m 5 2m 6m (x2)",
+    "4 3m 5 3m (x2)"
+   ],
+   "meanConfidence": 0.59
+  }
+ ],
+ "readerChordShareWindows": {
+  "1": 37,
+  "4": 35,
+  "5": 71,
+  "2m": 29,
+  "3m": 30,
+  "6m": 38
+ },
+ "referencePoints": [
+  {
+   "t": 24,
+   "tutor": "6m",
+   "reader": "6m",
+   "match": true
+  },
+  {
+   "t": 40,
+   "tutor": "1",
+   "reader": "1",
+   "match": true
+  },
+  {
+   "t": 56,
+   "tutor": "4",
+   "reader": "6m",
+   "match": false
+  },
+  {
+   "t": 72,
+   "tutor": "1",
+   "reader": "1",
+   "match": true
+  },
+  {
+   "t": 88,
+   "tutor": "1",
+   "reader": "6m",
+   "match": false
+  },
+  {
+   "t": 104,
+   "tutor": "2m",
+   "reader": "4",
+   "match": false
+  },
+  {
+   "t": 136,
+   "tutor": "5",
+   "reader": "5",
+   "match": true
+  },
+  {
+   "t": 186,
+   "tutor": "4",
+   "reader": "4",
+   "match": true
+  },
+  {
+   "t": 202,
+   "tutor": "6m",
+   "reader": "4",
+   "match": false
+  },
+  {
+   "t": 222,
+   "tutor": "1",
+   "reader": "1",
+   "match": true
+  },
+  {
+   "t": 254,
+   "tutor": "1",
+   "reader": "3m",
+   "match": false
+  },
+  {
+   "t": 270,
+   "tutor": "2m",
+   "reader": "2m",
+   "match": true
+  },
+  {
+   "t": 286,
+   "tutor": "2m",
+   "reader": "2m",
+   "match": true
+  },
+  {
+   "t": 302,
+   "tutor": "2m",
+   "reader": "2m",
+   "match": true
+  },
+  {
+   "t": 318,
+   "tutor": "2m",
+   "reader": "2m",
+   "match": true
+  },
+  {
+   "t": 334,
+   "tutor": "6m",
+   "reader": "1",
+   "match": false
+  }
+ ],
+ "referenceAgreement": "10/16",
+ "caveats": [
+  "reader chords are plain number chords: 7ths, add9 and slash voicings are folded to the plain chord, chromatic chords (b7, 5m, 2) are not named",
+  "one label per 1.5 s window, good to about +/- 1 s; overall the reader agrees with the tutor chord box on about 77% of reference points (79% train, 73.5% held-out), so the sequences are drafts with flicker (single odd chords)",
+  "the tutor sequences compare section by section, not chord by chord (he speaks a loop once, the reader hears every repeat)"
+ ]
+}
